@@ -1,0 +1,20 @@
+{
+  "name": "shanghai-travel-map",
+  "version": "0.1.0",
+  "private": true,
+  "description": "沪上寻趣：上海旅游互动地图（Leaflet + 高德瓦片）",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5191",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 5192",
+    "build:pois": "node scripts/build-pois.mjs"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.1",
+    "vite": "^8.4.0"
+  }
+}
