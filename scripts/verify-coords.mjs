@@ -7,12 +7,12 @@ const list = ids.length ? ids.map((i) => pois.find((p) => p.id === i)) : pois;
 const from = 'sel';
 const b = await chromium.launch();
 const page = await (await b.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1 })).newPage();
-await page.goto('http://127.0.0.1:5191/');
+await page.goto('http://127.0.0.1:5191/?engine=lite&intro=0&theme=day');
 await page.waitForTimeout(2500);
-await page.addStyleTag({ content: '.topbar,.sheet,.fabs,.splash,.leaflet-control-zoom{display:none!important}' });
+await page.addStyleTag({ content: '.topbar,.sheet,.fabs,.splash,.leaflet-control-zoom,.toast{display:none!important}' });
 const imgs = [];
 for (const p of list) {
-  await page.evaluate(([lat, lng]) => window.__map.setView([lat, lng], 17, { animate: false }), [p.lat, p.lng]);
+  await page.evaluate(([lat, lng]) => window.__engine.map.setView([lat, lng], 17, { animate: false }), [p.lat, p.lng]);
   await page.waitForTimeout(1300);
   const buf = await page.screenshot({ clip: { x: 195 - 160, y: 422 - 200, width: 320, height: 260 } });
   imgs.push({ name: p.name, src: 'data:image/png;base64,' + buf.toString('base64') });

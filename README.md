@@ -1,110 +1,102 @@
-# 沪上寻趣 · 上海旅游互动地图
+# 沪上寻趣 · 上海 3D 旅游互动地图（v0.2.0）
 
-一个手机优先的上海旅游互动地图（「AI 创意小作品」系列第 01 期）。纯静态站点，无后端、不需要任何 API Key，面向微信内置浏览器和国内网络设计。
+手机优先的上海旅游互动地图，“AI 创意小作品”系列第 01 期。纯静态站点，无后端、无需任何 API Key，面向在微信里打开链接的普通用户。
 
-![地图总览](docs/screenshots/01-map.png) ![景点卡片](docs/screenshots/02-detail.png) ![一日路线](docs/screenshots/03-route.png)
+v0.2 起默认使用 3D 地图：从地球俯冲到外滩的开场动画、立起来的 3D 城市、夜景光轨，以及无人机视角的一日游路线；不支持 3D 的设备会自动回落到 2D 简易地图。
 
-当前版本：**v0.1.0**（更新记录见 [CHANGELOG.md](CHANGELOG.md)）
-
-## 项目简介
-
-打开网页就能在高德底图上浏览上海 38 个热门景点，按分类筛选、搜索、定位，还能沿 3 条一日游路线「自动游览」，适合手机上随手逛，也适合录屏做视频。
-
-- 技术栈：Vite + 原生 JavaScript + [Leaflet](https://leafletjs.com/)（npm 打包，不依赖境外 CDN）
-- 底图：高德栅格瓦片（`webrd0{1-4}.is.autonavi.com`，`style=8`）
-- 坐标系：GCJ-02（与高德底图对齐）
-
-更多文档：
-
-- [docs/architecture.md](docs/architecture.md)：代码结构、数据流、坐标系说明
-- [docs/deploy.md](docs/deploy.md)：部署到 Vercel / 国内静态托管的详细步骤
-- [docs/data.md](docs/data.md)：如何新增或修改景点、路线
+![地球开场](docs/screenshots/v0.2/01-globe-intro.jpg) ![夜景无人机游览](docs/screenshots/v0.2/07-night-drone-tour-2.jpg) ![白天 3D 建筑](docs/screenshots/v0.2/04-day-3d-buildings.jpg)
 
 ## 功能
 
-- 38 个上海知名景点，分 6 类：经典地标、老街与建筑、博物馆与展览、公园与自然、美食街区、夜景
-- 顶部分类筛选；按名称、简介、地铁站搜索
-- 点击地图标记，从底部弹出景点卡片（简介、最近地铁站、高德导航入口）
-- 底部面板为景点列表，随地图移动同步显示「当前地图范围内」的景点，可上下拖拽吸附（桌面端为左侧栏）
-- 「我的位置」定位按钮，并提示离你最近的景点
-- 3 条一日游路线（外滩-南京路经典线、老城厢线、武康路/梧桐区散步线）：地图上绘制带方向、带序号的路线，支持「自动游览」动画
-- 分享链接：`#p=景点id` 直接打开某个景点，`#r=路线id` 直接打开某条路线（例如 `#p=bund`、`#r=old-city`）
+- **地球开场**：首次打开时从地球视角俯冲到外滩，落地后界面再滑入；可“跳过”，同一会话只自动播放一次，顶部地球按钮可重播
+- **3D 城市**：倾斜视角 + 约 2 万栋 3D 建筑，东方明珠、上海中心、环球金融中心、金茂大厦使用 OpenStreetMap 中的精细 3D 部件
+- **夜景模式（默认）**：深色底图、亮灯的窗户、霓虹地标、发光脉动的景点信标；顶部太阳/月亮按钮切换白天/夜晚，选择会被记住
+- **路线光轨**：路线以平滑曲线绘制，带发光光带和沿路线流动的光点
+- **无人机游览**：镜头沿路线飞行、在每一站环绕，底部字幕显示当前站点；拖动地图或点“结束游览”可随时停止
+- 保留 v0.1 全部功能：38 个景点 / 6 个分类、分类筛选、按名称搜索、景点卡片（地铁站、高德导航）、列表与地图联动、我的位置、3 条一日路线
+- 分享链接：`#p=景点id` 打开景点，`#r=路线id` 打开路线（带链接打开时不播放开场）
+
+## 本地运行
+
+需要 Node.js 18 及以上。
+
+```bash
+npm install
+npm run dev        # 开发模式：http://localhost:5191
+npm run build      # 构建到 dist/
+npm run preview    # 预览构建结果：http://localhost:5192
+```
+
+调试用的 URL 参数：
+
+| 参数 | 作用 |
+| --- | --- |
+| `?engine=gl` / `?engine=lite` | 强制使用 3D / 2D 地图 |
+| `?fx=high` / `?fx=low` | 完整特效 / 省电特效 |
+| `?theme=day` / `?theme=night` | 白天 / 夜晚 |
+| `?intro=1` / `?intro=0` | 强制播放 / 不播放开场 |
+
+注意：浏览器定位只在 `https` 或 `localhost` 下可用。
+
+## 3D、省电与 2D 兜底
+
+启动时自动选择：
+
+1. 设备不支持 WebGL，或 WebGL 只有软件渲染（GPU 不可用）→ **2D 简易地图**（Leaflet，即 v0.1 的地图）
+2. 系统开启了“减少动态效果”或内存很小的安卓机 → 3D 地图 + **省电特效**（不自动播开场、关闭流动光点与脉动动画、降低渲染分辨率）
+3. 其它情况 → 3D 地图 + 完整特效；若前几秒帧率明显偏低，会自动降为省电特效并提示
+
+列表底部可以手动切换“省电特效 / 完整特效”和“2D / 3D 地图”，选择保存在本机。
+
+## 数据与坐标
+
+- 底图：高德栅格瓦片（GCJ-02），街道图 `webrd0{1-4}.is.autonavi.com`（`style=8`），地球与俯冲阶段使用卫星图 `webst0{1-4}.is.autonavi.com`（`style=6`）。这两个地址都返回 `Access-Control-Allow-Origin: *`，可以直接作为 WebGL 纹理使用，不需要 Key 或代理
+- 景点：`src/data/pois.json`（GCJ-02），原始 WGS-84 坐标在 `scripts/pois.source.json`，修改后运行 `npm run build:pois`
+- 3D 建筑：来自 OpenStreetMap（覆盖三条路线和市中心主要景点），构建时转换为 GCJ-02 并切成静态矢量瓦片 `public/tiles/buildings/{z}/{x}/{y}.pbf`（13–15 级，约 130 个文件、0.9 MB），随站点一起部署，不依赖任何第三方矢量瓦片服务。更新数据：`npm run build:buildings`（首次会通过 Overpass API 下载并缓存到 `scripts/.cache/`）
+- 部分建筑在 OSM 中没有高度信息，按建筑类型和占地面积估算，仅用于视觉效果
+- 浏览器定位返回 WGS-84，页面中已转换为 GCJ-02 再显示
+
+## 部署为静态站点
+
+### Vercel（连接 Git 仓库）
+
+Vercel 会自动识别 Vite：Build Command `npm run build`，Output Directory `dist`，无需额外配置。推送代码后自动重新部署。
+
+### 其它静态托管
+
+`npm run build` 后把 `dist/` 整个目录上传即可（包括 `dist/tiles/`）。构建产物使用相对路径，可以放在根目录或子目录下，不需要路由改写。
+
+## 面向中国大陆用户的提示
+
+- 地图瓦片来自高德，3D 建筑瓦片和全部脚本都由站点自身提供，不依赖境外 CDN；但站点本身托管在 Vercel 等境外平台时，大陆部分网络下可能偏慢
+- 长期面向大陆用户，建议迁移到国内云厂商的静态托管 / 对象存储 + CDN；使用大陆服务器或 CDN 并绑定自有域名需要先完成 **ICP 备案**，在微信中分享也建议使用已备案域名
+- 高德瓦片地址为公开的瓦片地址，适合个人作品与小流量演示；正式商用或访问量较大时，请改用高德开放平台的正式授权
+- 流量：实测首次打开并播放开场时，高德瓦片约 3 MB（开场会预取俯冲沿途的卫星与街道瓦片）；不播开场时约 1 MB；站点自身的脚本、样式和建筑瓦片约 0.3 MB（gzip 后）。开场每个会话只自动播放一次
+
+## 开发辅助脚本
+
+```
+scripts/build-pois.mjs       景点坐标 WGS-84 → GCJ-02
+scripts/build-buildings.mjs  OSM 建筑 → GCJ-02 矢量瓦片
+scripts/smoke-test.mjs       冒烟测试（先 build + preview，再运行；需安装 Playwright 浏览器）
+scripts/verify-coords.mjs    逐个景点截图，核对标记位置（需先 npm run dev）
+scripts/shot.mjs             打开页面、执行操作并截图
+```
 
 ## 目录结构
 
 ```
-index.html                页面骨架
-public/favicon.svg        网站图标
-src/main.js               地图、交互、面板、路线与自动游览逻辑
-src/style.css             样式（手机优先，桌面端左侧栏布局）
-src/geo.js                WGS-84 ↔ GCJ-02 坐标转换、距离计算
-src/data/pois.json        景点数据（GCJ-02，由脚本生成，不要手改坐标）
-src/data/routes.js        分类与一日游路线定义
-scripts/pois.source.json  景点原始数据（WGS-84）
-scripts/build-pois.mjs    坐标转换脚本（npm run build:pois）
-scripts/verify-coords.mjs 开发辅助：逐个景点截图，核对标记是否对准底图（需先 npm run dev）
-scripts/shot.mjs          开发辅助：用 Playwright 截图
-docs/                     项目文档与截图
-CHANGELOG.md              版本更新记录
+index.html                 页面骨架
+src/main.js                启动：检测设备能力、加载 3D 或 2D 引擎
+src/capability.js          WebGL 检测、特效档位、URL 参数
+src/app.js                 界面层：搜索、分类、底部面板、路线、定位、游览字幕、开场流程
+src/engines/gl.js          3D 引擎（MapLibre GL）：建筑、主题、光轨、无人机游览、地球开场
+src/engines/lite.js        2D 引擎（Leaflet）
+src/geo.js                 坐标转换与距离计算
+src/data/                  景点、路线、建筑瓦片元数据
+public/tiles/buildings/    3D 建筑矢量瓦片（构建生成）
 ```
 
-## 本地运行
+## 版权与致谢
 
-需要 Node.js 18 及以上版本。
-
-```bash
-npm install
-npm run dev        # 开发模式，默认 http://localhost:5191
-```
-
-用手机预览：电脑和手机连同一个 Wi-Fi，用手机访问 `http://电脑局域网IP:5191`。
-注意：浏览器定位只在 `https` 或 `localhost` 下可用，局域网 `http` 地址无法定位，部署到 https 域名后即可使用。
-
-构建并预览生产版本：
-
-```bash
-npm run build      # 输出到 dist/
-npm run preview    # http://localhost:5192
-```
-
-构建产物使用相对路径（`base: './'`），可以放在任意静态托管的根目录或子目录下。
-
-## 数据更新
-
-- 景点的原始坐标（WGS-84，来自 OpenStreetMap，并逐个对照高德底图人工核对）保存在 `scripts/pois.source.json`
-- 修改或新增景点后运行 `npm run build:pois`，脚本会转换成 GCJ-02 并重新生成 `src/data/pois.json`
-- 浏览器定位返回 WGS-84，页面通过 `src/geo.js` 转成 GCJ-02 后再显示
-- 路线在 `src/data/routes.js` 中定义，`steps` 里的 `id` 对应景点 id
-
-详细字段说明见 [docs/data.md](docs/data.md)。
-
-## 部署到 Vercel
-
-1. 代码已在 GitHub 仓库 `LiboPM/shanghai-travel-map`
-2. 在 Vercel 点击 “Add New Project”，导入该仓库
-3. Framework Preset 选 **Vite**（通常会自动识别），Build Command 为 `npm run build`，Output Directory 为 `dist`
-4. 点击 Deploy，得到 `xxx.vercel.app` 网址；之后每次推送到 `main` 分支都会自动重新部署
-
-也可以执行 `npm run build`，把 `dist/` 里的文件上传到任意静态托管（Cloudflare Pages、Netlify、GitHub Pages、腾讯云 COS、阿里云 OSS、华为云 OBS 等）。详见 [docs/deploy.md](docs/deploy.md)。
-
-## 国内访问与 ICP 备案
-
-- 地图瓦片来自高德，大陆网络下可以直接访问；但 Vercel、Netlify 等境外托管的域名，在大陆部分网络下可能偏慢或不稳定
-- 如果主要面向大陆用户，建议后续迁移到**国内云厂商的静态托管 / 对象存储 + CDN**
-- 使用大陆境内服务器或 CDN 并绑定自有域名，需要先完成 **ICP 备案**（个人也可以办，一般需要一到两周）；在微信里分享链接也建议用已备案的域名，减少被拦截的风险
-
-## 已知限制
-
-- **路线是示意线**：各站之间画的是直线，没有接入真实的步行/驾车路径规划
-- **高德瓦片授权**：目前直接使用高德公开瓦片地址，只适合个人作品和小流量演示；正式商用或访问量较大时，需要改用高德开放平台的官方 Key 与正式授权，并遵守其使用条款
-- **尚未真机实测**：还没有在中国大陆网络环境下、以及真机微信内置浏览器中完整测试过
-- 景点简介为简短的事实性描述，不含票价与开放时间；地铁站信息只标注了有把握的景点，出行前请以景点官方信息为准
-
-## 参与贡献 / 更新记录约定
-
-**每次改动都要同步更新 [CHANGELOG.md](CHANGELOG.md)**：
-
-1. 先把改动写在 CHANGELOG 顶部的 `[未发布]` 下面，按「新增 / 变更 / 修复 / 移除」分类，一句话说清做了什么
-2. 发布新版本时，把 `[未发布]` 改成版本号和日期（如 `## [0.2.0] - 2026-12-15`），同时修改 `package.json` 里的 `version`
-3. 版本号遵循[语义化版本](https://semver.org/lang/zh-CN/)：新功能升次版本号（0.1.0 → 0.2.0），只修 bug 升修订号（0.1.0 → 0.1.1）
-4. 提交信息建议使用 `feat:` / `fix:` / `docs:` / `chore:` 前缀
+地图 © 高德地图；3D 建筑数据 © OpenStreetMap 贡献者（ODbL）；地图渲染使用 MapLibre GL JS 与 Leaflet。景点简介为简短的事实性描述，不含票价和开放时间，出行前请以官方信息为准。
