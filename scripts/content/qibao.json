@@ -1,0 +1,50 @@
+{
+  "id": "qibao",
+  "desc": "闵行区的古镇，蒲汇塘穿镇而过，老街上小吃、老宅和七宝教寺等景点集中。",
+  "intro": [
+    "七宝古镇位于闵行区七宝镇，乘地铁9号线就能到，适合从市中心出发作一日游或半日游。古镇的历史可以追溯到五代十国，北宋时已初具规模，镇名来自当地的七宝寺。蒲汇塘横贯古镇，河上有几座各具特色的桥，两岸分布着传统民居、店铺和餐馆。",
+    "老街既保留着古镇风貌，也是一条热闹的商业街，有不少街头小吃和展馆。七宝的蟋蟀是当地有名的特产，据说勇猛好斗，老街一带还有以蟋蟀为主题的场馆（Cricket House）。七宝也是画家张充仁的故乡，他是比利时漫画家埃尔热的挚友，也是《丁丁历险记》中“张”这个角色的原型，故居如今作为张充仁纪念馆开放。",
+    "古镇东部的七宝教寺和七宝塔游客相对较少，比较清静；古镇中心有七宝酒坊，河上还可以乘船慢游。七宝商业气息较浓，但面积不大，逛起来节奏轻松。"
+  ],
+  "duration": "半天",
+  "bestTime": "工作日白天游客较少；周末和节假日老街人多拥挤。",
+  "tips": [
+    "乘地铁9号线到七宝站，从2号口出站走到路口左转，往南走几百米，左手边的大门就是古镇入口。",
+    "想避开人流，可以去古镇东部的七宝教寺和七宝塔走走。",
+    "走累了可以在河上乘船绕行一段，换个角度看古镇。"
+  ],
+  "address": {
+    "text": "闵行区七宝镇（七宝老街一带）",
+    "source": "维基百科"
+  },
+  "hours": null,
+  "price": {
+    "text": "古镇免费进入（部分景点、游船另收费）",
+    "source": "Wikivoyage",
+    "sourceDate": null
+  },
+  "caveat": null,
+  "aliases": [
+    "Qibao Old Town",
+    "Qibao ancient town",
+    "七宝老街"
+  ],
+  "sources": [
+    {
+      "label": "维基百科：七宝镇",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B8%83%E5%AE%9D%E9%95%87"
+    },
+    {
+      "label": "英文维基百科：Qibao",
+      "url": "https://en.wikipedia.org/wiki/Qibao"
+    },
+    {
+      "label": "Wikivoyage：Shanghai/Minhang",
+      "url": "https://en.wikivoyage.org/wiki/Shanghai/Minhang"
+    },
+    {
+      "label": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/way/1212781236"
+    }
+  ]
+}

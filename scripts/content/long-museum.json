@@ -1,0 +1,26 @@
+{
+  "id": "long-museum",
+  "desc": "藏家刘益谦、王薇夫妇创办的龙美术馆西岸分馆，展出夫妇俩的私人收藏并不定期举办特展。",
+  "intro": [
+    "龙美术馆是收藏家刘益谦、王薇夫妇创办的私立美术馆，西岸馆位于徐汇区龙腾大道，是夫妇俩继浦东馆之后开设的第二座场馆。西岸馆于2014年3月开馆，开馆时是国内规模最大的私立美术馆，建筑由 Atelier Deshaus 事务所的建筑师 Liu Yichun 设计。",
+    "馆内展览分两部分：一是刘益谦、王薇夫妇个人收藏的常设展，二是不定期更换的各类特展。馆藏包括李铁夫、颜文梁、张大千、齐白石、刘海粟、林风眠、吴大羽、罗中立、艾中信、靳尚谊等名家的作品。",
+    "除西岸馆外，龙美术馆在上海还有2012年开馆的浦东馆，在重庆另有2016年开馆的重庆馆。特展不定期更换，不同时间去看到的内容可能差别很大，出发前最好先查看美术馆发布的当期展讯。"
+  ],
+  "duration": "1–2 小时",
+  "bestTime": "工作日白天观众较少；大型特展开幕初期和周末人多。",
+  "tips": [
+    "最近的地铁站是7、12号线龙华中路站，向东步行约750米可到。",
+    "按 Wikivoyage 资料，26人及以上的团体需至少提前2天预约。",
+    "可与徐汇滨江（西岸）、西岸美术馆安排在同一天，龙华寺也相距不远。"
+  ],
+  "address": { "text": "徐汇区龙腾大道3398号", "source": "Wikivoyage" },
+  "hours": { "text": "周二至周日 10:00–18:00", "source": "Wikivoyage", "sourceDate": "2018-07-10" },
+  "price": null,
+  "caveat": "开放时间资料较旧（2018 年），展期与开放安排请以美术馆公布为准。",
+  "aliases": ["Long Museum West Bund", "龙美术馆西岸馆", "Long Museum"],
+  "sources": [
+    { "label": "维基百科：龙美术馆", "url": "https://zh.wikipedia.org/wiki/%E9%BE%99%E7%BE%8E%E6%9C%AF%E9%A6%86" },
+    { "label": "英文维基百科：Long Museum", "url": "https://en.wikipedia.org/wiki/Long_Museum" },
+    { "label": "Wikivoyage：Shanghai/French Concession", "url": "https://en.wikivoyage.org/wiki/Shanghai/French_Concession" }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "century-park",
+  "desc": "浦东花木的大型生态公园，以草坪、森林和湖泊为主，适合散步、骑车和野餐。",
+  "intro": [
+    "世纪公园位于浦东新区花木行政文化中心，坐落在世纪大道的尽头，毗邻上海科技馆和浦东新区政府。公园占地约140公顷，是上海内环线以内最大的自然生态型城市公园，以大面积的草坪、森林和湖泊为主体。",
+    "公园原名浦东中央公园，总体规划由英国LUC公司设计，1996年起用四年时间建成，2000年正式开放时更名为世纪公园。设计糅合了中西方园林手法，强调人与自然的融合，全园分为湖滨区、疏林草坪区、乡土田园区、鸟类保护区、异国园区和迷你高尔夫球场等七个景区。",
+    "园内有四十多处景点，如世纪花钟、镜天湖、音乐喷泉、鸟岛、东方虹珠盆景园、奥尔梅加头像和蒙特利尔园等，还有儿童乐园、休闲自行车、观光车、游船、绿色迷宫和垂钓区等参与性项目。园区开阔，适合慢慢散步、骑车，或在草坪边找片树荫歇脚。"
+  ],
+  "duration": "2–3 小时",
+  "bestTime": "春秋两季最舒适；周末家庭游客多，工作日更清静。",
+  "tips": [
+    "公园很大，可租用园内的休闲自行车或乘观光车代步。",
+    "附近有地铁2号线世纪公园站、上海科技馆站和18号线迎春路站，可按想去的区域选择下车站。",
+    "可与毗邻的上海科技馆安排在同一天。"
+  ],
+  "address": { "text": "浦东新区锦绣路1001号", "source": "维基百科 / OpenStreetMap" },
+  "hours": { "text": "每天 07:00–18:00", "source": "OpenStreetMap", "sourceDate": null },
+  "price": null,
+  "caveat": null,
+  "aliases": ["Century Park", "浦东中央公园"],
+  "sources": [
+    { "label": "维基百科：世纪公园 (上海)", "url": "https://zh.wikipedia.org/wiki/%E4%B8%96%E7%BA%AA%E5%85%AC%E5%9B%AD_(%E4%B8%8A%E6%B5%B7)" },
+    { "label": "维基百科（英文）：Century Park (Shanghai)", "url": "https://en.wikipedia.org/wiki/Century_Park_(Shanghai)" },
+    { "label": "Wikivoyage：Shanghai/Pudong", "url": "https://en.wikivoyage.org/wiki/Shanghai/Pudong" },
+    { "label": "OpenStreetMap", "url": "https://www.openstreetmap.org/relation/1919664" }
+  ]
+}

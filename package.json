@@ -1,15 +1,19 @@
 {
   "name": "shanghai-travel-map",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
-  "description": "沪上寻趣：上海 3D 旅游互动地图（MapLibre GL + 高德瓦片，Leaflet 2D 兜底）",
+  "description": "沪上寻趣：上海 3D 旅游互动地图（113 个景点图文详情，MapLibre GL + 高德瓦片，Leaflet 2D 兜底）",
   "type": "module",
   "scripts": {
     "dev": "vite --host 0.0.0.0 --port 5191",
     "build": "vite build",
     "preview": "vite preview --host 0.0.0.0 --port 5192",
     "build:pois": "node scripts/build-pois.mjs",
-    "build:buildings": "node scripts/build-buildings.mjs"
+    "build:transit": "node scripts/build-transit.mjs",
+    "build:images": "node scripts/build-images.mjs",
+    "build:buildings": "node scripts/build-buildings.mjs",
+    "check:content": "node scripts/check-content.mjs",
+    "test:smoke": "node scripts/smoke-test.mjs"
   },
   "dependencies": {
     "leaflet": "^1.9.4",
@@ -18,6 +22,7 @@
   "devDependencies": {
     "geojson-vt": "^4.0.3",
     "playwright": "^1.65.1",
+    "sharp": "^0.34.5",
     "vite": "^8.4.0",
     "vt-pbf": "^3.1.3"
   }

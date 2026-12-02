@@ -1,0 +1,27 @@
+{
+  "id": "sci-tech",
+  "desc": "世纪广场旁的大型科普场馆，螺旋造型醒目，十多个展区覆盖自然与科技主题，适合亲子。",
+  "intro": [
+    "上海科技馆位于浦东新区世纪大道2000号，地处花木行政文化中心区，在世纪广场西侧，离世纪公园不远，是一座以科普教育为主的大型展馆，主题为“自然·人·科技”。建筑呈螺旋状从一层逐级升高到五层，寓意科技不断进步；中央巨大的玻璃球体则象征生命从水中诞生。这种充满未来感的造型，也让它经常成为影视作品的取景地。",
+    "科技馆于1996年立项、1998年开工，项目最初名为“上海科技城”。2001年10月，亚太经合组织（APEC）第九次领导人非正式会议在这里举行，同年12月18日科技馆正式对外开放；二期工程于2005年5月开放。2012年，它被核定为国家一级博物馆，后来又升级为国家5A级旅游景区。2023年3月31日起闭馆改造，2026年2月17日起重新面向公众试开放。",
+    "馆内设有十多个主题展区，内容涵盖生物、地壳、动物、地球家园、机器人、信息时代、宇航和人与健康等，还有专为孩子设置的彩虹儿童乐园；原“生物万象”展区自2026年4月1日起改为“雨林秘境”。此外还有IMAX立体巨幕影院、球幕影院、四维影院和太空影院4个科普影院，另设临时展厅。"
+  ],
+  "duration": "3–4 小时（带孩子可安排大半天）",
+  "bestTime": "工作日上午人相对少；周末、节假日和寒暑假亲子游客集中。",
+  "tips": [
+    "地铁2号线上海科技馆站紧邻场馆，8号口出站最近；4号线浦电路站也在步行范围内。",
+    "上海博物馆东馆就在马路对面，世纪公园也在附近，可以安排一整天串联游览。",
+    "展区多、面积大，带孩子参观可先挑好感兴趣的楼层和展区，再穿插安排影院场次。"
+  ],
+  "address": { "text": "浦东新区世纪大道2000号", "source": "OpenStreetMap" },
+  "hours": { "text": "周二至周日 09:00–17:15", "source": "OpenStreetMap", "sourceDate": null },
+  "price": { "text": "收费（具体票价请以官方公布为准）", "source": "OpenStreetMap", "sourceDate": null },
+  "caveat": "2023年起闭馆改造，2026年2月起试开放，展区与开放安排可能仍有调整，出行前请查看官方信息。",
+  "aliases": ["Shanghai Science and Technology Museum", "SSTM"],
+  "sources": [
+    { "label": "维基百科：上海科技馆", "url": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E7%A7%91%E6%8A%80%E9%A6%86" },
+    { "label": "维基百科（英文）：Shanghai Science and Technology Museum", "url": "https://en.wikipedia.org/wiki/Shanghai_Science_and_Technology_Museum" },
+    { "label": "Wikivoyage：Shanghai/Pudong", "url": "https://en.wikivoyage.org/wiki/Shanghai/Pudong" },
+    { "label": "OpenStreetMap", "url": "https://www.openstreetmap.org/way/43927496" }
+  ]
+}

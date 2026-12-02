@@ -3,7 +3,6 @@
   "id": "bund",
   "name": "外滩",
   "cat": "landmark",
-  "metro": "南京东路站（2、10号线）",
   "desc": "黄浦江西岸的万国建筑博览群，沿江分布着风格各异的近代建筑，隔江正对陆家嘴天际线。",
   "lat": 31.2408,
   "lng": 121.4857
@@ -20,7 +19,6 @@
   "id": "pearl",
   "name": "东方明珠广播电视塔",
   "cat": "landmark",
-  "metro": "陆家嘴站（2号线）",
   "desc": "1994年落成的电视塔，由大小球体串联而成，是浦东陆家嘴的标志性建筑。",
   "lat": 31.24195,
   "lng": 121.49526
@@ -29,7 +27,6 @@
   "id": "sh-tower",
   "name": "上海中心大厦",
   "cat": "landmark",
-  "metro": "陆家嘴站（2号线）",
   "desc": "高约632米的超高层建筑，螺旋上升的外形十分醒目，是中国第一高楼。",
   "lat": 31.23565,
   "lng": 121.50125
@@ -38,7 +35,6 @@
   "id": "wfc",
   "name": "上海环球金融中心",
   "cat": "landmark",
-  "metro": "陆家嘴站（2号线）",
   "desc": "因顶部梯形开口形似开瓶器而得名，与金茂大厦、上海中心大厦并称陆家嘴“三件套”。",
   "lat": 31.23658,
   "lng": 121.50304
@@ -47,7 +43,6 @@
   "id": "peoples-square",
   "name": "人民广场",
   "cat": "landmark",
-  "metro": "人民广场站（1、2、8号线）",
   "desc": "上海市中心的城市广场，周边集中了上海博物馆、上海大剧院等文化场馆，也是重要的地铁换乘枢纽。",
   "lat": 31.23389,
   "lng": 121.47099
@@ -55,8 +50,7 @@
  {
   "id": "nanjing-rd",
   "name": "南京路步行街",
-  "cat": "oldstreet",
-  "metro": "南京东路站（2、10号线）",
+  "cat": "shopping",
   "desc": "被称为“中华商业第一街”的步行商业街，从人民广场一带延伸向外滩，老字号与新店铺并存。",
   "lat": 31.23768,
   "lng": 121.4753
@@ -65,7 +59,6 @@
   "id": "yuyuan",
   "name": "豫园",
   "cat": "oldstreet",
-  "metro": "豫园站（10号线）",
   "desc": "始建于明代的江南古典园林，以假山、亭台和精巧的园中园闻名，旁边是热闹的豫园商城。",
   "lat": 31.22893,
   "lng": 121.48798
@@ -74,7 +67,6 @@
   "id": "xintiandi",
   "name": "新天地",
   "cat": "oldstreet",
-  "metro": "黄陂南路站（1号线）",
   "desc": "由石库门里弄改造而成的休闲街区，青砖红瓦的老房子里入驻了餐厅、咖啡馆和商店。",
   "lat": 31.22193,
   "lng": 121.47044
@@ -83,7 +75,6 @@
   "id": "tianzifang",
   "name": "田子坊",
   "cat": "oldstreet",
-  "metro": "打浦桥站（9号线）",
   "desc": "泰康路上由弄堂和旧厂房改造的创意街区，窄巷里分布着小店、画廊和咖啡馆。",
   "lat": 31.21034,
   "lng": 121.4641
@@ -100,7 +91,6 @@
   "id": "duolun",
   "name": "多伦路文化名人街",
   "cat": "oldstreet",
-  "metro": "虹口足球场站（3、8号线）",
   "desc": "虹口的一条短短的步行街，沿街保留着老房子和石库门，曾有多位近代文化名人在此居住。",
   "lat": 31.2657,
   "lng": 121.4773
@@ -125,7 +115,6 @@
   "id": "anfu",
   "name": "安福路",
   "cat": "oldstreet",
-  "metro": "常熟路站（1、7号线）",
   "desc": "梧桐树掩映的街道，沿街分布着咖啡馆、小剧场和设计小店，是文艺气息浓厚的街区。",
   "lat": 31.21562,
   "lng": 121.43804
@@ -142,7 +131,6 @@
   "id": "sh-museum",
   "name": "上海博物馆",
   "cat": "museum",
-  "metro": "人民广场站（1、2、8号线）",
   "desc": "位于人民广场的综合性博物馆，以中国古代青铜器、陶瓷、书画等藏品闻名，建筑外形取意“天圆地方”。",
   "lat": 31.23016,
   "lng": 121.471
@@ -151,7 +139,6 @@
   "id": "yida",
   "name": "中共一大会址纪念馆",
   "cat": "museum",
-  "metro": "黄陂南路站（1号线）",
   "desc": "1921年中国共产党第一次全国代表大会召开的地方，位于兴业路的石库门建筑中，现为纪念馆。",
   "lat": 31.22206,
   "lng": 121.47069
@@ -160,7 +147,6 @@
   "id": "planning",
   "name": "上海城市规划展示馆",
   "cat": "museum",
-  "metro": "人民广场站（1、2、8号线）",
   "desc": "位于人民广场东北侧，通过大型城市模型和展览，展示上海的城市发展与规划。",
   "lat": 31.23337,
   "lng": 121.47088
@@ -169,7 +155,6 @@
   "id": "sci-tech",
   "name": "上海科技馆",
   "cat": "museum",
-  "metro": "上海科技馆站（2号线）",
   "desc": "位于浦东世纪公园附近的综合性科普场馆，展览覆盖多个科学主题，适合带孩子参观。",
   "lat": 31.2206,
   "lng": 121.53673
@@ -178,7 +163,6 @@
   "id": "cafa",
   "name": "中华艺术宫",
   "cat": "museum",
-  "metro": "中华艺术宫站（8号线）",
   "desc": "由2010年世博会中国馆改建而成，红色斗冠造型的建筑内展出近现代艺术作品。",
   "lat": 31.18648,
   "lng": 121.48993
@@ -187,7 +171,6 @@
   "id": "nature-museum",
   "name": "上海自然博物馆",
   "cat": "museum",
-  "metro": "自然博物馆站（13号线）",
   "desc": "位于静安雕塑公园内的自然类博物馆，建筑外形的灵感来自螺旋形的鹦鹉螺。",
   "lat": 31.23687,
   "lng": 121.4577
@@ -196,7 +179,6 @@
   "id": "jewish",
   "name": "上海犹太难民纪念馆",
   "cat": "museum",
-  "metro": "提篮桥站（12号线）",
   "desc": "位于提篮桥地区，讲述二战期间上海接纳欧洲犹太难民的历史，馆址为原摩西会堂。",
   "lat": 31.25615,
   "lng": 121.50482
@@ -205,7 +187,6 @@
   "id": "century-park",
   "name": "世纪公园",
   "cat": "park",
-  "metro": "世纪公园站（2号线）",
   "desc": "浦东的大型综合性城市公园，有草坪、湖泊和林地，适合散步和野餐。",
   "lat": 31.2188,
   "lng": 121.54863
@@ -230,7 +211,6 @@
   "id": "luxun-park",
   "name": "鲁迅公园",
   "cat": "park",
-  "metro": "虹口足球场站（3、8号线）",
   "desc": "原名虹口公园，园内有鲁迅墓和纪念馆，是虹口居民日常散步休闲的地方。",
   "lat": 31.27397,
   "lng": 121.47816
@@ -255,7 +235,6 @@
   "id": "chenghuangmiao",
   "name": "城隍庙小吃街",
   "cat": "food",
-  "metro": "豫园站（10号线）",
   "desc": "豫园商城周边的传统小吃聚集地，小笼包、各式点心和老字号餐厅集中在这里。",
   "lat": 31.22788,
   "lng": 121.48819
@@ -272,7 +251,6 @@
   "id": "huanghe-rd",
   "name": "黄河路美食街",
   "cat": "food",
-  "metro": "人民广场站（1、2、8号线）",
   "desc": "紧挨国际饭店和人民公园的老牌美食街，沿街餐馆以沪菜等菜系为主。",
   "lat": 31.23907,
   "lng": 121.46486
@@ -281,7 +259,6 @@
   "id": "wujiang-rd",
   "name": "吴江路休闲街",
   "cat": "food",
-  "metro": "南京西路站（2、12、13号线）",
   "desc": "靠近南京西路商圈的步行街，两侧分布着小吃店、餐厅和特色小店。",
   "lat": 31.23171,
   "lng": 121.45577
@@ -290,7 +267,6 @@
   "id": "lujiazui-riverside",
   "name": "陆家嘴滨江大道",
   "cat": "night",
-  "metro": "陆家嘴站（2号线）",
   "desc": "沿浦东一侧江岸的滨水步道，夜晚可以隔江欣赏外滩万国建筑群的灯光。",
   "lat": 31.23574,
   "lng": 121.49487
@@ -314,7 +290,7 @@
  {
   "id": "west-bund",
   "name": "徐汇滨江（西岸）",
-  "cat": "night",
+  "cat": "park",
   "desc": "黄浦江西岸的滨江公共空间，沿江步道和工业遗存改造的艺术场馆连成一线，夜晚江景舒适。",
   "lat": 31.17004,
   "lng": 121.4561
@@ -326,5 +302,605 @@
   "desc": "1991年通车的黄浦江斜拉桥，是上海早期的跨江大桥之一，夜晚桥身灯光亮起十分醒目。",
   "lat": 31.20753,
   "lng": 121.50093
+ },
+ {
+  "id": "jinmao",
+  "name": "金茂大厦",
+  "cat": "landmark",
+  "desc": "",
+  "lat": 31.23725,
+  "lng": 121.50142
+ },
+ {
+  "id": "jingan-temple",
+  "name": "静安寺",
+  "cat": "landmark",
+  "desc": "",
+  "lat": 31.22521,
+  "lng": 121.44079
+ },
+ {
+  "id": "jade-buddha",
+  "name": "玉佛禅寺",
+  "cat": "landmark",
+  "desc": "",
+  "lat": 31.24369,
+  "lng": 121.43978
+ },
+ {
+  "id": "longhua",
+  "name": "龙华寺",
+  "cat": "landmark",
+  "desc": "",
+  "lat": 31.17679,
+  "lng": 121.44725
+ },
+ {
+  "id": "xujiahui-cathedral",
+  "name": "徐家汇天主堂",
+  "cat": "landmark",
+  "desc": "",
+  "lat": 31.19306,
+  "lng": 121.43139
+ },
+ {
+  "id": "peace-hotel",
+  "name": "和平饭店",
+  "cat": "landmark",
+  "desc": "",
+  "lat": 31.24113,
+  "lng": 121.48461
+ },
+ {
+  "id": "grand-theatre",
+  "name": "上海大剧院",
+  "cat": "landmark",
+  "desc": "",
+  "lat": 31.23149,
+  "lng": 121.46731
+ },
+ {
+  "id": "exhibition-centre",
+  "name": "上海展览中心",
+  "cat": "landmark",
+  "desc": "",
+  "lat": 31.2261,
+  "lng": 121.44805
+ },
+ {
+  "id": "great-world",
+  "name": "大世界",
+  "cat": "landmark",
+  "desc": "",
+  "lat": 31.2302,
+  "lng": 121.4748
+ },
+ {
+  "id": "concert-hall",
+  "name": "上海音乐厅",
+  "cat": "landmark",
+  "desc": "",
+  "lat": 31.22893,
+  "lng": 121.47332
+ },
+ {
+  "id": "park-hotel",
+  "name": "国际饭店",
+  "cat": "landmark",
+  "desc": "",
+  "lat": 31.2356,
+  "lng": 121.46699
+ },
+ {
+  "id": "museum-east",
+  "name": "上海博物馆东馆",
+  "cat": "museum",
+  "desc": "",
+  "lat": 31.22212,
+  "lng": 121.53436
+ },
+ {
+  "id": "psa",
+  "name": "上海当代艺术博物馆",
+  "cat": "museum",
+  "desc": "",
+  "lat": 31.20306,
+  "lng": 121.4939
+ },
+ {
+  "id": "long-museum",
+  "name": "龙美术馆（西岸馆）",
+  "cat": "museum",
+  "desc": "",
+  "lat": 31.18589,
+  "lng": 121.46017
+ },
+ {
+  "id": "museum-pudong",
+  "name": "浦东美术馆",
+  "cat": "museum",
+  "desc": "",
+  "lat": 31.24031,
+  "lng": 121.49197
+ },
+ {
+  "id": "astronomy",
+  "name": "上海天文馆",
+  "cat": "museum",
+  "desc": "",
+  "lat": 30.91513,
+  "lng": 121.92259
+ },
+ {
+  "id": "history-museum",
+  "name": "上海市历史博物馆",
+  "cat": "museum",
+  "desc": "",
+  "lat": 31.23262,
+  "lng": 121.46662
+ },
+ {
+  "id": "post-museum",
+  "name": "上海邮政博物馆",
+  "cat": "museum",
+  "desc": "",
+  "lat": 31.24641,
+  "lng": 121.48075
+ },
+ {
+  "id": "west-bund-museum",
+  "name": "西岸美术馆",
+  "cat": "museum",
+  "desc": "",
+  "lat": 31.16962,
+  "lng": 121.45929
+ },
+ {
+  "id": "glass-museum",
+  "name": "上海玻璃博物馆",
+  "cat": "museum",
+  "desc": "",
+  "lat": 31.34568,
+  "lng": 121.46732
+ },
+ {
+  "id": "aquarium",
+  "name": "上海海洋水族馆",
+  "cat": "museum",
+  "desc": "",
+  "lat": 31.24265,
+  "lng": 121.49728
+ },
+ {
+  "id": "soong-chingling",
+  "name": "宋庆龄故居",
+  "cat": "museum",
+  "desc": "",
+  "lat": 31.20577,
+  "lng": 121.43442
+ },
+ {
+  "id": "sun-yatsen",
+  "name": "孙中山故居纪念馆",
+  "cat": "museum",
+  "desc": "",
+  "lat": 31.21806,
+  "lng": 121.46319
+ },
+ {
+  "id": "sihang",
+  "name": "四行仓库抗战纪念馆",
+  "cat": "museum",
+  "desc": "",
+  "lat": 31.24208,
+  "lng": 121.46694
+ },
+ {
+  "id": "expo-museum",
+  "name": "世博会博物馆",
+  "cat": "museum",
+  "desc": "",
+  "lat": 31.19637,
+  "lng": 121.47767
+ },
+ {
+  "id": "xujiahui-library",
+  "name": "徐家汇藏书楼",
+  "cat": "museum",
+  "desc": "",
+  "lat": 31.19393,
+  "lng": 121.43295
+ },
+ {
+  "id": "wukang-rd",
+  "name": "武康路",
+  "cat": "oldstreet",
+  "desc": "",
+  "lat": 31.21032,
+  "lng": 121.43578
+ },
+ {
+  "id": "yuyuan-rd",
+  "name": "愚园路",
+  "cat": "oldstreet",
+  "desc": "",
+  "lat": 31.2229,
+  "lng": 121.4321
+ },
+ {
+  "id": "shanyin-rd",
+  "name": "山阴路",
+  "cat": "oldstreet",
+  "desc": "",
+  "lat": 31.26816,
+  "lng": 121.48024
+ },
+ {
+  "id": "bugaoli",
+  "name": "步高里",
+  "cat": "oldstreet",
+  "desc": "",
+  "lat": 31.20902,
+  "lng": 121.45785
+ },
+ {
+  "id": "zhangyuan",
+  "name": "张园",
+  "cat": "oldstreet",
+  "desc": "",
+  "lat": 31.2303,
+  "lng": 121.4561
+ },
+ {
+  "id": "moller-villa",
+  "name": "马勒别墅",
+  "cat": "oldstreet",
+  "desc": "",
+  "lat": 31.22469,
+  "lng": 121.45188
+ },
+ {
+  "id": "hengshan-rd",
+  "name": "衡山路",
+  "cat": "oldstreet",
+  "desc": "",
+  "lat": 31.20404,
+  "lng": 121.44014
+ },
+ {
+  "id": "shouning-rd",
+  "name": "寿宁路",
+  "cat": "food",
+  "desc": "",
+  "lat": 31.22581,
+  "lng": 121.47755
+ },
+ {
+  "id": "nanxiang",
+  "name": "南翔馒头店（豫园）",
+  "cat": "food",
+  "desc": "",
+  "lat": 31.22853,
+  "lng": 121.4871
+ },
+ {
+  "id": "zhapu-rd",
+  "name": "乍浦路",
+  "cat": "food",
+  "desc": "",
+  "lat": 31.25013,
+  "lng": 121.48284
+ },
+ {
+  "id": "chenshan",
+  "name": "辰山植物园",
+  "cat": "park",
+  "desc": "",
+  "lat": 31.07798,
+  "lng": 121.17852
+ },
+ {
+  "id": "zhongshan-park",
+  "name": "中山公园",
+  "cat": "park",
+  "desc": "",
+  "lat": 31.22332,
+  "lng": 121.41562
+ },
+ {
+  "id": "renmin-park",
+  "name": "人民公园",
+  "cat": "park",
+  "desc": "",
+  "lat": 31.23401,
+  "lng": 121.4688
+ },
+ {
+  "id": "expo-culture-park",
+  "name": "世博文化公园",
+  "cat": "park",
+  "desc": "",
+  "lat": 31.18155,
+  "lng": 121.47365
+ },
+ {
+  "id": "paotaiwan",
+  "name": "吴淞炮台湾湿地森林公园",
+  "cat": "park",
+  "desc": "",
+  "lat": 31.39923,
+  "lng": 121.50541
+ },
+ {
+  "id": "gucun",
+  "name": "顾村公园",
+  "cat": "park",
+  "desc": "",
+  "lat": 31.34292,
+  "lng": 121.37051
+ },
+ {
+  "id": "shanghai-zoo",
+  "name": "上海动物园",
+  "cat": "park",
+  "desc": "",
+  "lat": 31.19512,
+  "lng": 121.35791
+ },
+ {
+  "id": "changfeng",
+  "name": "长风公园",
+  "cat": "park",
+  "desc": "",
+  "lat": 31.22714,
+  "lng": 121.39475
+ },
+ {
+  "id": "sculpture-park",
+  "name": "静安雕塑公园",
+  "cat": "park",
+  "desc": "",
+  "lat": 31.2367,
+  "lng": 121.45947
+ },
+ {
+  "id": "jingan-park",
+  "name": "静安公园",
+  "cat": "park",
+  "desc": "",
+  "lat": 31.22387,
+  "lng": 121.44223
+ },
+ {
+  "id": "lujiazui-green",
+  "name": "陆家嘴中心绿地",
+  "cat": "park",
+  "desc": "",
+  "lat": 31.24016,
+  "lng": 121.50164
+ },
+ {
+  "id": "yongkang-rd",
+  "name": "永康路",
+  "cat": "night",
+  "desc": "",
+  "lat": 31.21195,
+  "lng": 121.45136
+ },
+ {
+  "id": "yangpu-bridge",
+  "name": "杨浦大桥",
+  "cat": "night",
+  "desc": "",
+  "lat": 31.25725,
+  "lng": 121.54125
+ },
+ {
+  "id": "lupu-bridge",
+  "name": "卢浦大桥",
+  "cat": "night",
+  "desc": "",
+  "lat": 31.19069,
+  "lng": 121.4766
+ },
+ {
+  "id": "circus",
+  "name": "上海马戏城",
+  "cat": "night",
+  "desc": "",
+  "lat": 31.28001,
+  "lng": 121.44693
+ },
+ {
+  "id": "nanjing-west",
+  "name": "南京西路",
+  "cat": "shopping",
+  "desc": "",
+  "lat": 31.23234,
+  "lng": 121.45576
+ },
+ {
+  "id": "huaihai-rd",
+  "name": "淮海中路",
+  "cat": "shopping",
+  "desc": "",
+  "lat": 31.22111,
+  "lng": 121.46023
+ },
+ {
+  "id": "xujiahui",
+  "name": "徐家汇商圈",
+  "cat": "shopping",
+  "desc": "",
+  "lat": 31.1957,
+  "lng": 121.4339
+ },
+ {
+  "id": "ifc-mall",
+  "name": "上海国金中心",
+  "cat": "shopping",
+  "desc": "",
+  "lat": 31.23836,
+  "lng": 121.49787
+ },
+ {
+  "id": "qiantan-taikooli",
+  "name": "前滩太古里",
+  "cat": "shopping",
+  "desc": "",
+  "lat": 31.15503,
+  "lng": 121.47699
+ },
+ {
+  "id": "global-harbor",
+  "name": "上海环球港",
+  "cat": "shopping",
+  "desc": "",
+  "lat": 31.23417,
+  "lng": 121.40789
+ },
+ {
+  "id": "m50",
+  "name": "M50创意园",
+  "cat": "niche",
+  "desc": "",
+  "lat": 31.24988,
+  "lng": 121.44474
+ },
+ {
+  "id": "laochangfang",
+  "name": "1933老场坊",
+  "cat": "niche",
+  "desc": "",
+  "lat": 31.25663,
+  "lng": 121.48785
+ },
+ {
+  "id": "tianai-rd",
+  "name": "甜爱路",
+  "cat": "niche",
+  "desc": "",
+  "lat": 31.26833,
+  "lng": 121.47918
+ },
+ {
+  "id": "columbia-circle",
+  "name": "上生·新所",
+  "cat": "niche",
+  "desc": "",
+  "lat": 31.21016,
+  "lng": 121.42351
+ },
+ {
+  "id": "bund-tunnel",
+  "name": "外滩观光隧道",
+  "cat": "niche",
+  "desc": "",
+  "lat": 31.24155,
+  "lng": 121.48609
+ },
+ {
+  "id": "zhujiajiao",
+  "name": "朱家角古镇",
+  "cat": "daytrip",
+  "desc": "",
+  "lat": 31.11635,
+  "lng": 121.04921
+ },
+ {
+  "id": "qibao",
+  "name": "七宝古镇",
+  "cat": "daytrip",
+  "desc": "",
+  "lat": 31.15364,
+  "lng": 121.35014
+ },
+ {
+  "id": "fengjing",
+  "name": "枫泾古镇",
+  "cat": "daytrip",
+  "desc": "",
+  "lat": 30.88954,
+  "lng": 121.01312
+ },
+ {
+  "id": "disney",
+  "name": "上海迪士尼乐园",
+  "cat": "daytrip",
+  "desc": "",
+  "lat": 31.14625,
+  "lng": 121.65628
+ },
+ {
+  "id": "xinchang",
+  "name": "新场古镇",
+  "cat": "daytrip",
+  "desc": "",
+  "lat": 31.02698,
+  "lng": 121.64233
+ },
+ {
+  "id": "sheshan",
+  "name": "佘山",
+  "cat": "daytrip",
+  "desc": "",
+  "lat": 31.09631,
+  "lng": 121.18795
+ },
+ {
+  "id": "thames-town",
+  "name": "泰晤士小镇",
+  "cat": "daytrip",
+  "desc": "",
+  "lat": 31.03492,
+  "lng": 121.191
+ },
+ {
+  "id": "wildlife-park",
+  "name": "上海野生动物园",
+  "cat": "daytrip",
+  "desc": "",
+  "lat": 31.05738,
+  "lng": 121.71664
+ },
+ {
+  "id": "zuibaichi",
+  "name": "醉白池",
+  "cat": "daytrip",
+  "desc": "",
+  "lat": 31.0036,
+  "lng": 121.22665
+ },
+ {
+  "id": "fangta",
+  "name": "方塔园",
+  "cat": "daytrip",
+  "desc": "",
+  "lat": 31.00662,
+  "lng": 121.24216
+ },
+ {
+  "id": "guyi",
+  "name": "古猗园",
+  "cat": "daytrip",
+  "desc": "",
+  "lat": 31.29383,
+  "lng": 121.31186
+ },
+ {
+  "id": "jiading-confucius",
+  "name": "嘉定孔庙",
+  "cat": "daytrip",
+  "desc": "",
+  "lat": 31.38345,
+  "lng": 121.24852
+ },
+ {
+  "id": "circuit",
+  "name": "上海国际赛车场",
+  "cat": "daytrip",
+  "desc": "",
+  "lat": 31.33998,
+  "lng": 121.2196
  }
 ]

@@ -4,6 +4,7 @@ import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import POIS from '../data/pois.json';
 import { CATEGORIES } from '../data/routes.js';
+import { declutter, throttled } from '../declutter.js';
 
 const CAT = Object.fromEntries(CATEGORIES.map((c) => [c.id, c]));
 const POI = Object.fromEntries(POIS.map((p) => [p.id, p]));
@@ -112,6 +113,25 @@ export async function createLiteEngine(container, env) {
   });
 
   const refresh = () => entries.forEach(decorate);
+
+  // 标记互相遮挡时，次要的景点只显示一个小圆点（放大地图后会恢复成完整标记）
+  const ORDER = POIS.map((p) => p.id);
+  function relayout() {
+    const size = map.getSize();
+    const visible = ORDER.filter((id) => poiLayer.hasLayer(entries.get(id).marker));
+    const dots = declutter(
+      visible,
+      (id) => {
+        const pt = map.latLngToContainerPoint(latlngOf(POI[id]));
+        return pt.x < -60 || pt.y < -80 || pt.x > size.x + 60 || pt.y > size.y + 40 ? null : pt;
+      },
+      { keep: selectedId },
+    );
+    entries.forEach(({ marker }, id) => marker.getElement()?.classList.toggle('is-dot', dots.has(id)));
+  }
+  const relayoutSoon = throttled(relayout);
+  map.on('zoomend moveend resize', relayout);
+  map.on('zoom', relayoutSoon);
 
   function updateLabels() {
     const z = map.getZoom();
@@ -282,10 +302,12 @@ export async function createLiteEngine(container, env) {
         if (ids.has(id) && !on) poiLayer.addLayer(marker);
         else if (!ids.has(id) && on) poiLayer.removeLayer(marker);
       });
+      relayout();
     },
     setSelected(id) {
       selectedId = id;
       refresh();
+      relayout();
     },
     setHover(id) {
       entries.forEach(({ marker }, k) => marker.getElement()?.querySelector('.pin')?.classList.toggle('is-hover', k === id));

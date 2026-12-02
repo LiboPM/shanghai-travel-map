@@ -1,0 +1,28 @@
+{
+  "id": "aquarium",
+  "desc": "东方明珠旁的大型水族馆，设有9个主题展区，168米长的海底隧道可近看鲨鱼。",
+  "intro": [
+    "上海海洋水族馆位于浦东陆家嘴核心区、东方明珠电视塔东侧，是一座公共水生生物博物馆，也是上海重要的旅游景点之一。场馆于2002年2月对公众开放，建筑面积20500平方米，其中展区12000平方米，展览分布在两层楼里。",
+    "馆内分为中国区、南美洲区、澳洲区、非洲区、东南亚区、冷水区、南极区、海岸区和深海区9个主题展区。展出的动物既有扬子鳄、中华鲟、中国大鲵等中国本土物种，也有洪堡企鹅、麦哲伦企鹅、斑海豹、绿海龟、叶海龙和多种水母，还有沙虎鲨、豹纹鲨等鲨鱼以及多种鳐鱼。",
+    "馆内还有一条长168米的海底隧道，沿途依次经过海岸礁石、开阔大洋、海藻洞、鲨鱼湾和珊瑚礁等场景，是世界上最长的同类隧道之一。走在玻璃隧道里，可以近距离观看鲨鱼。"
+  ],
+  "duration": "2 小时左右",
+  "bestTime": "工作日上午人少；室内场馆，雨天或盛夏都适合，暑假和长假期间客流较大。",
+  "tips": [
+    "地铁2号线陆家嘴站1号口出站，朝东方明珠方向走，水族馆就在右手边。",
+    "从浦西外滩可乘外滩观光隧道过江，出口离水族馆很近。",
+    "临近闭馆前会停止售票和入馆，傍晚前往请预留足够时间。",
+    "东方明珠、陆家嘴滨江大道都在附近，可安排在同一天游览。"
+  ],
+  "address": { "text": "浦东新区陆家嘴环路1388号", "source": "OpenStreetMap / Wikivoyage" },
+  "hours": { "text": "09:00–18:00（夏季延长至 21:00）", "source": "OpenStreetMap / Wikivoyage", "sourceDate": null },
+  "price": null,
+  "caveat": "节假日和特殊活动日开放时间可能调整，请以官方公告为准。",
+  "aliases": ["Shanghai Ocean Aquarium"],
+  "sources": [
+    { "label": "维基百科：上海海洋水族馆", "url": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E6%B5%B7%E6%B4%8B%E6%B0%B4%E6%97%8F%E9%A6%86" },
+    { "label": "英文维基百科：Shanghai Ocean Aquarium", "url": "https://en.wikipedia.org/wiki/Shanghai_Ocean_Aquarium" },
+    { "label": "Wikivoyage：Shanghai/Pudong", "url": "https://en.wikivoyage.org/wiki/Shanghai/Pudong" },
+    { "label": "OpenStreetMap", "url": "https://www.openstreetmap.org/way/404676268" }
+  ]
+}

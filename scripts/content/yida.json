@@ -1,0 +1,28 @@
+{
+  "id": "yida",
+  "desc": "1921年中国共产党第一次全国代表大会召开的地方，位于兴业路的石库门建筑中，现为纪念馆。",
+  "intro": [
+    "中共一大会址纪念馆位于黄浦区兴业路，就在新天地东侧。会址是两幢并排的两层石库门住宅，1921年7月，中国共产党第一次全国代表大会在76号楼下的客堂间举行。纪念馆的展陈涉及中国近代史、上海城市史和中共建党的经过，是上海红色旅游的重要一站。",
+    "这处房子建于1920年，当时属于法租界的望志路，李汉俊和兄长李书城租下作为寓所。一大开会期间，7月30日晚会场被法租界警探察觉，会议随即中止，随后转到浙江嘉兴南湖的一艘游船上继续举行。此后房屋几经转租和改建，一度成了面坊。1950年起，有关方面通过多方查访和当事人辨认寻找会址，1956年经董必武实地踏勘，确定会场在76号楼下，并按原貌复原陈设。1961年，会址被列入第一批全国重点文物保护单位，同年正式向社会开放。",
+    "会址的清水砖墙由青砖和红砖交错砌成，黑漆大门上装着铜环，门楣上方饰有拱形堆塑。进门是天井，穿过玻璃长窗便是当年李汉俊寓所的客厅，也就是一大会场，屋内的长餐桌、圆凳、茶具和花瓶都按开会时的样子仿制摆放。2021年6月，在黄陂南路与兴业路路口东侧新建的中国共产党第一次全国代表大会纪念馆正式开放，基本陈列展出612件文物展品，可与会址一并参观。"
+  ],
+  "duration": "1–2 小时",
+  "bestTime": "工作日上午人相对少，参观更从容；周末和节假日参观者较多。",
+  "tips": [
+    "地铁一大会址·黄陂南路站（1、14号线）和一大会址·新天地站（10、13号线）分别在纪念馆北侧和南侧，步行即可到达。",
+    "可与紧邻的新天地连在一起游览。",
+    "这里是革命纪念地，参观时请保持安静、衣着得体。",
+    "近年参观人数增长明显，尽量避开节假日前往。"
+  ],
+  "address": { "text": "黄浦区兴业路76号", "source": "维基百科 / Wikivoyage" },
+  "hours": { "text": "周二至周日 09:00–17:00", "source": "OpenStreetMap", "sourceDate": null },
+  "price": { "text": "免费", "source": "Wikivoyage", "sourceDate": null },
+  "caveat": null,
+  "aliases": ["中共一大会址", "中共一大纪念馆", "Site of the First National Congress of the Chinese Communist Party"],
+  "sources": [
+    { "label": "维基百科：中国共产党第一次全国代表大会会址", "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%85%A8%E5%9B%BD%E4%BB%A3%E8%A1%A8%E5%A4%A7%E4%BC%9A%E4%BC%9A%E5%9D%80" },
+    { "label": "英文维基百科：Site of the First National Congress of the Chinese Communist Party", "url": "https://en.wikipedia.org/wiki/Site_of_the_First_National_Congress_of_the_Chinese_Communist_Party" },
+    { "label": "Wikivoyage：Shanghai/French Concession", "url": "https://en.wikivoyage.org/wiki/Shanghai/French_Concession" },
+    { "label": "OpenStreetMap", "url": "https://www.openstreetmap.org/way/435452367" }
+  ]
+}

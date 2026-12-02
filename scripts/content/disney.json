@@ -1,0 +1,29 @@
+{
+  "id": "disney",
+  "desc": "中国大陆第一座迪士尼乐园，单一乐园面积居全球迪士尼乐园之首，现有八大主题园区。",
+  "intro": [
+    "上海迪士尼乐园位于浦东新区川沙新镇，是上海迪士尼度假区的核心，由华特迪士尼公司与上海申迪集团合资建设和运营。它是全球第六座、亚洲第三座、中国大陆第一座迪士尼乐园，以单一乐园面积计，在全球迪士尼乐园中最大。乐园2011年4月动工，2016年6月16日正式开园，2024年接待游客量居中国主题乐园首位。",
+    "与其他迪士尼乐园相比，这里改动不少：入口区是“米奇大街”而非传统的美国小镇大街；园区中心不是城堡，而是由多座小花园组成的“奇想花园”，其中的十二朋友园把十二生肖与迪士尼角色结合在一起；园内也没有环绕园区的小火车。开园时有六个主题园区，2018年玩具总动员园开放，2023年12月疯狂动物城开园，形成今天的八大园区。",
+    "梦幻世界的奇幻童话城堡可以入内参观，晶彩奇航的游船会穿行城堡内外，七个小矮人矿山车也在这一区；宝藏湾是迪士尼首个海盗主题园区，招牌项目是“加勒比海盗：沉落宝藏之战”；明日世界有半室内过山车“创极速光轮”；探险岛则有雷鸣山漂流和“翱翔·飞越地平线”。园内还融入了中国元素，比如奇想花园里中式园林风格的漫月食府。"
+  ],
+  "duration": "一整天",
+  "bestTime": "非节假日的工作日相对人少；建议开园前到达，晚上可留下看夜间演出“奇梦之光幻影秀”。",
+  "tips": [
+    "地铁11号线迪士尼站出站后步行可达乐园。",
+    "明日世界和玩具总动员园里的部分互动游戏需要额外付费。",
+    "门票实行实名制，2024年12月23日起每张证件同一入园日只能购买1张，购票和入园都要带好证件。",
+    "门票售出后最多可改期两次；2026年1月12日起，未改期的门票可按阶梯标准退票，到访当天不能退。"
+  ],
+  "address": { "text": "浦东新区申迪北路753号", "source": "OpenStreetMap" },
+  "hours": { "text": "08:00–20:30", "source": "Wikivoyage", "sourceDate": "2021-07-04" },
+  "price": null,
+  "caveat": null,
+  "aliases": ["Shanghai Disneyland", "上海迪士尼"],
+  "sources": [
+    { "label": "维基百科：上海迪士尼乐园", "url": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E8%BF%AA%E5%A3%AB%E5%B0%BC%E6%A8%82%E5%9C%92" },
+    { "label": "维基百科（英文）：Shanghai Disneyland", "url": "https://en.wikipedia.org/wiki/Shanghai_Disneyland" },
+    { "label": "Wikivoyage：Shanghai/Pudong", "url": "https://en.wikivoyage.org/wiki/Shanghai/Pudong" },
+    { "label": "Wikivoyage：Shanghai/Nanhui", "url": "https://en.wikivoyage.org/wiki/Shanghai/Nanhui" },
+    { "label": "OpenStreetMap", "url": "https://www.openstreetmap.org/way/494725605" }
+  ]
+}

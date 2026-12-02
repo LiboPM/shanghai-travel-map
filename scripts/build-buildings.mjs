@@ -6,8 +6,8 @@ import geojsonvt from 'geojson-vt';
 import vtpbf from 'vt-pbf';
 import { wgs84ToGcj02 } from '../src/geo.js';
 
-// 覆盖三条一日路线与市中心主要景点（WGS-84：南、西、北、东）
-const BBOX = { s: 31.195, w: 121.43, n: 31.265, e: 121.535 };
+// 覆盖全部市区一日路线（含西岸、虹口）与市中心主要景点（WGS-84：南、西、北、东）
+const BBOX = { s: 31.16, w: 121.415, n: 31.28, e: 121.545 };
 const MIN_Z = 13;
 const MAX_Z = 15;
 // z13–14 只保留高层建筑（天际线），z15 包含全部建筑

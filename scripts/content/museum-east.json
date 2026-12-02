@@ -1,0 +1,28 @@
+{
+  "id": "museum-east",
+  "desc": "浦东世纪大道旁的上海博物馆新馆区，以中国古代艺术为主，青铜、玉器、陶瓷、书法展陈丰富。",
+  "intro": [
+    "上海博物馆东馆（简称上博东馆）是上海博物馆在浦东新区花木街道的馆区，北临世纪大道，西靠杨高南路，东邻丁香路，与上海科技馆、东方艺术中心隔街相望。这里的展陈以中国古代艺术为主，青铜器、玉器、陶瓷和书法都是重点门类。",
+    "东馆由同济大学的设计团队设计，占地约46000平方米，总建筑面积11.32万平方米，约为人民广场本馆的3倍，其中展示陈列区约3.36万平方米；建筑地上6层、地下2层，高近45米。项目2015年开始筹备，2017年9月动工，2020年底主体钢结构封顶。2024年2月2日，中国古代青铜馆率先试开放，此后各展馆陆续开放，同年12月3日东馆宣告全面开放。",
+    "馆内的展馆包括中国古代青铜馆、中国古代雕塑馆，以及2024年11月落成的赵朴初书法艺术馆等。东馆体量大、展厅多，建议预留充足时间，按兴趣挑选几个重点展馆细看；想听讲解的话，馆内提供中文和外语语音导览。"
+  ],
+  "duration": "3 小时至半天",
+  "bestTime": "工作日开馆后不久较从容；周末和节假日参观者多，宜提早预约。",
+  "tips": [
+    "参观需提前通过博物馆的微信小程序预约，每日入馆人数设有上限。",
+    "东馆就在上海科技馆西侧的马路对面，乘地铁2号线到上海科技馆站从8号口出站最近；4号线向城路站也在步行范围内。",
+    "可与上海科技馆、世纪公园安排在同一天游览。"
+  ],
+  "address": { "text": "浦东新区世纪大道1952号", "source": "Wikidata / Wikivoyage" },
+  "hours": { "text": "10:00–18:00（17:00 停止入场），周二闭馆（逢法定节假日除外）", "source": "Wikivoyage", "sourceDate": "2024-02-16" },
+  "price": { "text": "免费；语音导览中文 ¥20、外语 ¥40", "source": "Wikivoyage / OpenStreetMap", "sourceDate": "2024-02-16" },
+  "caveat": "需提前预约；开放时间与导览价格来自2024年初的资料，出行前请以官方公布为准。",
+  "aliases": ["Shanghai Museum East", "上博东馆"],
+  "sources": [
+    { "label": "维基百科：上海博物馆东馆", "url": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E5%8D%9A%E7%89%A9%E9%A6%86%E4%B8%9C%E9%A6%86" },
+    { "label": "维基百科（英文）：Shanghai Museum East", "url": "https://en.wikipedia.org/wiki/Shanghai_Museum_East" },
+    { "label": "Wikivoyage：Shanghai/Pudong", "url": "https://en.wikivoyage.org/wiki/Shanghai/Pudong" },
+    { "label": "OpenStreetMap", "url": "https://www.openstreetmap.org/way/1034667864" },
+    { "label": "Wikidata：Q124211936", "url": "https://www.wikidata.org/wiki/Q124211936" }
+  ]
+}

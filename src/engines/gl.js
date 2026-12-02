@@ -7,6 +7,7 @@ import 'maplibre-gl/dist/maplibre-gl.css';
 import POIS from '../data/pois.json';
 import { CATEGORIES } from '../data/routes.js';
 import BMETA from '../data/buildings-meta.json';
+import { declutter, throttled } from '../declutter.js';
 
 const CAT = Object.fromEntries(CATEGORIES.map((c) => [c.id, c]));
 const POI = Object.fromEntries(POIS.map((p) => [p.id, p]));
@@ -504,6 +505,7 @@ export async function createGlEngine(container, env) {
       if (!want && e.on) e.marker.remove();
       e.on = want;
     });
+    relayout();
   }
 
   let selectedId = null;
@@ -513,7 +515,29 @@ export async function createGlEngine(container, env) {
       e.el.classList.toggle('is-selected', k === id);
       e.el.style.zIndex = k === id ? '5' : '';
     });
+    relayout();
   }
+
+  // 标记互相遮挡时，次要的景点只显示一个小圆点（放大地图后会恢复成完整标记）
+  const ORDER = POIS.map((p) => p.id);
+  function relayout() {
+    const { width, height } = map.getCanvas().getBoundingClientRect();
+    const visible = ORDER.filter((id) => entries.get(id).on);
+    const dots = declutter(
+      visible,
+      (id) => {
+        const p = POI[id];
+        const pt = map.project([p.lng, p.lat]);
+        return pt.x < -60 || pt.y < -80 || pt.x > width + 60 || pt.y > height + 40 ? null : pt;
+      },
+      { keep: selectedId },
+    );
+    entries.forEach((e, id) => e.el.classList.toggle('is-dot', dots.has(id)));
+  }
+  const relayoutSoon = throttled(relayout);
+  map.on('move', relayoutSoon);
+  map.on('moveend', relayout);
+  map.on('resize', relayout);
 
   function setHover(id) {
     entries.forEach((e, k) => e.el.classList.toggle('is-hover', k === id));

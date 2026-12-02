@@ -1,0 +1,27 @@
+{
+  "id": "wukang",
+  "desc": "淮海中路与武康路路口的楔形老公寓，建于1924年，出自建筑师邬达克之手。",
+  "intro": [
+    "武康大楼位于徐汇区淮海中路与武康路交会的路口，地处武康路南端，原名诺曼底公寓，又称东美特公寓。大楼建在一块呈锐角的地块上，平面呈楔形，让人联想到纽约的熨斗大厦，从某个方向看去又像一艘船。",
+    "大楼建于1924年，由万国储蓄会出资、匈牙利籍建筑师邬达克设计，是上海第一座外廊式公寓大楼，早年住户多是洋行和外商的高级职员。1953年更名为武康大楼，此后赵丹、王人美、秦怡、孙道临、郑君里等不少文艺界人士曾在此居住。1994年入选第二批上海市优秀历史建筑，2019年又进行了全面修缮。截至2020年，武康大楼仍有143户居民。",
+    "建筑为钢筋混凝土结构，共八层，高30余米，外观是法国文艺复兴风格。立面分成三段：一二层和顶层是水泥仿石墙面，三至七层贴黄褐色面砖，三层和八层的通长阳台像腰线一样强化了层次。由于用地局促，底层做成骑楼，店面橱窗向内收进，让出人行道。大楼原有63套公寓、30余间佣人房和三部电梯，一二层多为商铺，三楼以上是住宅。"
+  ],
+  "duration": "半小时左右（可与武康路一并游览）",
+  "bestTime": "白天光线充足时适合拍摄立面；周末和节假日路口游人较多，工作日上午相对清静。",
+  "tips": [
+    "淮海中路对面就是宋庆龄故居，可以顺路参观。",
+    "可从这里沿武康路向北散步，与武康路街区串联游览。",
+    "路口车流较多，拍照请站在人行道上，不要在车行道上停留。"
+  ],
+  "address": { "text": "徐汇区淮海中路1850号", "source": "OpenStreetMap / Wikivoyage" },
+  "hours": null,
+  "price": null,
+  "caveat": "武康大楼至今仍是有居民居住的住宅楼，参观以在街边欣赏外观为主，请勿打扰住户。",
+  "aliases": ["Wukang Mansion", "Wukang Building", "诺曼底公寓", "Normandie Apartments", "东美特公寓"],
+  "sources": [
+    { "label": "维基百科：武康大楼", "url": "https://zh.wikipedia.org/wiki/%E6%AD%A6%E5%BA%B7%E5%A4%A7%E6%A5%BC" },
+    { "label": "英文维基百科：Wukang Mansion", "url": "https://en.wikipedia.org/wiki/Wukang_Mansion" },
+    { "label": "Wikivoyage：Shanghai/French Concession", "url": "https://en.wikivoyage.org/wiki/Shanghai/French_Concession" },
+    { "label": "OpenStreetMap", "url": "https://www.openstreetmap.org/way/293434151" }
+  ]
+}

@@ -4,6 +4,9 @@ import POIS from './data/pois.json';
 import { ROUTES, CATEGORIES } from './data/routes.js';
 import { wgs84ToGcj02, distanceMeters, formatDistance } from './geo.js';
 import { storageSet } from './capability.js';
+import { loadDetails, escapeHtml, thumbUrl, galleryHtml, bindGallery, factsHtml, bodyHtml, sourcesHtml, skeletonHtml, loadErrorHtml } from './detail.js';
+import { openLightbox, refreshLightbox } from './lightbox.js';
+import { openCredits, isCreditsOpen } from './credits.js';
 
 const CAT = Object.fromEntries(CATEGORIES.map((c) => [c.id, c]));
 const POI = Object.fromEntries(POIS.map((p) => [p.id, p]));
@@ -80,10 +83,6 @@ export function createApp(env) {
     history.replaceState(null, '', location.pathname + location.search + h);
   }
 
-  function escapeHtml(s) {
-    return s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
-  }
-
   function amapNavUrl(p) {
     return `https://uri.amap.com/navigation?to=${p.lng},${p.lat},${encodeURIComponent(p.name)}&mode=bus&src=shanghai-travel-map&coordinate=gaode&callnative=1`;
   }
@@ -116,6 +115,7 @@ export function createApp(env) {
   function applySheet() {
     const root = document.documentElement.style;
     root.setProperty('--top-h', `${els.topbar.offsetHeight}px`);
+    els.body.classList.toggle('sheet-full', !isDesktop() && state.snap === 'full');
     if (isDesktop()) {
       els.sheet.style.height = '';
       els.sheet.style.transform = '';
@@ -239,7 +239,7 @@ export function createApp(env) {
     if (state.cat !== 'all' && p.cat !== state.cat) return false;
     const q = state.q.trim().toLowerCase();
     if (!q) return true;
-    return [p.name, p.desc, p.metro ?? '', CAT[p.cat].name].some((s) => s.toLowerCase().includes(q));
+    return [p.name, p.desc, p.metro ?? '', CAT[p.cat].name, p.district ?? '', ...(p.aliases ?? [])].some((s) => s.toLowerCase().includes(q));
   }
   const filteredPois = () => POIS.filter(matches);
 
@@ -269,8 +269,9 @@ export function createApp(env) {
     const c = CAT[p.cat];
     const sub = [c.name, p.metro].filter(Boolean).join(' · ');
     const dist = state.user ? `<span class="poi-dist">${formatDistance(d)}</span>` : '';
+    const thumb = p.img ? `<img src="${thumbUrl(p.id)}" alt="" width="52" height="52" loading="lazy" decoding="async" />` : '';
     return `<li><button class="poi-item" data-id="${p.id}" style="--c:${c.color};--i:${Math.min(i, 10)}">
-      <span class="poi-ico">${c.emoji}</span>
+      <span class="poi-ico${p.img ? ' has-img' : ''}">${thumb}<i>${c.emoji}</i></span>
       <span class="poi-txt"><div class="poi-name">${p.name}</div><div class="poi-sub"><span class="dot">●</span> ${sub}</div></span>
       ${dist}
     </button></li>`;
@@ -283,7 +284,7 @@ export function createApp(env) {
       : `<button class="link-btn" data-act="engine">切换到 3D 地图</button>`;
     return `<div class="credit">
       <div>${is3d ? '3D 模式' : '2D 简易模式'} · ${modes}</div>
-      <div>地图 © 高德地图${is3d ? ' · 3D 建筑 © OpenStreetMap 贡献者' : ''}</div>
+      <div>地图 © 高德地图${is3d ? ' · 3D 建筑 © OpenStreetMap 贡献者' : ''} · <button class="link-btn" data-act="credits">图片与资料来源</button></div>
       <div>景点信息仅供参考，出行前请以官方信息为准</div>
     </div>`;
   }
@@ -313,24 +314,30 @@ export function createApp(env) {
     els.panel.innerHTML = `<div class="list-meta"><span>${meta}</span>${toggle}</div>${content}${footerHtml()}`;
   }
 
+  let details = null;
+  let detailToken = 0;
+  let gallery = null;
+
   function renderDetail() {
     const p = POI[state.selectedId];
     const c = CAT[p.cat];
     const inRoutes = ROUTES.filter((r) => r.steps.some((s) => s.id === p.id));
     const dist = state.user ? distanceMeters(state.user[0], state.user[1], p.lat, p.lng) : null;
-    els.panel.innerHTML = `<div class="detail" style="--c:${c.color}">
-      <button class="back" data-act="back">‹ 返回列表</button><br/>
-      <span class="d-tag">${c.emoji} ${c.name}</span>
-      <h2>${p.name}</h2>
-      <p class="d-desc">${p.desc}</p>
-      <div class="d-meta">
-        ${p.metro ? `<span>🚇 ${p.metro}</span>` : ''}
-        ${dist != null ? `<span>📍 距你约 ${formatDistance(dist)}</span>` : ''}
+    const token = ++detailToken;
+    els.panel.innerHTML = `<article class="detail" style="--c:${c.color}">
+      <div class="d-top">
+        <button class="back" data-act="back">‹ 返回列表</button>
+        <span class="d-tag">${c.emoji} ${c.name}${p.district ? `<em>${p.district}</em>` : ''}</span>
       </div>
+      <h2>${escapeHtml(p.name)}</h2>
+      ${galleryHtml(p)}
+      <p class="d-desc">${escapeHtml(p.desc)}</p>
+      ${dist != null ? `<div class="d-meta"><span>📍 距你约 ${formatDistance(dist)}</span></div>` : ''}
       <div class="d-actions">
         <a class="btn primary" href="${amapNavUrl(p)}" target="_blank" rel="noopener">🧭 高德导航前往</a>
         <button class="btn ghost" data-act="zoom-in">🔍 ${engine.kind === 'gl' ? '环绕看看' : '放大看看'}</button>
       </div>
+      <div class="d-more" data-more>${skeletonHtml()}</div>
       ${
         inRoutes.length
           ? `<div class="d-routes">出现在这些一日路线里<div class="row">${inRoutes
@@ -338,7 +345,35 @@ export function createApp(env) {
               .join('')}</div></div>`
           : ''
       }
-    </div>`;
+      <div data-sources></div>
+    </article>`;
+    const credits = () => details?.pois[p.id]?.images;
+    gallery = bindGallery(els.panel, {
+      credits,
+      onOpen: (i) => openLightbox({ id: p.id, title: p.name, count: p.img, index: i, credits }),
+    });
+    fillDetail(p, token);
+  }
+
+  function fillDetail(p, token) {
+    const apply = () => {
+      if (token !== detailToken || state.view !== 'detail') return;
+      const d = details.pois[p.id];
+      els.panel.querySelector('[data-more]').innerHTML = factsHtml(d, details) + bodyHtml(d);
+      els.panel.querySelector('[data-sources]').innerHTML = sourcesHtml(d);
+      gallery?.refresh();
+      refreshLightbox();
+    };
+    if (details) return apply();
+    loadDetails()
+      .then((data) => {
+        details = data;
+        apply();
+      })
+      .catch(() => {
+        if (token !== detailToken || state.view !== 'detail') return;
+        els.panel.querySelector('[data-more]').innerHTML = loadErrorHtml();
+      });
   }
 
   function routeDistance(r) {
@@ -417,7 +452,7 @@ export function createApp(env) {
       renderChips();
       syncMarkers();
     }
-    setSnap(state.snap === 'full' ? 'half' : 'card');
+    setSnap('half');
     engine.setSelected(id);
     renderDetail();
     els.panel.scrollTop = 0;
@@ -695,7 +730,8 @@ export function createApp(env) {
       runSearch(els.q.value);
       const q = state.q.trim();
       const list = filteredPois();
-      const exact = list.find((p) => p.name === q || shortName(p) === q);
+      const lq = q.toLowerCase();
+      const exact = list.find((p) => p.name === q || shortName(p) === q || p.aliases?.some((a) => a.toLowerCase() === lq));
       if (q && (exact || list.length === 1)) selectPoi((exact || list[0]).id);
       els.q.blur();
     });
@@ -747,7 +783,11 @@ export function createApp(env) {
         state.showAll = !state.showAll;
         renderList();
       } else if (act === 'zoom-in') engine.closeUp(POI[state.selectedId]);
-      else if (act === 'tour') (state.touring ? stopTour() : startTour());
+      else if (act === 'credits') openCredits(POIS);
+      else if (act === 'retry-details') {
+        els.panel.querySelector('[data-more]').innerHTML = skeletonHtml();
+        fillDetail(POI[state.selectedId], detailToken);
+      } else if (act === 'tour') (state.touring ? stopTour() : startTour());
       else if (act === 'fx') {
         setFx(state.fx === 'high' ? 'low' : 'high');
         showToast(state.fx === 'high' ? '已开启完整特效' : '已切换到省电特效', 1800);
@@ -764,11 +804,16 @@ export function createApp(env) {
     els.panel.addEventListener('mouseleave', () => engine.setHover(null));
 
     window.addEventListener('hashchange', () => {
+      if (location.hash === '#credits') {
+        if (!isCreditsOpen()) openCredits(POIS, { push: false });
+        return;
+      }
       const h = new URLSearchParams(location.hash.slice(1));
       const pid = h.get('p');
       const rid = h.get('r');
-      if (pid && POI[pid]) selectPoi(pid);
-      else if (rid && ROUTES.some((r) => r.id === rid)) selectRoute(rid);
+      // 从大图或来源页返回时哈希会变回当前景点，此时无需重新选中
+      if (pid && POI[pid] && !(state.view === 'detail' && state.selectedId === pid)) selectPoi(pid);
+      else if (rid && ROUTES.some((r) => r.id === rid) && state.routeId !== rid) selectRoute(rid);
     });
 
     window.addEventListener('resize', () => {
@@ -830,8 +875,24 @@ export function createApp(env) {
     } catch {
       /* 忽略 */
     }
-    const wantIntro = !env.noIntro && (env.forceIntro || (!played && !pid && !rid && state.fx === 'high'));
-    return { pid, rid, wantIntro };
+    const credits = location.hash === '#credits';
+    const wantIntro = !env.noIntro && (env.forceIntro || (!played && !pid && !rid && !credits && state.fx === 'high'));
+    return { pid, rid, credits, wantIntro };
+  }
+
+  // 首屏稳定后在空闲时预取详情数据，第一次打开详情时就不用等
+  function prefetchDetails() {
+    if (navigator.connection?.saveData) return;
+    const idle = window.requestIdleCallback || ((f) => setTimeout(f, 200));
+    setTimeout(
+      () =>
+        idle(() =>
+          loadDetails()
+            .then((d) => (details = d))
+            .catch(() => {}),
+        ),
+      2500,
+    );
   }
 
   async function start(eng) {
@@ -840,13 +901,14 @@ export function createApp(env) {
     els.body.classList.toggle('fx-low', state.fx === 'low');
     els.body.classList.add(`engine-${engine.kind}`);
     els.intro.hidden = !engine.canIntro;
+    document.querySelector('.tab[data-tab="routes"] b').textContent = ROUTES.length;
     renderChips();
     syncMarkers();
     initSheetDrag();
     bindEvents();
     applySheet();
 
-    const { pid, rid, wantIntro: planned } = planStart();
+    const { pid, rid, credits, wantIntro: planned } = planStart();
     const wantIntro = engine.canIntro && planned;
 
     if (wantIntro) {
@@ -859,7 +921,9 @@ export function createApp(env) {
       else if (rid && ROUTES.some((r) => r.id === rid)) selectRoute(rid);
       else renderList();
       engine.revealMarkers?.();
+      if (credits) openCredits(POIS, { push: false });
     }
+    prefetchDetails();
   }
 
   function hideSplashSoon() {

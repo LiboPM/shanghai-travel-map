@@ -1,0 +1,27 @@
+{
+  "id": "circuit",
+  "desc": "嘉定安亭的国际赛车场，F1中国大奖赛举办地，赛道布局取自“上”字。",
+  "intro": [
+    "上海国际赛车场位于嘉定区安亭镇，因冠名也称上海上汽国际赛车场，是中国第一座专为一级方程式（F1）赛事修建的赛道。赛车场总面积5.3平方千米，可容纳约20万名观众，2004年9月26日在这里举办了首届F1中国大奖赛；这项赛事在2004年至2019年间每年举办，2024年起恢复。除F1外，这里每年还承办十余项国内顶级赛车赛事，2024年起也举办电动方程式（Formula E）上海站。",
+    "赛车场于2004年6月竣工，由德国赛道设计师赫曼·蒂尔克设计，赛道布局取自“上海”的“上”字。场址原是沼泽和稻田，施工前做了大量地基处理。主看台和维修区两端各有一座翼状观景平台横跨赛道；各车队的维修区建筑像湖上的亭阁一样排列，意在呼应豫园的格局。",
+    "赛道每圈长约5.451公里，F1正赛共56圈、全程约305公里。13号弯与14号弯之间是全场最长的直道，长约1.2公里，尽头的14号发夹弯是主要超车点；1至4号弯和11至13号弯是两组螺旋形弯道，前者越走越紧，后者逐渐放开。赛道在2025年中国大奖赛前重新铺设了路面。"
+  ],
+  "duration": "半天；观赛日建议预留一整天",
+  "bestTime": "有赛事时最热闹：F1中国大奖赛近年在春季举行，Wikivoyage 记载2027年赛事定于4月16日至18日；其他赛事日期以赛车场官方赛历为准。",
+  "tips": [
+    "乘地铁11号线到上海赛车场站：11号线在这一端分成两条支线，要坐开往花桥方向的列车，不要上开往嘉定北的车，可留意车头的英文终点站名。",
+    "上海赛车场站8号口离赛车场较近，但场区很大，出站后到看台还要步行一段。",
+    "除了大赛，场内还有室外卡丁车场，并提供旅游、购物、餐饮和娱乐项目；非赛事日的开放内容建议先查询官方信息。"
+  ],
+  "address": { "text": "嘉定区伊宁路2000号", "source": "OpenStreetMap" },
+  "hours": null,
+  "price": { "text": "收费（具体票价以官方公布为准）", "source": "OpenStreetMap", "sourceDate": null },
+  "caveat": null,
+  "aliases": ["Shanghai International Circuit", "SAIC Shanghai International Circuit", "上海上汽国际赛车场", "上海赛车场"],
+  "sources": [
+    { "label": "维基百科：上海国际赛车场", "url": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E5%9B%BD%E9%99%85%E8%B5%9B%E8%BD%A6%E5%9C%BA" },
+    { "label": "维基百科（英文）：Shanghai International Circuit", "url": "https://en.wikipedia.org/wiki/Shanghai_International_Circuit" },
+    { "label": "Wikivoyage：Shanghai/Jiading", "url": "https://en.wikivoyage.org/wiki/Shanghai/Jiading" },
+    { "label": "OpenStreetMap", "url": "https://www.openstreetmap.org/way/156311798" }
+  ]
+}

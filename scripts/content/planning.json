@@ -1,0 +1,27 @@
+{
+  "id": "planning",
+  "desc": "坐落在人民广场北侧，以巨型城市模型和图文展览讲述上海的城市变迁与规划。",
+  "intro": [
+    "上海城市规划展示馆位于人民广场北侧，与上海博物馆相对，紧邻市政府大楼，是一座专门展示上海城市规划与发展的六层建筑（另有两层地下室）。它于2000年2月25日开馆，被认为是全国第一座城市规划展示馆，此后各大城市和新城纷纷建起同类场馆。",
+    "展馆是1990年代至2000年代人民公园、人民广场一带改造工程的一部分，这片市中心少有的开阔空间，前身是旧上海的跑马场。建筑由华东建筑设计研究院设计，意在与广场另一端的上海大剧院相互呼应，高43米，外墙覆以白色铝板，屋顶采用富有象征意味的膜结构。2019年12月起展馆闭馆改造，2022年8月9日重新对外开放。",
+    "展览的核心是一座巨大的城市规划模型，按1:500比例制作，覆盖内环线以内100余平方公里，既有现状建筑，也有已获批准的规划项目。观众可以在模型旁近看，也可以登上环绕模型的参观廊从高处俯瞰；不过有几根承重柱穿过模型，部分区域因此缺失或被遮挡。其余展厅讲述上海的历史沿革与未来规划，有外滩等重点地区的小比例模型、介绍至今尚存历史建筑的19世纪老照片，以及临时展厅和一间播放未来城市“飞行”影片的360°环幕影厅。"
+  ],
+  "duration": "2 小时左右",
+  "bestTime": "工作日上午人较少；室内展馆，雨天也适合参观。",
+  "tips": [
+    "地铁人民广场站（1、2、8号线）出站步行即到。",
+    "想看清城市模型全貌，记得登上环绕模型的参观廊，从高处俯瞰。",
+    "上海博物馆、上海大剧院都在人民广场周边，可安排在同一天游览。"
+  ],
+  "address": { "text": "黄浦区人民大道100号", "source": "OpenStreetMap / Wikivoyage" },
+  "hours": { "text": "周三闭馆，其余每天 09:00–17:00", "source": "OpenStreetMap", "sourceDate": null },
+  "price": { "text": "免费", "source": "OpenStreetMap", "sourceDate": null },
+  "caveat": "闭馆日与收费各来源不一（Wikivoyage 为周一闭馆、收费），改造后展陈也可能有变，出行前请查官网。",
+  "aliases": ["Shanghai Urban Planning Exhibition Center", "规划馆"],
+  "sources": [
+    { "label": "维基百科：上海城市规划展示馆", "url": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E5%9F%8E%E5%B8%82%E8%A7%84%E5%88%92%E5%B1%95%E7%A4%BA%E9%A6%86" },
+    { "label": "英文维基百科：Shanghai Urban Planning Exhibition Center", "url": "https://en.wikipedia.org/wiki/Shanghai_Urban_Planning_Exhibition_Center" },
+    { "label": "Wikivoyage：Shanghai/Huangpu", "url": "https://en.wikivoyage.org/wiki/Shanghai/Huangpu" },
+    { "label": "OpenStreetMap", "url": "https://www.openstreetmap.org/way/39763847" }
+  ]
+}

@@ -3,8 +3,16 @@
   "id": "bund",
   "name": "外滩",
   "cat": "landmark",
-  "metro": "南京东路站（2、10号线）",
   "desc": "黄浦江西岸的万国建筑博览群，沿江分布着风格各异的近代建筑，隔江正对陆家嘴天际线。",
+  "metro": "南京东路站 · 2/10号线",
+  "district": "黄浦区",
+  "aliases": [
+   "The Bund",
+   "外滩万国建筑群",
+   "万国建筑博览群",
+   "东方华尔街"
+  ],
+  "img": 3,
   "lat": 31.238829,
   "lng": 121.490183
  },
@@ -12,7 +20,15 @@
   "id": "waibaidu",
   "name": "外白渡桥",
   "cat": "landmark",
-  "desc": "建成于1907年的钢结构桥梁，横跨苏州河，是上海辨识度很高的老桥之一。",
+  "desc": "横跨苏州河口的钢桁架桥，1908年通车，连接黄浦与虹口，是外滩北端的标志。",
+  "metro": "天潼路站 · 10/12号线",
+  "district": "黄浦区",
+  "aliases": [
+   "Waibaidu Bridge",
+   "Garden Bridge",
+   "花园桥"
+  ],
+  "img": 3,
   "lat": 31.24334,
   "lng": 121.490223
  },
@@ -20,8 +36,17 @@
   "id": "pearl",
   "name": "东方明珠广播电视塔",
   "cat": "landmark",
-  "metro": "陆家嘴站（2号线）",
-  "desc": "1994年落成的电视塔，由大小球体串联而成，是浦东陆家嘴的标志性建筑。",
+  "desc": "1994年落成的广播电视塔，总高468米，由大小球体串联而成，是陆家嘴的标志性建筑。",
+  "metro": "陆家嘴站 · 2/14号线",
+  "district": "浦东新区",
+  "aliases": [
+   "Oriental Pearl Tower",
+   "Oriental Pearl TV Tower",
+   "东方明珠",
+   "东方明珠塔",
+   "上海广播电视塔"
+  ],
+  "img": 3,
   "lat": 31.239951,
   "lng": 121.499709
  },
@@ -29,8 +54,14 @@
   "id": "sh-tower",
   "name": "上海中心大厦",
   "cat": "landmark",
-  "metro": "陆家嘴站（2号线）",
-  "desc": "高约632米的超高层建筑，螺旋上升的外形十分醒目，是中国第一高楼。",
+  "desc": "高632米的陆家嘴摩天楼，现为中国最高建筑，118层观光厅可360度俯瞰上海。",
+  "metro": "陆家嘴站 · 2/14号线",
+  "district": "浦东新区",
+  "aliases": [
+   "Shanghai Tower",
+   "上海中心"
+  ],
+  "img": 3,
   "lat": 31.23363,
   "lng": 121.505677
  },
@@ -38,8 +69,15 @@
   "id": "wfc",
   "name": "上海环球金融中心",
   "cat": "landmark",
-  "metro": "陆家嘴站（2号线）",
-  "desc": "因顶部梯形开口形似开瓶器而得名，与金茂大厦、上海中心大厦并称陆家嘴“三件套”。",
+  "desc": "顶部的倒梯形开口让它得了“开瓶器”的外号，与金茂大厦、上海中心大厦在陆家嘴比肩而立。",
+  "metro": "陆家嘴站 · 2/14号线",
+  "district": "浦东新区",
+  "aliases": [
+   "Shanghai World Financial Center",
+   "SWFC",
+   "开瓶器"
+  ],
+  "img": 3,
   "lat": 31.234555,
   "lng": 121.507461
  },
@@ -47,17 +85,30 @@
   "id": "peoples-square",
   "name": "人民广场",
   "cat": "landmark",
-  "metro": "人民广场站（1、2、8号线）",
   "desc": "上海市中心的城市广场，周边集中了上海博物馆、上海大剧院等文化场馆，也是重要的地铁换乘枢纽。",
+  "metro": "人民广场站 · 1/2/8号线",
+  "district": "黄浦区",
+  "aliases": [
+   "People's Square"
+  ],
+  "img": 3,
   "lat": 31.231957,
   "lng": 121.475522
  },
  {
   "id": "nanjing-rd",
   "name": "南京路步行街",
-  "cat": "oldstreet",
-  "metro": "南京东路站（2、10号线）",
-  "desc": "被称为“中华商业第一街”的步行商业街，从人民广场一带延伸向外滩，老字号与新店铺并存。",
+  "cat": "shopping",
+  "desc": "素有“中华商业第一街”之称的步行街，从人民广场一带向东直通外滩，老字号与新店铺并存。",
+  "metro": "南京东路站 · 2/10号线",
+  "district": "黄浦区",
+  "aliases": [
+   "Nanjing Road",
+   "南京东路",
+   "大马路",
+   "Nanking Road"
+  ],
+  "img": 3,
   "lat": 31.235737,
   "lng": 121.479818
  },
@@ -65,8 +116,14 @@
   "id": "yuyuan",
   "name": "豫园",
   "cat": "oldstreet",
-  "metro": "豫园站（10号线）",
   "desc": "始建于明代的江南古典园林，以假山、亭台和精巧的园中园闻名，旁边是热闹的豫园商城。",
+  "metro": "豫园站 · 10/14号线",
+  "district": "黄浦区",
+  "aliases": [
+   "Yu Garden",
+   "Yuyuan Garden"
+  ],
+  "img": 3,
   "lat": 31.226946,
   "lng": 121.492454
  },
@@ -74,8 +131,14 @@
   "id": "xintiandi",
   "name": "新天地",
   "cat": "oldstreet",
-  "metro": "黄陂南路站（1号线）",
-  "desc": "由石库门里弄改造而成的休闲街区，青砖红瓦的老房子里入驻了餐厅、咖啡馆和商店。",
+  "desc": "由石库门里弄改造而成的休闲街区，老房子里开着餐厅、咖啡馆、酒吧和商店。",
+  "metro": "一大会址·黄陂南路站 · 1/14号线",
+  "district": "黄浦区",
+  "aliases": [
+   "Xintiandi",
+   "上海新天地"
+  ],
+  "img": 3,
   "lat": 31.219993,
   "lng": 121.474973
  },
@@ -83,8 +146,14 @@
   "id": "tianzifang",
   "name": "田子坊",
   "cat": "oldstreet",
-  "metro": "打浦桥站（9号线）",
-  "desc": "泰康路上由弄堂和旧厂房改造的创意街区，窄巷里分布着小店、画廊和咖啡馆。",
+  "desc": "泰康路旁由石库门弄堂和旧厂房改造的创意街区，窄巷里藏着小店、画廊和咖啡馆。",
+  "metro": "打浦桥站 · 9号线",
+  "district": "黄浦区",
+  "aliases": [
+   "Tianzifang",
+   "Tianzi Fang"
+  ],
+  "img": 3,
   "lat": 31.208413,
   "lng": 121.468651
  },
@@ -92,7 +161,17 @@
   "id": "wukang",
   "name": "武康大楼",
   "cat": "oldstreet",
-  "desc": "位于淮海中路、武康路和兴国路交会处的熨斗形老公寓，建成于1924年，是热门的城市打卡地标。",
+  "desc": "淮海中路与武康路路口的楔形老公寓，建于1924年，出自建筑师邬达克之手。",
+  "metro": "交通大学站 · 10/11号线",
+  "district": "徐汇区",
+  "aliases": [
+   "Wukang Mansion",
+   "Wukang Building",
+   "诺曼底公寓",
+   "Normandie Apartments",
+   "东美特公寓"
+  ],
+  "img": 3,
   "lat": 31.204391,
   "lng": 121.438353
  },
@@ -100,8 +179,14 @@
   "id": "duolun",
   "name": "多伦路文化名人街",
   "cat": "oldstreet",
-  "metro": "虹口足球场站（3、8号线）",
-  "desc": "虹口的一条短短的步行街，沿街保留着老房子和石库门，曾有多位近代文化名人在此居住。",
+  "desc": "虹口一条L形的步行街，沿街有老洋房和石库门里弄，鲁迅等左翼文人曾在这一带居住。",
+  "metro": "东宝兴路站 · 3号线",
+  "district": "虹口区",
+  "aliases": [
+   "Duolun Road",
+   "多伦路"
+  ],
+  "img": 3,
   "lat": 31.263764,
   "lng": 121.481814
  },
@@ -109,7 +194,10 @@
   "id": "bund-source",
   "name": "外滩源",
   "cat": "oldstreet",
-  "desc": "外滩北端的历史建筑群，圆明园路与虎丘路一带保留了不少近代老建筑，修缮后成为文化休闲街区。",
+  "desc": "外滩北端、苏州河口的近代建筑群，圆明园路、虎丘路一带的老建筑修缮后成为文化休闲街区。",
+  "metro": "南京东路站 · 2/10号线",
+  "district": "黄浦区",
+  "img": 3,
   "lat": 31.242425,
   "lng": 121.488649
  },
@@ -117,7 +205,15 @@
   "id": "wenmiao",
   "name": "上海文庙",
   "cat": "oldstreet",
-  "desc": "位于老城厢的传统孔庙建筑群，是了解上海儒学与教育传统的一处古迹。",
+  "desc": "上海城区唯一祭祀孔子的庙宇，庙学合一的清代格局犹存，曾以周日旧书市闻名。",
+  "metro": "老西门站 · 8/10号线",
+  "district": "黄浦区",
+  "aliases": [
+   "Confucian Temple of Shanghai",
+   "Wenmiao Temple",
+   "上海县学文庙"
+  ],
+  "img": 3,
   "lat": 31.218176,
   "lng": 121.48786
  },
@@ -125,8 +221,14 @@
   "id": "anfu",
   "name": "安福路",
   "cat": "oldstreet",
-  "metro": "常熟路站（1、7号线）",
-  "desc": "梧桐树掩映的街道，沿街分布着咖啡馆、小剧场和设计小店，是文艺气息浓厚的街区。",
+  "desc": "西接武康路、东到常熟路的老马路，老洋房与新开的首店相邻，近年在社交平台上很受关注。",
+  "metro": "常熟路站 · 1/7号线",
+  "district": "徐汇区",
+  "aliases": [
+   "巨泼来斯路",
+   "Route Dupleix"
+  ],
+  "img": 3,
   "lat": 31.21375,
   "lng": 121.442656
  },
@@ -134,7 +236,10 @@
   "id": "sinan",
   "name": "思南公馆",
   "cat": "oldstreet",
-  "desc": "成片的花园洋房组成的历史街区，保留了法租界时期的建筑风貌，街区内有咖啡馆、书店和展览空间。",
+  "desc": "沿思南路展开的花园洋房街区，保留51幢历史建筑与法租界时期风貌，集餐饮、文化、酒店于一体。",
+  "metro": "一大会址·新天地站 · 10/13号线",
+  "district": "黄浦区",
+  "img": 3,
   "lat": 31.214135,
   "lng": 121.468981
  },
@@ -142,8 +247,14 @@
   "id": "sh-museum",
   "name": "上海博物馆",
   "cat": "museum",
-  "metro": "人民广场站（1、2、8号线）",
-  "desc": "位于人民广场的综合性博物馆，以中国古代青铜器、陶瓷、书画等藏品闻名，建筑外形取意“天圆地方”。",
+  "desc": "人民广场南侧的古代艺术博物馆，建筑取意“天圆地方”，现以家具、民族工艺常设展和特展为主。",
+  "metro": "大世界站 · 8/14号线",
+  "district": "黄浦区",
+  "aliases": [
+   "Shanghai Museum",
+   "上海博物馆人民广场馆"
+  ],
+  "img": 3,
   "lat": 31.228225,
   "lng": 121.475532
  },
@@ -151,8 +262,15 @@
   "id": "yida",
   "name": "中共一大会址纪念馆",
   "cat": "museum",
-  "metro": "黄陂南路站（1号线）",
   "desc": "1921年中国共产党第一次全国代表大会召开的地方，位于兴业路的石库门建筑中，现为纪念馆。",
+  "metro": "一大会址·黄陂南路站 · 1/14号线",
+  "district": "黄浦区",
+  "aliases": [
+   "中共一大会址",
+   "中共一大纪念馆",
+   "Site of the First National Congress of the Chinese Communist Party"
+  ],
+  "img": 3,
   "lat": 31.220122,
   "lng": 121.475222
  },
@@ -160,8 +278,14 @@
   "id": "planning",
   "name": "上海城市规划展示馆",
   "cat": "museum",
-  "metro": "人民广场站（1、2、8号线）",
-  "desc": "位于人民广场东北侧，通过大型城市模型和展览，展示上海的城市发展与规划。",
+  "desc": "坐落在人民广场北侧，以巨型城市模型和图文展览讲述上海的城市变迁与规划。",
+  "metro": "人民广场站 · 1/2/8号线",
+  "district": "黄浦区",
+  "aliases": [
+   "Shanghai Urban Planning Exhibition Center",
+   "规划馆"
+  ],
+  "img": 3,
   "lat": 31.231437,
   "lng": 121.475412
  },
@@ -169,8 +293,14 @@
   "id": "sci-tech",
   "name": "上海科技馆",
   "cat": "museum",
-  "metro": "上海科技馆站（2号线）",
-  "desc": "位于浦东世纪公园附近的综合性科普场馆，展览覆盖多个科学主题，适合带孩子参观。",
+  "desc": "世纪广场旁的大型科普场馆，螺旋造型醒目，十多个展区覆盖自然与科技主题，适合亲子。",
+  "metro": "上海科技馆站 · 2号线",
+  "district": "浦东新区",
+  "aliases": [
+   "Shanghai Science and Technology Museum",
+   "SSTM"
+  ],
+  "img": 3,
   "lat": 31.218473,
   "lng": 121.541035
  },
@@ -178,8 +308,17 @@
   "id": "cafa",
   "name": "中华艺术宫",
   "cat": "museum",
-  "metro": "中华艺术宫站（8号线）",
-  "desc": "由2010年世博会中国馆改建而成，红色斗冠造型的建筑内展出近现代艺术作品。",
+  "desc": "由2010年世博会中国馆改建的美术馆，以收藏和展示中国近现代美术作品为主。",
+  "metro": "中华艺术宫站 · 8号线",
+  "district": "浦东新区",
+  "aliases": [
+   "China Art Museum",
+   "上海美术馆",
+   "Shanghai Art Museum",
+   "东方之冠",
+   "世博会中国馆"
+  ],
+  "img": 2,
   "lat": 31.18447,
   "lng": 121.494394
  },
@@ -187,8 +326,14 @@
   "id": "nature-museum",
   "name": "上海自然博物馆",
   "cat": "museum",
-  "metro": "自然博物馆站（13号线）",
-  "desc": "位于静安雕塑公园内的自然类博物馆，建筑外形的灵感来自螺旋形的鹦鹉螺。",
+  "desc": "静安雕塑公园内的自然博物馆，外形似巨型鹦鹉螺，地铁13号线出站即到。",
+  "metro": "自然博物馆站 · 13号线",
+  "district": "静安区",
+  "aliases": [
+   "Shanghai Natural History Museum",
+   "绿螺"
+  ],
+  "img": 3,
   "lat": 31.234971,
   "lng": 121.462272
  },
@@ -196,8 +341,15 @@
   "id": "jewish",
   "name": "上海犹太难民纪念馆",
   "cat": "museum",
-  "metro": "提篮桥站（12号线）",
   "desc": "位于提篮桥地区，讲述二战期间上海接纳欧洲犹太难民的历史，馆址为原摩西会堂。",
+  "metro": "提篮桥站 · 12号线",
+  "district": "虹口区",
+  "aliases": [
+   "Shanghai Jewish Refugees Museum",
+   "摩西会堂",
+   "Ohel Moshe Synagogue"
+  ],
+  "img": 2,
   "lat": 31.254128,
   "lng": 121.509236
  },
@@ -205,8 +357,14 @@
   "id": "century-park",
   "name": "世纪公园",
   "cat": "park",
-  "metro": "世纪公园站（2号线）",
-  "desc": "浦东的大型综合性城市公园，有草坪、湖泊和林地，适合散步和野餐。",
+  "desc": "浦东花木的大型生态公园，以草坪、森林和湖泊为主，适合散步、骑车和野餐。",
+  "metro": "迎春路站 · 18号线",
+  "district": "浦东新区",
+  "aliases": [
+   "Century Park",
+   "浦东中央公园"
+  ],
+  "img": 3,
   "lat": 31.216645,
   "lng": 121.552901
  },
@@ -214,7 +372,15 @@
   "id": "fuxing-park",
   "name": "复兴公园",
   "cat": "park",
-  "desc": "建于20世纪初的法式风格公园，法国梧桐与玫瑰园是特色，位于淮海中路一侧。",
+  "desc": "1909年开放的法式园林，沉床花坛、月季园和大草坪是特色，清晨常有市民在此晨练。",
+  "metro": "淮海中路站 · 13号线",
+  "district": "黄浦区",
+  "aliases": [
+   "Fuxing Park",
+   "法国公园",
+   "顾家宅公园"
+  ],
+  "img": 3,
   "lat": 31.216736,
   "lng": 121.4692
  },
@@ -222,7 +388,14 @@
   "id": "gongqing",
   "name": "共青森林公园",
   "cat": "park",
-  "desc": "位于杨浦的大型森林公园，林地、草坪和水系较多，是市区里难得的开阔绿地。",
+  "desc": "杨浦区东北部的国家森林公园，以模拟自然的林地、湖泊和草坪为特色，南园是竹类主题的万竹园。",
+  "metro": "距市光路站约 1.9 公里",
+  "district": "杨浦区",
+  "aliases": [
+   "Gongqing Forest Park",
+   "上海共青国家森林公园"
+  ],
+  "img": 3,
   "lat": 31.318709,
   "lng": 121.552271
  },
@@ -230,8 +403,16 @@
   "id": "luxun-park",
   "name": "鲁迅公园",
   "cat": "park",
-  "metro": "虹口足球场站（3、8号线）",
-  "desc": "原名虹口公园，园内有鲁迅墓和纪念馆，是虹口居民日常散步休闲的地方。",
+  "desc": "原名虹口公园，园内有鲁迅墓和鲁迅纪念馆，也是周边居民晨练、散步的日常去处。",
+  "metro": "虹口足球场站 · 3/8号线",
+  "district": "虹口区",
+  "aliases": [
+   "Lu Xun Park",
+   "虹口公园",
+   "Hongkou Park",
+   "上海鲁迅公园"
+  ],
+  "img": 3,
   "lat": 31.272035,
   "lng": 121.482672
  },
@@ -239,7 +420,13 @@
   "id": "xujiahui-park",
   "name": "徐家汇公园",
   "cat": "park",
-  "desc": "位于徐家汇商圈旁的开放式公园，保留了一座老烟囱，是繁华地段里的一片绿地。",
+  "desc": "徐家汇商圈旁由旧厂区改建的绿地，保留老烟囱和法式红楼，湖面仿照黄浦江的形状。",
+  "metro": "徐家汇站 · 1/9/11号线",
+  "district": "徐汇区",
+  "aliases": [
+   "Xujiahui Park"
+  ],
+  "img": 3,
   "lat": 31.198542,
   "lng": 121.442964
  },
@@ -247,7 +434,13 @@
   "id": "botanical",
   "name": "上海植物园",
   "cat": "park",
-  "desc": "位于徐汇龙吴路，园内设有多个专类园，是周末赏花、散步的好去处。",
+  "desc": "徐汇龙吴路旁的大型植物园，盆景园、樱花区和温室各有看点，春秋两季举办花展。",
+  "metro": "石龙路站 · 3号线",
+  "district": "徐汇区",
+  "aliases": [
+   "Shanghai Botanical Garden"
+  ],
+  "img": 3,
   "lat": 31.147903,
   "lng": 121.445026
  },
@@ -255,8 +448,17 @@
   "id": "chenghuangmiao",
   "name": "城隍庙小吃街",
   "cat": "food",
-  "metro": "豫园站（10号线）",
-  "desc": "豫园商城周边的传统小吃聚集地，小笼包、各式点心和老字号餐厅集中在这里。",
+  "desc": "老城隍庙周边的步行商业街区，汇集本地小吃与传统中式装饰品店铺，可顺道参观道观。",
+  "metro": "豫园站 · 10/14号线",
+  "district": "黄浦区",
+  "aliases": [
+   "Chenghuangmiao",
+   "City God Temple",
+   "Old City God Temple",
+   "老城隍庙",
+   "上海城隍庙"
+  ],
+  "img": 3,
   "lat": 31.225895,
   "lng": 121.492663
  },
@@ -264,7 +466,14 @@
   "id": "yunnan-rd",
   "name": "云南南路美食街",
   "cat": "food",
-  "desc": "老城区里一条以本帮小吃和老字号餐馆闻名的美食街，有不少本地人常去的店铺。",
+  "desc": "汇集小绍兴、鲜得来、大壶春等老字号的美食街，2026年起因道路改造多家店铺暂迁。",
+  "metro": "大世界站 · 8/14号线",
+  "district": "黄浦区",
+  "aliases": [
+   "云南路美食街",
+   "云南南路"
+  ],
+  "img": 3,
   "lat": 31.226748,
   "lng": 121.481402
  },
@@ -272,8 +481,13 @@
   "id": "huanghe-rd",
   "name": "黄河路美食街",
   "cat": "food",
-  "metro": "人民广场站（1、2、8号线）",
-  "desc": "紧挨国际饭店和人民公园的老牌美食街，沿街餐馆以沪菜等菜系为主。",
+  "desc": "南京西路旁的老牌美食街，90年代以海鲜和粤式海派菜红极一时，近年因《繁花》再度走红。",
+  "metro": "新闸路站 · 1号线",
+  "district": "黄浦区",
+  "aliases": [
+   "黄河路"
+  ],
+  "img": 3,
   "lat": 31.237155,
   "lng": 121.469412
  },
@@ -281,8 +495,15 @@
   "id": "wujiang-rd",
   "name": "吴江路休闲街",
   "cat": "food",
-  "metro": "南京西路站（2、12、13号线）",
-  "desc": "靠近南京西路商圈的步行街，两侧分布着小吃店、餐厅和特色小店。",
+  "desc": "南京西路旁的美食休闲步行街，各式餐馆云集，地铁2号线南京西路站就在街下。",
+  "metro": "南京西路站 · 2/12/13号线",
+  "district": "静安区",
+  "aliases": [
+   "吴江路",
+   "吴江路美食休闲街",
+   "吴江路休闲一条街"
+  ],
+  "img": 3,
   "lat": 31.229813,
   "lng": 121.460347
  },
@@ -290,8 +511,13 @@
   "id": "lujiazui-riverside",
   "name": "陆家嘴滨江大道",
   "cat": "night",
-  "metro": "陆家嘴站（2号线）",
-  "desc": "沿浦东一侧江岸的滨水步道，夜晚可以隔江欣赏外滩万国建筑群的灯光。",
+  "desc": "陆家嘴沿黄浦江的滨江大道，隔江眺望外滩历史建筑群，入夜后两岸灯火相映。",
+  "metro": "陆家嘴站 · 2/14号线",
+  "district": "浦东新区",
+  "aliases": [
+   "滨江大道"
+  ],
+  "img": 3,
   "lat": 31.233739,
   "lng": 121.49932
  },
@@ -299,7 +525,14 @@
   "id": "shiliupu",
   "name": "十六铺滨江",
   "cat": "night",
-  "desc": "黄浦江边的老码头所在地，现为滨江休闲区，邻近豫园，可以看江景。",
+  "desc": "清代起就是航运枢纽的老码头区，客运码头拆除后改为水上旅游集散中心，可沿江眺望浦东。",
+  "metro": "豫园站 · 10/14号线",
+  "district": "黄浦区",
+  "aliases": [
+   "十六铺",
+   "十六铺码头"
+  ],
+  "img": 3,
   "lat": 31.228001,
   "lng": 121.497855
  },
@@ -307,15 +540,31 @@
   "id": "north-bund",
   "name": "北外滩滨江",
   "cat": "night",
-  "desc": "外滩北段的滨江岸线，视野开阔，可以同时看到陆家嘴与外滩的江景。",
+  "desc": "虹口区黄浦江北岸的滨江绿地，约2.5公里岸线已基本贯通，适合沿江散步、看夜景。",
+  "metro": "国际客运中心站 · 12号线",
+  "district": "虹口区",
+  "aliases": [
+   "北外滩滨江绿地",
+   "北外滩"
+  ],
+  "img": 3,
   "lat": 31.253206,
   "lng": 121.496642
  },
  {
   "id": "west-bund",
   "name": "徐汇滨江（西岸）",
-  "cat": "night",
-  "desc": "黄浦江西岸的滨江公共空间，沿江步道和工业遗存改造的艺术场馆连成一线，夜晚江景舒适。",
+  "cat": "park",
+  "desc": "徐汇区黄浦江畔的滨江公共空间，旧工业岸线变身连绵步道与绿地，艺术双年展、音乐节在此举办。",
+  "metro": "云锦路站 · 11号线",
+  "district": "徐汇区",
+  "aliases": [
+   "上海西岸",
+   "West Bund",
+   "徐汇滨江地区",
+   "Shanghai Corniche"
+  ],
+  "img": 3,
   "lat": 31.168112,
   "lng": 121.46067
  },
@@ -323,8 +572,1151 @@
   "id": "nanpu",
   "name": "南浦大桥",
   "cat": "night",
-  "desc": "1991年通车的黄浦江斜拉桥，是上海早期的跨江大桥之一，夜晚桥身灯光亮起十分醒目。",
+  "desc": "1991年通车的黄浦江斜拉桥，中心城区首座越江大桥，浦西一侧有螺旋形引桥。",
+  "metro": "南浦大桥站 · 4号线",
+  "district": "浦东新区",
+  "aliases": [
+   "Nanpu Bridge",
+   "南码头黄浦江大桥"
+  ],
+  "img": 3,
   "lat": 31.205498,
   "lng": 121.505356
+ },
+ {
+  "id": "jinmao",
+  "name": "金茂大厦",
+  "cat": "landmark",
+  "desc": "陆家嘴的宝塔式摩天楼，高420.5米，88层观光厅能俯瞰全城和下方的酒店中庭。",
+  "metro": "陆家嘴站 · 2/14号线",
+  "district": "浦东新区",
+  "aliases": [
+   "Jin Mao Tower",
+   "Jinmao Tower",
+   "金茂大楼"
+  ],
+  "img": 3,
+  "lat": 31.23523,
+  "lng": 121.505847
+ },
+ {
+  "id": "jingan-temple",
+  "name": "静安寺",
+  "cat": "landmark",
+  "desc": "南京西路上的古刹，据记载始建于三国东吴，是上海四大佛寺之一，以唐密传承为特色。",
+  "metro": "静安寺站 · 2/7/14号线",
+  "district": "静安区",
+  "aliases": [
+   "Jing'an Temple",
+   "Bubbling Well Temple"
+  ],
+  "img": 3,
+  "lat": 31.22334,
+  "lng": 121.445401
+ },
+ {
+  "id": "jade-buddha",
+  "name": "玉佛禅寺",
+  "cat": "landmark",
+  "desc": "供奉两尊缅甸玉佛的佛教寺院，上海四大佛寺之一，现址始建于1918年。",
+  "metro": "江宁路站 · 13号线",
+  "district": "普陀区",
+  "aliases": [
+   "Jade Buddha Temple",
+   "玉佛寺",
+   "上海玉佛寺"
+  ],
+  "img": 3,
+  "lat": 31.24183,
+  "lng": 121.444395
+ },
+ {
+  "id": "longhua",
+  "name": "龙华寺",
+  "cat": "landmark",
+  "desc": "上海四大佛寺之一，相传始建于三国东吴，寺前的龙华塔是市内现存最古老的建筑之一。",
+  "metro": "龙华站 · 11/12号线",
+  "district": "徐汇区",
+  "aliases": [
+   "Longhua Temple",
+   "Lunghwa Temple"
+  ],
+  "img": 2,
+  "lat": 31.174884,
+  "lng": 121.451843
+ },
+ {
+  "id": "xujiahui-cathedral",
+  "name": "徐家汇天主堂",
+  "cat": "landmark",
+  "desc": "1910年建成的哥特式天主教堂，双塔高耸，是天主教上海教区的主教座堂。",
+  "metro": "徐家汇站 · 1/9/11号线",
+  "district": "徐汇区",
+  "aliases": [
+   "St. Ignatius Cathedral",
+   "Xujiahui Cathedral",
+   "徐家汇圣依纳爵主教座堂",
+   "徐家汇大堂"
+  ],
+  "img": 3,
+  "lat": 31.191188,
+  "lng": 121.436015
+ },
+ {
+  "id": "peace-hotel",
+  "name": "和平饭店",
+  "cat": "landmark",
+  "desc": "外滩南京东路口的历史饭店，北楼沙逊大厦的墨绿色金字塔形铜顶是外滩地标。",
+  "metro": "南京东路站 · 2/10号线",
+  "district": "黄浦区",
+  "aliases": [
+   "Peace Hotel",
+   "Fairmont Peace Hotel",
+   "沙逊大厦",
+   "Sassoon House",
+   "华懋饭店",
+   "汇中饭店"
+  ],
+  "img": 3,
+  "lat": 31.239162,
+  "lng": 121.489097
+ },
+ {
+  "id": "grand-theatre",
+  "name": "上海大剧院",
+  "cat": "landmark",
+  "desc": "人民广场北部的大型剧院，1998年开幕，大、中、小三个剧场上演歌剧、芭蕾、交响乐等演出。",
+  "metro": "人民广场站 · 1/2/8号线",
+  "district": "黄浦区",
+  "aliases": [
+   "Shanghai Grand Theatre"
+  ],
+  "img": 3,
+  "lat": 31.229565,
+  "lng": 121.471853
+ },
+ {
+  "id": "exhibition-centre",
+  "name": "上海展览中心",
+  "cat": "landmark",
+  "desc": "1955年落成的俄罗斯古典主义风格建筑群，原名中苏友好大厦，现为展会场地和上海书展主会场。",
+  "metro": "静安寺站 · 2/7/14号线",
+  "district": "静安区",
+  "aliases": [
+   "Shanghai Exhibition Centre",
+   "上海展览馆",
+   "中苏友好大厦",
+   "Sino-Soviet Friendship Building"
+  ],
+  "img": 3,
+  "lat": 31.224217,
+  "lng": 121.452646
+ },
+ {
+  "id": "great-world",
+  "name": "大世界",
+  "cat": "landmark",
+  "desc": "1917年开张的老牌室内游乐场，以哈哈镜和戏曲杂艺闻名，2017年修缮后重新开放。",
+  "metro": "大世界站 · 8/14号线",
+  "district": "黄浦区",
+  "aliases": [
+   "Great World",
+   "上海大世界",
+   "大世界游乐中心",
+   "大世界游乐场"
+  ],
+  "img": 3,
+  "lat": 31.228255,
+  "lng": 121.479319
+ },
+ {
+  "id": "concert-hall",
+  "name": "上海音乐厅",
+  "cat": "landmark",
+  "desc": "1930年落成的欧式风格音乐厅，原名南京大戏院，以自然音响效果著称。",
+  "metro": "大世界站 · 8/14号线",
+  "district": "黄浦区",
+  "aliases": [
+   "Shanghai Concert Hall",
+   "凯迪拉克·上海音乐厅",
+   "南京大戏院"
+  ],
+  "img": 3,
+  "lat": 31.226988,
+  "lng": 121.477844
+ },
+ {
+  "id": "park-hotel",
+  "name": "国际饭店",
+  "cat": "landmark",
+  "desc": "1934年落成的装饰艺术风格高楼，曾号称“远东第一楼”，楼下的蝴蝶酥常排长队。",
+  "metro": "人民广场站 · 1/2/8号线",
+  "district": "黄浦区",
+  "aliases": [
+   "Park Hotel",
+   "Park Hotel Shanghai",
+   "四行储蓄会大楼",
+   "国际大饭店"
+  ],
+  "img": 3,
+  "lat": 31.233678,
+  "lng": 121.471535
+ },
+ {
+  "id": "museum-east",
+  "name": "上海博物馆东馆",
+  "cat": "museum",
+  "desc": "浦东世纪大道旁的上海博物馆新馆区，以中国古代艺术为主，青铜、玉器、陶瓷、书法展陈丰富。",
+  "metro": "上海科技馆站 · 2号线",
+  "district": "浦东新区",
+  "aliases": [
+   "Shanghai Museum East",
+   "上博东馆"
+  ],
+  "img": 3,
+  "lat": 31.219999,
+  "lng": 121.538672
+ },
+ {
+  "id": "psa",
+  "name": "上海当代艺术博物馆",
+  "cat": "museum",
+  "desc": "由南市发电厂和世博会城市未来馆改建的当代艺术博物馆，也是上海双年展的主场馆。",
+  "metro": "西藏南路站 · 4/8号线",
+  "district": "黄浦区",
+  "aliases": [
+   "Power Station of Art",
+   "PSA"
+  ],
+  "img": 3,
+  "lat": 31.201046,
+  "lng": 121.498351
+ },
+ {
+  "id": "long-museum",
+  "name": "龙美术馆（西岸馆）",
+  "cat": "museum",
+  "desc": "藏家刘益谦、王薇夫妇创办的龙美术馆西岸分馆，展出夫妇俩的私人收藏并不定期举办特展。",
+  "metro": "龙华中路站 · 7/12号线",
+  "district": "徐汇区",
+  "aliases": [
+   "Long Museum West Bund",
+   "龙美术馆西岸馆",
+   "Long Museum"
+  ],
+  "img": 3,
+  "lat": 31.183961,
+  "lng": 121.464731
+ },
+ {
+  "id": "museum-pudong",
+  "name": "浦东美术馆",
+  "cat": "museum",
+  "desc": "陆家嘴滨江的美术馆，由法国建筑师让·努维尔设计，2021年开馆，设有13个展厅和两个镜厅。",
+  "metro": "陆家嘴站 · 2/14号线",
+  "district": "浦东新区",
+  "aliases": [
+   "Museum of Art Pudong"
+  ],
+  "img": 2,
+  "lat": 31.23832,
+  "lng": 121.496431
+ },
+ {
+  "id": "astronomy",
+  "name": "上海天文馆",
+  "cat": "museum",
+  "desc": "上海科技馆分馆，建成时为全球建筑面积最大的天文馆，整栋建筑看不到直线和直角。",
+  "metro": "滴水湖站 · 16号线",
+  "district": "浦东新区",
+  "aliases": [
+   "Shanghai Astronomy Museum"
+  ],
+  "img": 3,
+  "lat": 30.912767,
+  "lng": 121.926674
+ },
+ {
+  "id": "history-museum",
+  "name": "上海市历史博物馆",
+  "cat": "museum",
+  "desc": "设在原上海跑马总会大楼里的城市历史博物馆，讲述从古代到1949年的上海。",
+  "metro": "人民广场站 · 1/2/8号线",
+  "district": "黄浦区",
+  "aliases": [
+   "Shanghai History Museum",
+   "上海革命历史博物馆",
+   "跑马厅大楼"
+  ],
+  "img": 3,
+  "lat": 31.230697,
+  "lng": 121.471166
+ },
+ {
+  "id": "post-museum",
+  "name": "上海邮政博物馆",
+  "cat": "museum",
+  "desc": "设在1924年落成的上海邮政大楼内，展示上海邮政发展史和历代邮筒，还有楼顶花园。",
+  "metro": "天潼路站 · 10/12号线",
+  "district": "虹口区",
+  "aliases": [
+   "Shanghai Postal Museum"
+  ],
+  "img": 3,
+  "lat": 31.244455,
+  "lng": 121.485251
+ },
+ {
+  "id": "west-bund-museum",
+  "name": "西岸美术馆",
+  "cat": "museum",
+  "desc": "黄浦江畔的美术馆，由戴维·奇普菲尔德设计，2019年开馆时启动与蓬皮杜中心的五年展陈合作。",
+  "metro": "云锦路站 · 11号线",
+  "district": "徐汇区",
+  "aliases": [
+   "West Bund Museum",
+   "上海蓬皮杜中心",
+   "西岸美术馆与蓬皮杜中心",
+   "Centre Pompidou and West Bund Museum"
+  ],
+  "img": 3,
+  "lat": 31.167685,
+  "lng": 121.463852
+ },
+ {
+  "id": "glass-museum",
+  "name": "上海玻璃博物馆",
+  "cat": "museum",
+  "desc": "利用旧玻璃厂建成的玻璃主题博物馆，可看热玻璃表演，也能亲手尝试吹制。",
+  "metro": "长江西路站 · 18号线",
+  "district": "宝山区",
+  "aliases": [
+   "Shanghai Museum of Glass"
+  ],
+  "img": 3,
+  "lat": 31.343801,
+  "lng": 121.471873
+ },
+ {
+  "id": "aquarium",
+  "name": "上海海洋水族馆",
+  "cat": "museum",
+  "desc": "东方明珠旁的大型水族馆，设有9个主题展区，168米长的海底隧道可近看鲨鱼。",
+  "metro": "陆家嘴站 · 2/14号线",
+  "district": "浦东新区",
+  "aliases": [
+   "Shanghai Ocean Aquarium"
+  ],
+  "img": 3,
+  "lat": 31.240645,
+  "lng": 121.501722
+ },
+ {
+  "id": "soong-chingling",
+  "name": "宋庆龄故居",
+  "cat": "museum",
+  "desc": "淮海中路上的白色西式花园洋房，宋庆龄1948年后的上海寓所，室内按原样陈设。",
+  "metro": "交通大学站 · 10/11号线",
+  "district": "徐汇区",
+  "aliases": [
+   "Soong Ching-ling's Former Residence",
+   "Soong Ching-ling Memorial Residence",
+   "上海宋庆龄故居"
+  ],
+  "img": 3,
+  "lat": 31.2039,
+  "lng": 121.439042
+ },
+ {
+  "id": "sun-yatsen",
+  "name": "孙中山故居纪念馆",
+  "cat": "museum",
+  "desc": "孙中山1918至1924年间在上海的寓所，两层欧式小楼内按原样陈列其生活与工作场景。",
+  "metro": "淮海中路站 · 13号线",
+  "district": "黄浦区",
+  "aliases": [
+   "上海中山故居",
+   "上海孙中山故居",
+   "上海国父故居",
+   "Sun Yat-sen's Former Residence"
+  ],
+  "img": 3,
+  "lat": 31.216139,
+  "lng": 121.467745
+ },
+ {
+  "id": "sihang",
+  "name": "四行仓库抗战纪念馆",
+  "cat": "museum",
+  "desc": "苏州河北岸的老仓库，1937年四行仓库保卫战的发生地，如今部分辟为抗战纪念馆。",
+  "metro": "曲阜路站 · 8/12号线",
+  "district": "静安区",
+  "aliases": [
+   "Sihang Warehouse Battle Memorial",
+   "四行仓库",
+   "Sihang Warehouse"
+  ],
+  "img": 3,
+  "lat": 31.240161,
+  "lng": 121.471485
+ },
+ {
+  "id": "expo-museum",
+  "name": "世博会博物馆",
+  "cat": "museum",
+  "desc": "建在2010年上海世博会城市足迹馆原址上的世博主题博物馆，2017年开馆。",
+  "metro": "世博会博物馆站 · 13号线",
+  "district": "黄浦区",
+  "aliases": [
+   "World Expo Museum",
+   "上海世博会博物馆"
+  ],
+  "img": 3,
+  "lat": 31.194401,
+  "lng": 121.482177
+ },
+ {
+  "id": "xujiahui-library",
+  "name": "徐家汇藏书楼",
+  "cat": "museum",
+  "desc": "耶稣会1847年创办的图书馆，被视为上海第一座现代图书馆，楼下中式、楼上西式书库。",
+  "metro": "徐家汇站 · 1/9/11号线",
+  "district": "徐汇区",
+  "aliases": [
+   "Bibliotheca Zi-Ka-Wei",
+   "上海图书馆徐家汇藏书楼",
+   "天主教藏书楼",
+   "汇堂石室",
+   "Zikawei Library"
+  ],
+  "img": 3,
+  "lat": 31.192057,
+  "lng": 121.437573
+ },
+ {
+  "id": "wukang-rd",
+  "name": "武康路",
+  "cat": "oldstreet",
+  "desc": "原名福开森路，两旁多是民国花园洋房和老公寓，梧桐成荫，2011年入选中国历史文化名街。",
+  "metro": "上海图书馆站 · 10号线",
+  "district": "徐汇区",
+  "aliases": [
+   "Wukang Road",
+   "福开森路",
+   "Route Ferguson"
+  ],
+  "img": 3,
+  "lat": 31.20845,
+  "lng": 121.4404
+ },
+ {
+  "id": "yuyuan-rd",
+  "name": "愚园路",
+  "cat": "oldstreet",
+  "desc": "横跨静安、长宁两区的老马路，沿线花园洋房和新式里弄密集，曾有众多名人在此居住。",
+  "metro": "江苏路站 · 2/11号线",
+  "district": "静安区",
+  "img": 3,
+  "lat": 31.221042,
+  "lng": 121.436727
+ },
+ {
+  "id": "shanyin-rd",
+  "name": "山阴路",
+  "cat": "oldstreet",
+  "desc": "虹口区的老马路，沿线多新式里弄与花园住宅，鲁迅故居、茅盾旧居等名人旧居集中于此。",
+  "metro": "虹口足球场站 · 3/8号线",
+  "district": "虹口区",
+  "aliases": [
+   "施高塔路",
+   "Scott Road"
+  ],
+  "img": 3,
+  "lat": 31.266216,
+  "lng": 121.484744
+ },
+ {
+  "id": "bugaoli",
+  "name": "步高里",
+  "cat": "oldstreet",
+  "desc": "1930年建成的石库门里弄，两座刻着中法文名的中式牌楼是其特色，巴金曾在此居住。",
+  "metro": "嘉善路站 · 9/12号线",
+  "district": "黄浦区",
+  "aliases": [
+   "Cité Bourgogne"
+  ],
+  "img": 3,
+  "lat": 31.207108,
+  "lng": 121.462419
+ },
+ {
+  "id": "zhangyuan",
+  "name": "张园",
+  "cat": "oldstreet",
+  "desc": "晚清上海最大的市民公共活动场所旧址，如今的里弄建筑群经保护性改造后重新开放。",
+  "metro": "南京西路站 · 2/12/13号线",
+  "district": "静安区",
+  "aliases": [
+   "味莼园",
+   "张氏味莼园",
+   "张家花园",
+   "上海张园"
+  ],
+  "img": 3,
+  "lat": 31.228402,
+  "lng": 121.460676
+ },
+ {
+  "id": "moller-villa",
+  "name": "马勒别墅",
+  "cat": "oldstreet",
+  "desc": "陕西南路上的北欧风格花园洋房，尖顶山墙错落、宛如宫殿，如今作为酒店经营。",
+  "metro": "南京西路站 · 2/12/13号线",
+  "district": "静安区",
+  "aliases": [
+   "Moller Villa",
+   "马勒住宅",
+   "衡山马勒别墅饭店"
+  ],
+  "img": 3,
+  "lat": 31.222798,
+  "lng": 121.456466
+ },
+ {
+  "id": "hengshan-rd",
+  "name": "衡山路",
+  "cat": "oldstreet",
+  "desc": "原法租界的梧桐林荫道，沿途老洋房与历史公寓众多，1990年代起曾是上海有名的酒吧街。",
+  "metro": "衡山路站 · 1号线",
+  "district": "徐汇区",
+  "aliases": [
+   "Hengshan Road",
+   "贝当路",
+   "Avenue Pétain"
+  ],
+  "img": 3,
+  "lat": 31.202161,
+  "lng": 121.444751
+ },
+ {
+  "id": "shouning-rd",
+  "name": "寿宁路",
+  "cat": "food",
+  "desc": "黄浦区的一条食街，曾以售卖小龙虾的大排档闻名，后因管制不再允许路边摆座。",
+  "metro": "大世界站 · 8/14号线",
+  "district": "黄浦区",
+  "img": 2,
+  "lat": 31.223855,
+  "lng": 121.48206
+ },
+ {
+  "id": "nanxiang",
+  "name": "南翔馒头店（豫园）",
+  "cat": "food",
+  "desc": "1900年创办的小笼馒头老店，总店在城隍庙九曲桥边，以皮薄馅大、内含汤汁著称。",
+  "metro": "豫园站 · 10/14号线",
+  "district": "黄浦区",
+  "aliases": [
+   "南翔小笼",
+   "南翔馒头店",
+   "Nanxiang Steamed Bun Restaurant",
+   "Nanxiang Bun Shop"
+  ],
+  "img": 3,
+  "lat": 31.226549,
+  "lng": 121.491577
+ },
+ {
+  "id": "zhapu-rd",
+  "name": "乍浦路",
+  "cat": "food",
+  "desc": "虹口老马路，中国第一盏电灯和第一家电影院都出现在这里，1980年代末起成为美食街。",
+  "metro": "四川北路站 · 10号线",
+  "district": "虹口区",
+  "img": 3,
+  "lat": 31.248171,
+  "lng": 121.487334
+ },
+ {
+  "id": "chenshan",
+  "name": "辰山植物园",
+  "cat": "park",
+  "desc": "松江佘山镇的大型植物园，园内有辰山、矿坑花园和大型展览温室，2026年获批成为国家植物园。",
+  "metro": "距洞泾站约 4.6 公里",
+  "district": "松江区",
+  "aliases": [
+   "上海辰山国家植物园",
+   "上海辰山植物园"
+  ],
+  "img": 3,
+  "lat": 31.075959,
+  "lng": 121.183017
+ },
+ {
+  "id": "zhongshan-park",
+  "name": "中山公园",
+  "cat": "park",
+  "desc": "长宁区的老公园，前身是1914年辟建的租界公园兆丰花园，英式布局中融入中式、日式园林元素。",
+  "metro": "中山公园站 · 2/3/4号线",
+  "district": "长宁区",
+  "aliases": [
+   "Zhongshan Park",
+   "Jessfield Park",
+   "极司非而公园",
+   "兆丰花园",
+   "兆丰公园"
+  ],
+  "img": 3,
+  "lat": 31.221478,
+  "lng": 121.420266
+ },
+ {
+  "id": "renmin-park",
+  "name": "人民公园",
+  "cat": "park",
+  "desc": "人民广场北侧的市中心公园，由旧跑马场改建，以英语角和周末相亲角闻名。",
+  "metro": "人民广场站 · 1/2/8号线",
+  "district": "黄浦区",
+  "aliases": [
+   "People's Park",
+   "上海人民公园"
+  ],
+  "img": 3,
+  "lat": 31.232082,
+  "lng": 121.473339
+ },
+ {
+  "id": "expo-culture-park",
+  "name": "世博文化公园",
+  "cat": "park",
+  "desc": "由世博园C区和后滩公园改造而成的大型滨江公园，有双子山、申园和保留的世博展馆。",
+  "metro": "世博大道站 · 13号线",
+  "district": "浦东新区",
+  "aliases": [
+   "上海世博文化公园"
+  ],
+  "img": 3,
+  "lat": 31.179584,
+  "lng": 121.478169
+ },
+ {
+  "id": "paotaiwan",
+  "name": "吴淞炮台湾湿地森林公园",
+  "cat": "park",
+  "desc": "吴淞口畔的湿地森林公园，由钢渣回填地改造而成，可看江景、观鸟和寻访炮台旧迹。",
+  "metro": "距水产路站约 2.7 公里",
+  "district": "宝山区",
+  "aliases": [
+   "Wusong Paotaiwan National Wetland Park",
+   "吴淞炮台湾国家湿地公园"
+  ],
+  "img": 3,
+  "lat": 31.397258,
+  "lng": 121.509836
+ },
+ {
+  "id": "gucun",
+  "name": "顾村公园",
+  "cat": "park",
+  "desc": "宝山区的大型公园，园内种有数千株樱花，每年春天举办樱花节，另有恐龙主题游乐园。",
+  "metro": "顾村公园站 · 7/15号线",
+  "district": "宝山区",
+  "aliases": [
+   "Gucun Park"
+  ],
+  "img": 3,
+  "lat": 31.34111,
+  "lng": 121.375147
+ },
+ {
+  "id": "shanghai-zoo",
+  "name": "上海动物园",
+  "cat": "park",
+  "desc": "由老高尔夫球场改建的大型动物园，草坪开阔、绿树成荫，可看到大熊猫等珍稀动物。",
+  "metro": "上海动物园站 · 10号线",
+  "district": "长宁区",
+  "aliases": [
+   "Shanghai Zoo",
+   "西郊公园",
+   "Shanghai Zoological Park"
+  ],
+  "img": 3,
+  "lat": 31.19323,
+  "lng": 121.362514
+ },
+ {
+  "id": "changfeng",
+  "name": "长风公园",
+  "cat": "park",
+  "desc": "普陀区的大型山水公园，有人工湖银锄湖和铁臂山，湖底建有长风海洋世界水族馆。",
+  "metro": "长风公园站 · 15号线",
+  "district": "普陀区",
+  "aliases": [
+   "Changfeng Park"
+  ],
+  "img": 3,
+  "lat": 31.225302,
+  "lng": 121.3994
+ },
+ {
+  "id": "sculpture-park",
+  "name": "静安雕塑公园",
+  "cat": "park",
+  "desc": "静安区东部的开放式雕塑公园，园中有上海自然博物馆，2022年拆除围墙后全天开放。",
+  "metro": "自然博物馆站 · 13号线",
+  "district": "静安区",
+  "aliases": [
+   "Jing'an Sculpture Park",
+   "Jingan Sculpture Park"
+  ],
+  "img": 3,
+  "lat": 31.234797,
+  "lng": 121.464037
+ },
+ {
+  "id": "jingan-park",
+  "name": "静安公园",
+  "cat": "park",
+  "desc": "南京西路静安寺对面的城市公园，前身是租界时期的外国公墓。",
+  "metro": "静安寺站 · 2/7/14号线",
+  "district": "静安区",
+  "aliases": [
+   "Jing'an Park"
+  ],
+  "img": 3,
+  "lat": 31.221997,
+  "lng": 121.446838
+ },
+ {
+  "id": "lujiazui-green",
+  "name": "陆家嘴中心绿地",
+  "cat": "park",
+  "desc": "陆家嘴摩天楼群中央的一片开放式大草坪，湖水、喷泉与四周高楼相映，适合歇脚仰望。",
+  "metro": "陆家嘴站 · 2/14号线",
+  "district": "浦东新区",
+  "img": 3,
+  "lat": 31.238141,
+  "lng": 121.506066
+ },
+ {
+  "id": "yongkang-rd",
+  "name": "永康路",
+  "cat": "night",
+  "desc": "徐汇区五百多米长的小马路，两侧种有悬铃木，沿途多为20世纪二三十年代的西班牙式花园住宅。",
+  "metro": "陕西南路站 · 1/10/12号线",
+  "district": "徐汇区",
+  "aliases": [
+   "雷米路"
+  ],
+  "img": 3,
+  "lat": 31.210053,
+  "lng": 121.455946
+ },
+ {
+  "id": "yangpu-bridge",
+  "name": "杨浦大桥",
+  "cat": "night",
+  "desc": "连接杨浦区与浦东新区的内环线斜拉桥，602米主跨在1993年通车时居世界斜拉桥之首。",
+  "metro": "歇浦路站 · 14号线",
+  "district": "杨浦区",
+  "aliases": [
+   "Yangpu Bridge"
+  ],
+  "img": 3,
+  "lat": 31.255129,
+  "lng": 121.545545
+ },
+ {
+  "id": "lupu-bridge",
+  "name": "卢浦大桥",
+  "cat": "night",
+  "desc": "2003年通车的黄浦江钢拱桥，主跨550米，建成时是世界上跨度最大的拱桥。",
+  "metro": "世博大道站 · 13号线",
+  "district": "浦东新区",
+  "aliases": [
+   "Lupu Bridge"
+  ],
+  "img": 3,
+  "lat": 31.188721,
+  "lng": 121.48111
+ },
+ {
+  "id": "circus",
+  "name": "上海马戏城",
+  "cat": "night",
+  "desc": "外观为金色半圆球的杂技剧场，常年上演多媒体杂技秀《时空之旅2》。",
+  "metro": "上海马戏城站 · 1号线",
+  "district": "静安区",
+  "aliases": [
+   "Shanghai Circus World"
+  ],
+  "img": 3,
+  "lat": 31.278153,
+  "lng": 121.451533
+ },
+ {
+  "id": "nanjing-west",
+  "name": "南京西路",
+  "cat": "shopping",
+  "desc": "前身为静安寺路的高端商业街，商场写字楼林立，沿线保留着不少老公寓与花园住宅。",
+  "metro": "南京西路站 · 2/12/13号线",
+  "district": "静安区",
+  "aliases": [
+   "静安寺路",
+   "Bubbling Well Road"
+  ],
+  "img": 3,
+  "lat": 31.230443,
+  "lng": 121.460337
+ },
+ {
+  "id": "huaihai-rd",
+  "name": "淮海中路",
+  "cat": "shopping",
+  "desc": "横贯原法租界的商业大街，商场与老洋房、历史公寓并存，比南京路更受本地人青睐。",
+  "metro": "淮海中路站 · 13号线",
+  "district": "黄浦区",
+  "aliases": [
+   "淮海路",
+   "Huaihai Road",
+   "霞飞路",
+   "Avenue Joffre"
+  ],
+  "img": 3,
+  "lat": 31.219198,
+  "lng": 121.464793
+ },
+ {
+  "id": "xujiahui",
+  "name": "徐家汇商圈",
+  "cat": "shopping",
+  "desc": "上海十大商圈之一，大型商场环绕地铁站上方的路口，周边有天主堂、藏书楼等历史建筑。",
+  "metro": "徐家汇站 · 1/9/11号线",
+  "district": "徐汇区",
+  "aliases": [
+   "Xujiahui",
+   "徐家汇",
+   "Zikawei"
+  ],
+  "img": 2,
+  "lat": 31.193826,
+  "lng": 121.438522
+ },
+ {
+  "id": "ifc-mall",
+  "name": "上海国金中心",
+  "cat": "shopping",
+  "desc": "陆家嘴的商业综合体，包含两座塔楼和 IFC Mall 商场，地下直通陆家嘴地铁站。",
+  "metro": "陆家嘴站 · 2/14号线",
+  "district": "浦东新区",
+  "aliases": [
+   "Shanghai IFC",
+   "IFC Mall",
+   "上海国际金融中心",
+   "Shanghai International Finance Center",
+   "国金中心"
+  ],
+  "img": 3,
+  "lat": 31.236351,
+  "lng": 121.50231
+ },
+ {
+  "id": "qiantan-taikooli",
+  "name": "前滩太古里",
+  "cat": "shopping",
+  "desc": "前滩的街区式商场，南北两区由中央公园相连，屋顶的悦目桥可眺望黄浦江。",
+  "metro": "东方体育中心站 · 6/8/11号线",
+  "district": "浦东新区",
+  "img": 3,
+  "lat": 31.153041,
+  "lng": 121.481496
+ },
+ {
+  "id": "global-harbor",
+  "name": "上海环球港",
+  "cat": "shopping",
+  "desc": "普陀区中山北路的大型商业综合体，室内满是洛可可、巴洛克风格装饰，地铁站直通商场。",
+  "metro": "金沙江路站 · 3/4/13号线",
+  "district": "普陀区",
+  "aliases": [
+   "Global Harbor",
+   "上海月星环球港"
+  ],
+  "img": 2,
+  "lat": 31.232336,
+  "lng": 121.412541
+ },
+ {
+  "id": "m50",
+  "name": "M50创意园",
+  "cat": "niche",
+  "desc": "苏州河畔由老纺织厂改造的当代艺术园区，上百位艺术家的工作室和画廊向公众开放。",
+  "metro": "江宁路站 · 13号线",
+  "district": "普陀区",
+  "aliases": [
+   "M50",
+   "50 Moganshan Road",
+   "莫干山路50号"
+  ],
+  "img": 3,
+  "lat": 31.248014,
+  "lng": 121.449345
+ },
+ {
+  "id": "laochangfang",
+  "name": "1933老场坊",
+  "cat": "niche",
+  "desc": "由1933年建成的工部局宰牲场改造的创意园区，以错综的廊桥和厚重的混凝土建筑著称。",
+  "metro": "海伦路站 · 4/10号线",
+  "district": "虹口区",
+  "aliases": [
+   "1933 Old Millfun",
+   "Old Millfun",
+   "上海公共租界工部局宰牲场",
+   "工部局宰牲场"
+  ],
+  "img": 3,
+  "lat": 31.254659,
+  "lng": 121.492327
+ },
+ {
+  "id": "tianai-rd",
+  "name": "甜爱路",
+  "cat": "niche",
+  "desc": "虹口区一条水杉夹道的小路，有爱情墙和爱心邮筒，被称为上海“最浪漫”的路。",
+  "metro": "虹口足球场站 · 3/8号线",
+  "district": "虹口区",
+  "img": 3,
+  "lat": 31.266389,
+  "lng": 121.483688
+ },
+ {
+  "id": "columbia-circle",
+  "name": "上生·新所",
+  "cat": "niche",
+  "desc": "新华路街道的商业街区，所在一带是民国时被称为“外国弄堂”的哥伦比亚住宅圈。",
+  "metro": "交通大学站 · 10/11号线",
+  "district": "长宁区",
+  "aliases": [
+   "Columbia Circle",
+   "哥伦比亚住宅圈"
+  ],
+  "img": 2,
+  "lat": 31.208305,
+  "lng": 121.428147
+ },
+ {
+  "id": "bund-tunnel",
+  "name": "外滩观光隧道",
+  "cat": "niche",
+  "desc": "连接外滩与陆家嘴的过江观光隧道，乘缆索牵引的无人驾驶车厢穿行江底，沿途有灯光秀。",
+  "metro": "南京东路站 · 2/10号线",
+  "district": "黄浦区",
+  "aliases": [
+   "Bund Sightseeing Tunnel",
+   "上海外滩观光隧道"
+  ],
+  "img": 3,
+  "lat": 31.239578,
+  "lng": 121.490572
+ },
+ {
+  "id": "zhujiajiao",
+  "name": "朱家角古镇",
+  "cat": "daytrip",
+  "desc": "青浦区的江南水乡古镇，河港纵横、石桥众多，老街两侧保留着大量明清建筑。",
+  "metro": "朱家角站 · 17号线",
+  "district": "青浦区",
+  "aliases": [
+   "Zhujiajiao",
+   "朱家角",
+   "珠街阁",
+   "角里"
+  ],
+  "img": 3,
+  "lat": 31.114399,
+  "lng": 121.053747
+ },
+ {
+  "id": "qibao",
+  "name": "七宝古镇",
+  "cat": "daytrip",
+  "desc": "闵行区的古镇，蒲汇塘穿镇而过，老街上小吃、老宅和七宝教寺等景点集中。",
+  "metro": "七宝站 · 9号线",
+  "district": "闵行区",
+  "aliases": [
+   "Qibao Old Town",
+   "Qibao ancient town",
+   "七宝老街"
+  ],
+  "img": 3,
+  "lat": 31.151716,
+  "lng": 121.354725
+ },
+ {
+  "id": "fengjing",
+  "name": "枫泾古镇",
+  "cat": "daytrip",
+  "desc": "上海西南端的江南水乡古镇，河道纵横、古桥众多，也是金山农民画的发源地。",
+  "district": "金山区",
+  "aliases": [
+   "Fengjing Ancient Town",
+   "Fengjing Old Town",
+   "枫泾镇"
+  ],
+  "img": 3,
+  "lat": 30.887364,
+  "lng": 121.017523
+ },
+ {
+  "id": "disney",
+  "name": "上海迪士尼乐园",
+  "cat": "daytrip",
+  "desc": "中国大陆第一座迪士尼乐园，单一乐园面积居全球迪士尼乐园之首，现有八大主题园区。",
+  "metro": "迪士尼站 · 11号线",
+  "district": "浦东新区",
+  "aliases": [
+   "Shanghai Disneyland",
+   "上海迪士尼"
+  ],
+  "img": 3,
+  "lat": 31.144068,
+  "lng": 121.660533
+ },
+ {
+  "id": "xinchang",
+  "name": "新场古镇",
+  "cat": "daytrip",
+  "desc": "浦东南汇一带的古镇，镇名意为“新的盐场”，新场大街曾是电影《色，戒》的外景地。",
+  "metro": "距新场站约 2.3 公里",
+  "district": "浦东新区",
+  "aliases": [
+   "新场镇"
+  ],
+  "img": 3,
+  "lat": 31.024708,
+  "lng": 121.646549
+ },
+ {
+  "id": "sheshan",
+  "name": "佘山",
+  "cat": "daytrip",
+  "desc": "松江区的东、西两座山丘，西佘山顶有天主教圣母大殿和天文台，周边划为国家森林公园。",
+  "metro": "距佘山站约 3.7 公里",
+  "district": "松江区",
+  "aliases": [
+   "Sheshan",
+   "佘山国家森林公园"
+  ],
+  "img": 3,
+  "lat": 31.094282,
+  "lng": 121.19243
+ },
+ {
+  "id": "thames-town",
+  "name": "泰晤士小镇",
+  "cat": "daytrip",
+  "desc": "松江新城里的英伦风情小镇，卵石街道、维多利亚式联排屋和仿英式教堂吸引不少新人来拍婚纱照。",
+  "metro": "距松江新城站约 3.4 公里",
+  "district": "松江区",
+  "aliases": [
+   "Thames Town"
+  ],
+  "img": 3,
+  "lat": 31.032851,
+  "lng": 121.195469
+ },
+ {
+  "id": "wildlife-park",
+  "name": "上海野生动物园",
+  "cat": "daytrip",
+  "desc": "中国首座国家级野生动物园，可乘车穿行猛兽散放区，也有步行观赏区和动物表演。",
+  "metro": "距野生动物园站约 2.1 公里",
+  "district": "浦东新区",
+  "aliases": [
+   "Shanghai Wild Animal Park"
+  ],
+  "img": 3,
+  "lat": 31.055253,
+  "lng": 121.720989
+ },
+ {
+  "id": "zuibaichi",
+  "name": "醉白池",
+  "cat": "daytrip",
+  "desc": "位于松江区人民南路的古典园林，上海五大古典园林之一，四季花木各有看点。",
+  "metro": "醉白池站 · 9号线",
+  "district": "松江区",
+  "aliases": [
+   "Zuibaichi",
+   "Zuibai Pond Garden",
+   "醉白池公园"
+  ],
+  "img": 3,
+  "lat": 31.001465,
+  "lng": 121.231065
+ },
+ {
+  "id": "fangta",
+  "name": "方塔园",
+  "cat": "daytrip",
+  "desc": "松江老城里的文物园林，以方塔为中心，汇集照壁、古桥、古建与竹构的何陋轩。",
+  "metro": "距醉白池站约 1.7 公里",
+  "district": "松江区",
+  "aliases": [
+   "松江方塔园",
+   "Fangta pagoda"
+  ],
+  "img": 3,
+  "lat": 31.004478,
+  "lng": 121.246567
+ },
+ {
+  "id": "guyi",
+  "name": "古猗园",
+  "cat": "daytrip",
+  "desc": "嘉定南翔的明代江南园林，以翠竹为特色，也是南翔小笼的发祥地。",
+  "metro": "南翔站 · 11号线",
+  "district": "嘉定区",
+  "aliases": [
+   "Guyi Garden",
+   "猗园"
+  ],
+  "img": 3,
+  "lat": 31.2919,
+  "lng": 121.316372
+ },
+ {
+  "id": "jiading-confucius",
+  "name": "嘉定孔庙",
+  "cat": "daytrip",
+  "desc": "始建于南宋的孔庙，建筑群保存较完整，素有“吴中第一”之称，现为上海中国科举博物馆。",
+  "metro": "距嘉定北站约 1.8 公里",
+  "district": "嘉定区",
+  "aliases": [
+   "Jiading Confucius Temple",
+   "上海中国科举博物馆",
+   "Shanghai China Keju Museum"
+  ],
+  "img": 3,
+  "lat": 31.381486,
+  "lng": 121.252959
+ },
+ {
+  "id": "circuit",
+  "name": "上海国际赛车场",
+  "cat": "daytrip",
+  "desc": "嘉定安亭的国际赛车场，F1中国大奖赛举办地，赛道布局取自“上”字。",
+  "metro": "上海赛车场站 · 11号线",
+  "district": "嘉定区",
+  "aliases": [
+   "Shanghai International Circuit",
+   "SAIC Shanghai International Circuit",
+   "上海上汽国际赛车场",
+   "上海赛车场"
+  ],
+  "img": 2,
+  "lat": 31.338019,
+  "lng": 121.224051
  }
 ]

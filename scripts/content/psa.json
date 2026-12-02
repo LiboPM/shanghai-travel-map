@@ -1,0 +1,27 @@
+{
+  "id": "psa",
+  "desc": "由南市发电厂和世博会城市未来馆改建的当代艺术博物馆，也是上海双年展的主场馆。",
+  "intro": [
+    "上海当代艺术博物馆位于黄浦区的黄浦江畔，英文名 Power Station of Art（简称 PSA），是中国内地第一座公立的当代艺术博物馆。建筑面积4万多平方米，展陈面积约1.5万平方米，设有12个展厅。这里不设常设展览，以不定期更换的当代艺术展为主，也举办设计类展览；自2012年开馆起，它一直是上海双年展的主场馆。",
+    "这里原是南市发电厂，其前身是1897年清政府在十六铺老太平码头创办的南市电灯厂，1955年定名南市发电厂，2007年机组全部停运。随后厂房在保持原有外形高度的前提下，内部由四层改建为八层，2010年世博会期间作为城市未来馆使用，烟囱上还装了一支温度计。世博会后再次改造时，高165米的烟囱、屋顶的发电机组和厂房的整体格局都被保留下来。2012年10月1日，博物馆与对岸由中国馆改建的中华艺术宫同日开馆，第九届上海双年展也同时开幕。",
+    "参观时，除了展厅里不断更换的当代艺术作品，建筑本身的发电厂遗存也值得留意。原先装在烟囱上的温度计、LED 显示屏和灯具因锈蚀老化，已于2023年拆除。2015年，这里被列为上海市优秀历史建筑。"
+  ],
+  "duration": "1–2 小时",
+  "bestTime": "工作日人少，观展更从容；上海双年展举办期间展览集中，周末人流较多。",
+  "tips": [
+    "从地铁4、8号线西藏南路站2号口步行约15分钟可到，也可从4号线南浦大桥站步行前往。",
+    "这里没有常设展，展览更换频繁，出发前先在官网查看当期展览以及是否需要预约。",
+    "可与隔江相望、同样由世博场馆改建的中华艺术宫安排在同一天参观。"
+  ],
+  "address": { "text": "黄浦区花园港路200号", "source": "OpenStreetMap / Wikivoyage" },
+  "hours": { "text": "周二至周日 11:00–19:00（18:00 停止入场），法定节假日均开放", "source": "OpenStreetMap / Wikivoyage", "sourceDate": "2016-02-05" },
+  "price": { "text": "免费（特展除外）", "source": "Wikivoyage", "sourceDate": "2016-02-05" },
+  "caveat": null,
+  "aliases": ["Power Station of Art", "PSA"],
+  "sources": [
+    { "label": "维基百科：上海当代艺术博物馆", "url": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E5%BD%93%E4%BB%A3%E8%89%BA%E6%9C%AF%E5%8D%9A%E7%89%A9%E9%A6%86" },
+    { "label": "英文维基百科：Power Station of Art", "url": "https://en.wikipedia.org/wiki/Power_Station_of_Art" },
+    { "label": "Wikivoyage：Shanghai/Huangpu", "url": "https://en.wikivoyage.org/wiki/Shanghai/Huangpu" },
+    { "label": "OpenStreetMap", "url": "https://www.openstreetmap.org/way/298132744" }
+  ]
+}

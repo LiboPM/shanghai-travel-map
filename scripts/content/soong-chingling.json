@@ -1,0 +1,27 @@
+{
+  "id": "soong-chingling",
+  "desc": "淮海中路上的白色西式花园洋房，宋庆龄1948年后的上海寓所，室内按原样陈设。",
+  "intro": [
+    "宋庆龄故居位于徐汇区淮海中路1843号，地处原法租界西部。宋庆龄是孙中山的夫人，后来担任国家副主席和名誉主席，这里是她1948年以后在上海的寓所，也是她在沪从事国务活动的主要场所之一。故居是一幢白色的西式住宅，船形假三层，砖木混凝土结构；楼前是宽阔的草坪，楼后花木繁茂，长方形的院子四周环种常青的香樟。",
+    "这幢住宅建于1920年代，最早是船主鲍尔的私人别墅，后几经易手，1940年由银行家朱博泉购得，抗战胜利后被收归国有。1948年，这里被拨归宋庆龄居住。1949年以后，她在这里会见过毛泽东、周恩来、刘少奇等中国领导人，以及金日成、苏加诺、西哈努克等外国元首和政府首脑。1963年起她主要在北京工作，只是不时回沪小住。1981年宋庆龄逝世后，故居于当年10月建成纪念馆并先行内部开放，1988年起向公众开放，2001年被列为全国重点文物保护单位。",
+    "故居内的陈设按宋庆龄生前原样布置。底层有客厅、餐厅和书房：客厅挂着孙中山遗像和1961年毛泽东来访时的合影，餐厅陈列着外国来宾赠送的礼品，书房藏有中、英、法、俄等文字的书籍4000余册。楼上卧室的柚木家具是她父母当年送的嫁妆，壁炉上孙中山用过的座钟，指针停在她去世的时刻20时18分。故居共收藏宋庆龄相关物品逾15000件，车库里还停放着几辆当年的公务用车。"
+  ],
+  "duration": "1 小时左右",
+  "bestTime": "工作日上午较清静；春秋两季庭院草木景致更好。",
+  "tips": [
+    "地铁10号线、11号线交通大学站1号口出站最近；也可从10号线上海图书馆站出站后向西步行几个街区。",
+    "武康大楼就在附近，可与武康路、衡山路串成一条老洋房街区散步路线。",
+    "室内按原样陈设，参观时请按指示路线行进，留意现场的拍照规定；故居内设有纪念品商店。"
+  ],
+  "address": { "text": "徐汇区淮海中路1843号", "source": "OpenStreetMap" },
+  "hours": { "text": "09:00–16:30", "source": "Wikivoyage", "sourceDate": null },
+  "price": null,
+  "caveat": null,
+  "aliases": ["Soong Ching-ling's Former Residence", "Soong Ching-ling Memorial Residence", "上海宋庆龄故居"],
+  "sources": [
+    { "label": "维基百科：上海宋庆龄故居", "url": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E5%AE%8B%E5%BA%86%E9%BE%84%E6%95%85%E5%B1%85" },
+    { "label": "维基百科（英文）：Soong Ching-ling Memorial Residence (Shanghai)", "url": "https://en.wikipedia.org/wiki/Soong_Ching-ling_Memorial_Residence_(Shanghai)" },
+    { "label": "Wikivoyage：Shanghai/French Concession", "url": "https://en.wikivoyage.org/wiki/Shanghai/French_Concession" },
+    { "label": "OpenStreetMap", "url": "https://www.openstreetmap.org/way/490214455" }
+  ]
+}

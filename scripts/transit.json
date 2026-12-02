@@ -1,0 +1,1527 @@
+{
+ "lineColors": {
+  "1": "#E4002B",
+  "2": "#97D700",
+  "3": "#FFD100",
+  "4": "#5F259F",
+  "5": "#AC4FC6",
+  "6": "#D9017A",
+  "7": "#FF6900",
+  "8": "#009FDF",
+  "9": "#71C5E8",
+  "10": "#C1A7E2",
+  "11": "#76232F",
+  "12": "#007B5F",
+  "13": "#EF95CF",
+  "14": "#827A04",
+  "15": "#BBA786",
+  "16": "#2CD5C4",
+  "17": "#C09C83",
+  "18": "#D6A461"
+ },
+ "pois": {
+  "bund": [
+   {
+    "name": "南京东路",
+    "lines": [
+     "2",
+     "10"
+    ],
+    "exit": "7",
+    "dist": 500
+   },
+   {
+    "name": "天潼路",
+    "lines": [
+     "10",
+     "12"
+    ],
+    "exit": "3",
+    "dist": 880
+   }
+  ],
+  "waibaidu": [
+   {
+    "name": "天潼路",
+    "lines": [
+     "10",
+     "12"
+    ],
+    "exit": "3",
+    "dist": 700
+   },
+   {
+    "name": "南京东路",
+    "lines": [
+     "2",
+     "10"
+    ],
+    "exit": "6",
+    "dist": 710
+   }
+  ],
+  "pearl": [
+   {
+    "name": "陆家嘴",
+    "lines": [
+     "2",
+     "14"
+    ],
+    "exit": "1",
+    "dist": 220
+   }
+  ],
+  "sh-tower": [
+   {
+    "name": "陆家嘴",
+    "lines": [
+     "2",
+     "14"
+    ],
+    "exit": "7",
+    "dist": 380
+   }
+  ],
+  "wfc": [
+   {
+    "name": "陆家嘴",
+    "lines": [
+     "2",
+     "14"
+    ],
+    "exit": "7",
+    "dist": 440
+   },
+   {
+    "name": "东昌路",
+    "lines": [
+     "14"
+    ],
+    "exit": null,
+    "dist": 670
+   }
+  ],
+  "peoples-square": [
+   {
+    "name": "人民广场",
+    "lines": [
+     "1",
+     "2",
+     "8"
+    ],
+    "exit": "2",
+    "dist": 20
+   }
+  ],
+  "nanjing-rd": [
+   {
+    "name": "南京东路",
+    "lines": [
+     "2",
+     "10"
+    ],
+    "exit": "4",
+    "dist": 260
+   }
+  ],
+  "yuyuan": [
+   {
+    "name": "豫园",
+    "lines": [
+     "10",
+     "14"
+    ],
+    "exit": "3",
+    "dist": 490
+   }
+  ],
+  "xintiandi": [
+   {
+    "name": "一大会址·黄陂南路",
+    "lines": [
+     "1",
+     "14"
+    ],
+    "exit": "2",
+    "dist": 340
+   },
+   {
+    "name": "一大会址·新天地",
+    "lines": [
+     "10",
+     "13"
+    ],
+    "exit": "1",
+    "dist": 370
+   }
+  ],
+  "tianzifang": [
+   {
+    "name": "打浦桥",
+    "lines": [
+     "9"
+    ],
+    "exit": "1",
+    "dist": 150
+   }
+  ],
+  "wukang": [
+   {
+    "name": "交通大学",
+    "lines": [
+     "10",
+     "11"
+    ],
+    "exit": "1",
+    "dist": 350
+   }
+  ],
+  "duolun": [
+   {
+    "name": "东宝兴路",
+    "lines": [
+     "3"
+    ],
+    "exit": "1",
+    "dist": 390
+   },
+   {
+    "name": "虹口足球场",
+    "lines": [
+     "3",
+     "8"
+    ],
+    "exit": "6",
+    "dist": 670
+   }
+  ],
+  "bund-source": [
+   {
+    "name": "南京东路",
+    "lines": [
+     "2",
+     "10"
+    ],
+    "exit": "6",
+    "dist": 530
+   },
+   {
+    "name": "天潼路",
+    "lines": [
+     "10",
+     "12"
+    ],
+    "exit": "3",
+    "dist": 560
+   }
+  ],
+  "wenmiao": [
+   {
+    "name": "老西门",
+    "lines": [
+     "8",
+     "10"
+    ],
+    "exit": "7",
+    "dist": 330
+   }
+  ],
+  "anfu": [
+   {
+    "name": "常熟路",
+    "lines": [
+     "1",
+     "7"
+    ],
+    "exit": "8",
+    "dist": 580
+   },
+   {
+    "name": "上海图书馆",
+    "lines": [
+     "10"
+    ],
+    "exit": "1",
+    "dist": 620
+   }
+  ],
+  "sinan": [
+   {
+    "name": "一大会址·新天地",
+    "lines": [
+     "10",
+     "13"
+    ],
+    "exit": "5",
+    "dist": 560
+   },
+   {
+    "name": "淮海中路",
+    "lines": [
+     "13"
+    ],
+    "exit": "1",
+    "dist": 710
+   }
+  ],
+  "sh-museum": [
+   {
+    "name": "大世界",
+    "lines": [
+     "8",
+     "14"
+    ],
+    "exit": "4",
+    "dist": 300
+   },
+   {
+    "name": "人民广场",
+    "lines": [
+     "1",
+     "2",
+     "8"
+    ],
+    "exit": "1",
+    "dist": 310
+   }
+  ],
+  "yida": [
+   {
+    "name": "一大会址·黄陂南路",
+    "lines": [
+     "1",
+     "14"
+    ],
+    "exit": "2",
+    "dist": 330
+   },
+   {
+    "name": "一大会址·新天地",
+    "lines": [
+     "10",
+     "13"
+    ],
+    "exit": "1",
+    "dist": 390
+   }
+  ],
+  "planning": [
+   {
+    "name": "人民广场",
+    "lines": [
+     "1",
+     "2",
+     "8"
+    ],
+    "exit": "2",
+    "dist": 40
+   }
+  ],
+  "sci-tech": [
+   {
+    "name": "上海科技馆",
+    "lines": [
+     "2"
+    ],
+    "exit": "8",
+    "dist": 200
+   }
+  ],
+  "cafa": [
+   {
+    "name": "中华艺术宫",
+    "lines": [
+     "8"
+    ],
+    "exit": "3",
+    "dist": 110
+   }
+  ],
+  "nature-museum": [
+   {
+    "name": "自然博物馆",
+    "lines": [
+     "13"
+    ],
+    "exit": "2",
+    "dist": 80
+   }
+  ],
+  "jewish": [
+   {
+    "name": "提篮桥",
+    "lines": [
+     "12"
+    ],
+    "exit": "1",
+    "dist": 150
+   }
+  ],
+  "century-park": [
+   {
+    "name": "迎春路",
+    "lines": [
+     "18"
+    ],
+    "exit": "3",
+    "dist": 340
+   }
+  ],
+  "fuxing-park": [
+   {
+    "name": "淮海中路",
+    "lines": [
+     "13"
+    ],
+    "exit": "1",
+    "dist": 510
+   },
+   {
+    "name": "一大会址·新天地",
+    "lines": [
+     "10",
+     "13"
+    ],
+    "exit": "5",
+    "dist": 510
+   }
+  ],
+  "gongqing": [
+   {
+    "name": "市光路",
+    "lines": [
+     "8"
+    ],
+    "exit": "2",
+    "dist": 1950
+   }
+  ],
+  "luxun-park": [
+   {
+    "name": "虹口足球场",
+    "lines": [
+     "3",
+     "8"
+    ],
+    "exit": "1",
+    "dist": 320
+   }
+  ],
+  "xujiahui-park": [
+   {
+    "name": "徐家汇",
+    "lines": [
+     "1",
+     "9",
+     "11"
+    ],
+    "exit": "15",
+    "dist": 550
+   },
+   {
+    "name": "衡山路",
+    "lines": [
+     "1"
+    ],
+    "exit": "2",
+    "dist": 670
+   }
+  ],
+  "botanical": [
+   {
+    "name": "石龙路",
+    "lines": [
+     "3"
+    ],
+    "exit": null,
+    "dist": 1110
+   }
+  ],
+  "chenghuangmiao": [
+   {
+    "name": "豫园",
+    "lines": [
+     "10",
+     "14"
+    ],
+    "exit": "3",
+    "dist": 540
+   }
+  ],
+  "yunnan-rd": [
+   {
+    "name": "大世界",
+    "lines": [
+     "8",
+     "14"
+    ],
+    "exit": "2",
+    "dist": 120
+   }
+  ],
+  "huanghe-rd": [
+   {
+    "name": "新闸路",
+    "lines": [
+     "1"
+    ],
+    "exit": "6",
+    "dist": 130
+   }
+  ],
+  "wujiang-rd": [
+   {
+    "name": "南京西路",
+    "lines": [
+     "2",
+     "12",
+     "13"
+    ],
+    "exit": "3",
+    "dist": 50
+   }
+  ],
+  "lujiazui-riverside": [
+   {
+    "name": "陆家嘴",
+    "lines": [
+     "2",
+     "14"
+    ],
+    "exit": "7",
+    "dist": 480
+   }
+  ],
+  "shiliupu": [
+   {
+    "name": "豫园",
+    "lines": [
+     "10",
+     "14"
+    ],
+    "exit": "1",
+    "dist": 990
+   },
+   {
+    "name": "陆家嘴",
+    "lines": [
+     "2",
+     "14"
+    ],
+    "exit": "7",
+    "dist": 1060
+   }
+  ],
+  "north-bund": [
+   {
+    "name": "国际客运中心",
+    "lines": [
+     "12"
+    ],
+    "exit": "1",
+    "dist": 340
+   }
+  ],
+  "west-bund": [
+   {
+    "name": "云锦路",
+    "lines": [
+     "11"
+    ],
+    "exit": "1",
+    "dist": 200
+   }
+  ],
+  "nanpu": [
+   {
+    "name": "南浦大桥",
+    "lines": [
+     "4"
+    ],
+    "exit": "1",
+    "dist": 540
+   }
+  ],
+  "jinmao": [
+   {
+    "name": "陆家嘴",
+    "lines": [
+     "2",
+     "14"
+    ],
+    "exit": "7",
+    "dist": 270
+   }
+  ],
+  "jingan-temple": [
+   {
+    "name": "静安寺",
+    "lines": [
+     "2",
+     "7",
+     "14"
+    ],
+    "exit": "1",
+    "dist": 50
+   }
+  ],
+  "jade-buddha": [
+   {
+    "name": "江宁路",
+    "lines": [
+     "13"
+    ],
+    "exit": "3",
+    "dist": 240
+   }
+  ],
+  "longhua": [
+   {
+    "name": "龙华",
+    "lines": [
+     "11",
+     "12"
+    ],
+    "exit": "4",
+    "dist": 130
+   }
+  ],
+  "xujiahui-cathedral": [
+   {
+    "name": "徐家汇",
+    "lines": [
+     "1",
+     "9",
+     "11"
+    ],
+    "exit": "3",
+    "dist": 160
+   }
+  ],
+  "peace-hotel": [
+   {
+    "name": "南京东路",
+    "lines": [
+     "2",
+     "10"
+    ],
+    "exit": "7",
+    "dist": 410
+   }
+  ],
+  "grand-theatre": [
+   {
+    "name": "人民广场",
+    "lines": [
+     "1",
+     "2",
+     "8"
+    ],
+    "exit": "11",
+    "dist": 280
+   }
+  ],
+  "exhibition-centre": [
+   {
+    "name": "静安寺",
+    "lines": [
+     "2",
+     "7",
+     "14"
+    ],
+    "exit": "8",
+    "dist": 380
+   }
+  ],
+  "great-world": [
+   {
+    "name": "大世界",
+    "lines": [
+     "8",
+     "14"
+    ],
+    "exit": "1",
+    "dist": 70
+   }
+  ],
+  "concert-hall": [
+   {
+    "name": "大世界",
+    "lines": [
+     "8",
+     "14"
+    ],
+    "exit": "4",
+    "dist": 90
+   }
+  ],
+  "park-hotel": [
+   {
+    "name": "人民广场",
+    "lines": [
+     "1",
+     "2",
+     "8"
+    ],
+    "exit": "9",
+    "dist": 90
+   }
+  ],
+  "museum-east": [
+   {
+    "name": "上海科技馆",
+    "lines": [
+     "2"
+    ],
+    "exit": "8",
+    "dist": 390
+   },
+   {
+    "name": "向城路",
+    "lines": [
+     "4"
+    ],
+    "exit": "2",
+    "dist": 590
+   }
+  ],
+  "psa": [
+   {
+    "name": "西藏南路",
+    "lines": [
+     "4",
+     "8"
+    ],
+    "exit": "2",
+    "dist": 750
+   },
+   {
+    "name": "南浦大桥",
+    "lines": [
+     "4"
+    ],
+    "exit": "2",
+    "dist": 790
+   }
+  ],
+  "long-museum": [
+   {
+    "name": "龙华中路",
+    "lines": [
+     "7",
+     "12"
+    ],
+    "exit": "2",
+    "dist": 640
+   },
+   {
+    "name": "大木桥路",
+    "lines": [
+     "4",
+     "12"
+    ],
+    "exit": "6",
+    "dist": 1020
+   }
+  ],
+  "museum-pudong": [
+   {
+    "name": "陆家嘴",
+    "lines": [
+     "2",
+     "14"
+    ],
+    "exit": "1",
+    "dist": 490
+   }
+  ],
+  "astronomy": [
+   {
+    "name": "滴水湖",
+    "lines": [
+     "16"
+    ],
+    "exit": "1",
+    "dist": 720
+   }
+  ],
+  "history-museum": [
+   {
+    "name": "人民广场",
+    "lines": [
+     "1",
+     "2",
+     "8"
+    ],
+    "exit": "11",
+    "dist": 150
+   }
+  ],
+  "post-museum": [
+   {
+    "name": "天潼路",
+    "lines": [
+     "10",
+     "12"
+    ],
+    "exit": "3",
+    "dist": 230
+   }
+  ],
+  "west-bund-museum": [
+   {
+    "name": "云锦路",
+    "lines": [
+     "11"
+    ],
+    "exit": "2",
+    "dist": 490
+   }
+  ],
+  "glass-museum": [
+   {
+    "name": "长江西路",
+    "lines": [
+     "18"
+    ],
+    "exit": null,
+    "dist": 390
+   }
+  ],
+  "aquarium": [
+   {
+    "name": "陆家嘴",
+    "lines": [
+     "2",
+     "14"
+    ],
+    "exit": "1",
+    "dist": 210
+   }
+  ],
+  "soong-chingling": [
+   {
+    "name": "交通大学",
+    "lines": [
+     "10",
+     "11"
+    ],
+    "exit": "1",
+    "dist": 360
+   },
+   {
+    "name": "上海图书馆",
+    "lines": [
+     "10"
+    ],
+    "exit": "3",
+    "dist": 620
+   }
+  ],
+  "sun-yatsen": [
+   {
+    "name": "淮海中路",
+    "lines": [
+     "13"
+    ],
+    "exit": "1",
+    "dist": 460
+   },
+   {
+    "name": "陕西南路",
+    "lines": [
+     "1",
+     "10",
+     "12"
+    ],
+    "exit": "4",
+    "dist": 640
+   }
+  ],
+  "sihang": [
+   {
+    "name": "曲阜路",
+    "lines": [
+     "8",
+     "12"
+    ],
+    "exit": "2",
+    "dist": 200
+   },
+   {
+    "name": "新闸路",
+    "lines": [
+     "1"
+    ],
+    "exit": "6",
+    "dist": 280
+   }
+  ],
+  "expo-museum": [
+   {
+    "name": "世博会博物馆",
+    "lines": [
+     "13"
+    ],
+    "exit": "2",
+    "dist": 230
+   }
+  ],
+  "xujiahui-library": [
+   {
+    "name": "徐家汇",
+    "lines": [
+     "1",
+     "9",
+     "11"
+    ],
+    "exit": "8",
+    "dist": 60
+   }
+  ],
+  "wukang-rd": [
+   {
+    "name": "上海图书馆",
+    "lines": [
+     "10"
+    ],
+    "exit": "3",
+    "dist": 350
+   }
+  ],
+  "yuyuan-rd": [
+   {
+    "name": "江苏路",
+    "lines": [
+     "2",
+     "11"
+    ],
+    "exit": "2",
+    "dist": 330
+   },
+   {
+    "name": "武定路",
+    "lines": [
+     "14"
+    ],
+    "exit": "2",
+    "dist": 590
+   }
+  ],
+  "shanyin-rd": [
+   {
+    "name": "虹口足球场",
+    "lines": [
+     "3",
+     "8"
+    ],
+    "exit": "6",
+    "dist": 570
+   },
+   {
+    "name": "东宝兴路",
+    "lines": [
+     "3"
+    ],
+    "exit": "1",
+    "dist": 760
+   }
+  ],
+  "bugaoli": [
+   {
+    "name": "嘉善路",
+    "lines": [
+     "9",
+     "12"
+    ],
+    "exit": "2",
+    "dist": 500
+   },
+   {
+    "name": "打浦桥",
+    "lines": [
+     "9"
+    ],
+    "exit": "4",
+    "dist": 500
+   }
+  ],
+  "zhangyuan": [
+   {
+    "name": "南京西路",
+    "lines": [
+     "2",
+     "12",
+     "13"
+    ],
+    "exit": "9",
+    "dist": 140
+   }
+  ],
+  "moller-villa": [
+   {
+    "name": "南京西路",
+    "lines": [
+     "2",
+     "12",
+     "13"
+    ],
+    "exit": "12",
+    "dist": 540
+   },
+   {
+    "name": "陕西南路",
+    "lines": [
+     "1",
+     "10",
+     "12"
+    ],
+    "exit": "2",
+    "dist": 680
+   }
+  ],
+  "hengshan-rd": [
+   {
+    "name": "衡山路",
+    "lines": [
+     "1"
+    ],
+    "exit": "2",
+    "dist": 240
+   }
+  ],
+  "shouning-rd": [
+   {
+    "name": "大世界",
+    "lines": [
+     "8",
+     "14"
+    ],
+    "exit": "2",
+    "dist": 380
+   },
+   {
+    "name": "老西门",
+    "lines": [
+     "8",
+     "10"
+    ],
+    "exit": "5",
+    "dist": 510
+   }
+  ],
+  "nanxiang": [
+   {
+    "name": "豫园",
+    "lines": [
+     "10",
+     "14"
+    ],
+    "exit": "3",
+    "dist": 420
+   }
+  ],
+  "zhapu-rd": [
+   {
+    "name": "四川北路",
+    "lines": [
+     "10"
+    ],
+    "exit": "3",
+    "dist": 490
+   },
+   {
+    "name": "天潼路",
+    "lines": [
+     "10",
+     "12"
+    ],
+    "exit": "1",
+    "dist": 570
+   }
+  ],
+  "chenshan": [
+   {
+    "name": "洞泾",
+    "lines": [
+     "9"
+    ],
+    "exit": "3",
+    "dist": 4590
+   }
+  ],
+  "zhongshan-park": [
+   {
+    "name": "中山公园",
+    "lines": [
+     "2",
+     "3",
+     "4"
+    ],
+    "exit": "4",
+    "dist": 250
+   }
+  ],
+  "renmin-park": [
+   {
+    "name": "人民广场",
+    "lines": [
+     "1",
+     "2",
+     "8"
+    ],
+    "exit": "18",
+    "dist": 120
+   }
+  ],
+  "expo-culture-park": [
+   {
+    "name": "世博大道",
+    "lines": [
+     "13"
+    ],
+    "exit": "3",
+    "dist": 640
+   },
+   {
+    "name": "长清路",
+    "lines": [
+     "7",
+     "13"
+    ],
+    "exit": "4",
+    "dist": 890
+   }
+  ],
+  "paotaiwan": [
+   {
+    "name": "水产路",
+    "lines": [
+     "3"
+    ],
+    "exit": "1",
+    "dist": 2690
+   }
+  ],
+  "gucun": [
+   {
+    "name": "顾村公园",
+    "lines": [
+     "7",
+     "15"
+    ],
+    "exit": "2",
+    "dist": 350
+   }
+  ],
+  "shanghai-zoo": [
+   {
+    "name": "上海动物园",
+    "lines": [
+     "10"
+    ],
+    "exit": "4",
+    "dist": 550
+   }
+  ],
+  "changfeng": [
+   {
+    "name": "长风公园",
+    "lines": [
+     "15"
+    ],
+    "exit": null,
+    "dist": 310
+   }
+  ],
+  "sculpture-park": [
+   {
+    "name": "自然博物馆",
+    "lines": [
+     "13"
+    ],
+    "exit": "1",
+    "dist": 130
+   }
+  ],
+  "jingan-park": [
+   {
+    "name": "静安寺",
+    "lines": [
+     "2",
+     "7",
+     "14"
+    ],
+    "exit": "5",
+    "dist": 120
+   }
+  ],
+  "lujiazui-green": [
+   {
+    "name": "陆家嘴",
+    "lines": [
+     "2",
+     "14"
+    ],
+    "exit": "5",
+    "dist": 270
+   }
+  ],
+  "yongkang-rd": [
+   {
+    "name": "陕西南路",
+    "lines": [
+     "1",
+     "10",
+     "12"
+    ],
+    "exit": "7",
+    "dist": 540
+   },
+   {
+    "name": "常熟路",
+    "lines": [
+     "1",
+     "7"
+    ],
+    "exit": "2",
+    "dist": 550
+   }
+  ],
+  "yangpu-bridge": [
+   {
+    "name": "歇浦路",
+    "lines": [
+     "14"
+    ],
+    "exit": "1",
+    "dist": 710
+   }
+  ],
+  "lupu-bridge": [
+   {
+    "name": "世博大道",
+    "lines": [
+     "13"
+    ],
+    "exit": "4",
+    "dist": 650
+   },
+   {
+    "name": "世博会博物馆",
+    "lines": [
+     "13"
+    ],
+    "exit": "2",
+    "dist": 860
+   }
+  ],
+  "circus": [
+   {
+    "name": "上海马戏城",
+    "lines": [
+     "1"
+    ],
+    "exit": "3",
+    "dist": 90
+   }
+  ],
+  "nanjing-west": [
+   {
+    "name": "南京西路",
+    "lines": [
+     "2",
+     "12",
+     "13"
+    ],
+    "exit": "2",
+    "dist": 40
+   }
+  ],
+  "huaihai-rd": [
+   {
+    "name": "淮海中路",
+    "lines": [
+     "13"
+    ],
+    "exit": "1",
+    "dist": 30
+   }
+  ],
+  "xujiahui": [
+   {
+    "name": "徐家汇",
+    "lines": [
+     "1",
+     "9",
+     "11"
+    ],
+    "exit": "11",
+    "dist": 50
+   }
+  ],
+  "ifc-mall": [
+   {
+    "name": "陆家嘴",
+    "lines": [
+     "2",
+     "14"
+    ],
+    "exit": "7",
+    "dist": 90
+   }
+  ],
+  "qiantan-taikooli": [
+   {
+    "name": "东方体育中心",
+    "lines": [
+     "6",
+     "8",
+     "11"
+    ],
+    "exit": "2",
+    "dist": 60
+   }
+  ],
+  "global-harbor": [
+   {
+    "name": "金沙江路",
+    "lines": [
+     "3",
+     "4",
+     "13"
+    ],
+    "exit": "2",
+    "dist": 60
+   }
+  ],
+  "m50": [
+   {
+    "name": "江宁路",
+    "lines": [
+     "13"
+    ],
+    "exit": "2",
+    "dist": 540
+   },
+   {
+    "name": "上海火车站",
+    "lines": [
+     "1",
+     "3",
+     "4"
+    ],
+    "exit": "3",
+    "dist": 580
+   }
+  ],
+  "laochangfang": [
+   {
+    "name": "海伦路",
+    "lines": [
+     "4",
+     "10"
+    ],
+    "exit": "2",
+    "dist": 500
+   },
+   {
+    "name": "国际客运中心",
+    "lines": [
+     "12"
+    ],
+    "exit": "4",
+    "dist": 680
+   }
+  ],
+  "tianai-rd": [
+   {
+    "name": "虹口足球场",
+    "lines": [
+     "3",
+     "8"
+    ],
+    "exit": "6",
+    "dist": 490
+   },
+   {
+    "name": "东宝兴路",
+    "lines": [
+     "3"
+    ],
+    "exit": "1",
+    "dist": 730
+   }
+  ],
+  "columbia-circle": [
+   {
+    "name": "交通大学",
+    "lines": [
+     "10",
+     "11"
+    ],
+    "exit": "6",
+    "dist": 850
+   },
+   {
+    "name": "延安西路",
+    "lines": [
+     "3",
+     "4"
+    ],
+    "exit": "1",
+    "dist": 1070
+   }
+  ],
+  "bund-tunnel": [
+   {
+    "name": "南京东路",
+    "lines": [
+     "2",
+     "10"
+    ],
+    "exit": "7",
+    "dist": 550
+   },
+   {
+    "name": "天潼路",
+    "lines": [
+     "10",
+     "12"
+    ],
+    "exit": "3",
+    "dist": 860
+   }
+  ],
+  "zhujiajiao": [
+   {
+    "name": "朱家角",
+    "lines": [
+     "17"
+    ],
+    "exit": "1",
+    "dist": 1480
+   }
+  ],
+  "qibao": [
+   {
+    "name": "七宝",
+    "lines": [
+     "9"
+    ],
+    "exit": "2",
+    "dist": 620
+   }
+  ],
+  "fengjing": [
+   {
+    "name": "西岑",
+    "lines": [
+     "17"
+    ],
+    "exit": null,
+    "dist": 20860
+   }
+  ],
+  "disney": [
+   {
+    "name": "迪士尼",
+    "lines": [
+     "11"
+    ],
+    "exit": "1",
+    "dist": 700
+   }
+  ],
+  "xinchang": [
+   {
+    "name": "新场",
+    "lines": [
+     "16"
+    ],
+    "exit": "2",
+    "dist": 2290
+   }
+  ],
+  "sheshan": [
+   {
+    "name": "佘山",
+    "lines": [
+     "9"
+    ],
+    "exit": "1",
+    "dist": 3710
+   }
+  ],
+  "thames-town": [
+   {
+    "name": "松江新城",
+    "lines": [
+     "9"
+    ],
+    "exit": "4",
+    "dist": 3360
+   }
+  ],
+  "wildlife-park": [
+   {
+    "name": "野生动物园",
+    "lines": [
+     "16"
+    ],
+    "exit": "1",
+    "dist": 2080
+   }
+  ],
+  "zuibaichi": [
+   {
+    "name": "醉白池",
+    "lines": [
+     "9"
+    ],
+    "exit": "3",
+    "dist": 200
+   }
+  ],
+  "fangta": [
+   {
+    "name": "醉白池",
+    "lines": [
+     "9"
+    ],
+    "exit": "3",
+    "dist": 1710
+   }
+  ],
+  "guyi": [
+   {
+    "name": "南翔",
+    "lines": [
+     "11"
+    ],
+    "exit": "2",
+    "dist": 810
+   }
+  ],
+  "jiading-confucius": [
+   {
+    "name": "嘉定北",
+    "lines": [
+     "11"
+    ],
+    "exit": "1",
+    "dist": 1810
+   }
+  ],
+  "circuit": [
+   {
+    "name": "上海赛车场",
+    "lines": [
+     "11"
+    ],
+    "exit": "8",
+    "dist": 650
+   }
+  ]
+ }
+}
