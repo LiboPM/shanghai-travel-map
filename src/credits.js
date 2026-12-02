@@ -43,6 +43,7 @@ function render(data, pois) {
         <li>底图：高德地图（GCJ-02 坐标系）</li>
         <li>3D 建筑轮廓、景点坐标核对、地铁站与出入口：${link('https://www.openstreetmap.org/copyright', 'OpenStreetMap')} 贡献者，ODbL 许可</li>
         <li>景点基础信息：${link('https://www.wikidata.org/', 'Wikidata')}（CC0）</li>
+        <li>3D 立体字：${link('https://github.com/notofonts/noto-cjk', '思源黑体 Bold（Noto Sans SC）')}中景点名称用到的字形子集，© 2014-2021 Adobe，${link('https://openfontlicense.org/', 'SIL Open Font License 1.1')}，随站点自托管</li>
         <li>介绍文字依据 ${link('https://zh.wikipedia.org/', '维基百科')}、${link('https://en.wikivoyage.org/', 'Wikivoyage')}（CC BY-SA）整理改写，每个景点详情页列出了具体条目</li>
         <li>开放时间与票价来自 OpenStreetMap 与 Wikivoyage，查询于 ${escapeHtml(data.checked)}，可能已经调整，出行前请以官方信息为准</li>
       </ul>

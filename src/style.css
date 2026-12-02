@@ -2018,6 +2018,13 @@ li:last-child > .step::before {
   }
 }
 
+/* ---------- 3D 立体字显示时，隐藏重复的平面名称与选中光柱 ---------- */
+.labels3d-on .pm .pm-label,
+.labels3d-on .pm .pm-beam,
+.labels3d-on .sm .sm-name {
+  display: none !important;
+}
+
 /* ---------- 景点密集时，被遮挡的标记降级为落在坐标上的小圆点 ---------- */
 .pm.is-dot,
 .pin-wrap.is-dot {
@@ -2059,6 +2066,13 @@ li:last-child > .step::before {
 .theme-night .pm.is-dot .pm-core,
 .theme-night .pin-wrap.is-dot .pin-body {
   box-shadow: 0 0 6px var(--c);
+}
+.pm.has-label .pm-core {
+  left: 10px;
+  bottom: -7px;
+  width: 14px;
+  height: 14px;
+  border-width: 2px;
 }
 .pm.is-dot .pm-core::after,
 .pin-wrap.is-dot .pin-body::after {

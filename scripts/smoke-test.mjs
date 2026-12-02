@@ -1,6 +1,7 @@
-// 冒烟测试：先 npm run build && npm run preview，再运行 node scripts/smoke-test.mjs（可用 ONLY=core,detail,extra 只跑部分）
+// 冒烟测试：先 npm run build && npm run preview，再运行 node scripts/smoke-test.mjs（可用 ONLY=core,detail,extra,labels 只跑部分）
 // 覆盖：开场/跳过/同会话不重播、搜索（含别名）、分类、定位、主题、重播开场、深链接、2D 兜底与游览、
-//       详情页（结构化信息、介绍、贴士、来源）、图集滑动、大图浏览（含返回键关闭）、图片来源页、新路线、密集标记降级
+//       详情页（结构化信息、介绍、贴士、来源）、图集滑动、大图浏览（含返回键关闭）、图片来源页、新路线、密集标记降级、
+//       3D 竖排立体字（避让、楼顶摆放、点击打开、选中强调、主题、省电、开场、游览、2D 无立体字、字形自托管）
 import { chromium } from 'playwright';
 const BASE = process.env.BASE_URL || 'http://127.0.0.1:5192/';
 const b = await chromium.launch({ args: ['--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
@@ -19,10 +20,26 @@ async function newPage(url) {
   page.on('pageerror', (e) => page.errors.push(e.message));
   // 高德瓦片偶尔超时（引擎会换子域名重试），不算页面错误；站点自身资源加载失败仍然计入
   page.on('console', (m) => m.type() === 'error' && !m.text().startsWith('Failed to load resource') && page.errors.push(m.text()));
-  page.on('requestfailed', (r) => !/\.autonavi\.com\//.test(r.url()) && page.errors.push(`requestfailed ${r.url()} ${r.failure()?.errorText}`));
+  // 地图移动时被取消的瓦片请求（ERR_ABORTED）属于正常行为
+  page.on('requestfailed', (r) => !/\.autonavi\.com\//.test(r.url()) && r.failure()?.errorText !== 'net::ERR_ABORTED' && page.errors.push(`requestfailed ${r.url()} ${r.failure()?.errorText}`));
+  // 记录站点自身与高德瓦片以外的请求（如外部字体 CDN），应当一个都没有
+  page.external = [];
+  page.requests = [];
+  page.on('request', (r) => {
+    const u = new URL(r.url());
+    page.requests.push(u.pathname);
+    if (/^https?:$/.test(u.protocol) && u.host !== new URL(BASE).host && !/\.autonavi\.com$/.test(u.hostname)) page.external.push(u.hostname);
+  });
   await page.goto(url);
   return page;
 }
+const labelState = (pg) => pg.evaluate(() => document.querySelector('#map').labels3d?.state() ?? null);
+const waitLabels = (pg, min = 1, timeout = 15000) =>
+  pg.waitForFunction((n) => (document.querySelector('#map').labels3d?.state().visible.length ?? 0) >= n, min, { timeout }).then(
+    () => true,
+    () => false,
+  );
+const overlaps = (vis) => vis.some((a, i) => vis.some((b, j) => j > i && a.box[0] < b.box[2] && a.box[2] > b.box[0] && a.box[1] < b.box[3] && a.box[3] > b.box[1]));
 let p;
 if (run('core')) {
   // 1. 开场 + 跳过
@@ -211,6 +228,86 @@ if (run('extra')) {
   check('new route via hash', (await p.textContent('.route-head h2').catch(() => '')).includes('美食一日') && (await p.locator('.sm').count()) === 6);
   check('8 routes listed', (await p.textContent('.tab[data-tab=routes] b')) === '8');
   check('no page errors (credits/routes)', p.errors.length === 0, p.errors.slice(0, 3).join(' | '));
+  await p.context().close();
+}
+
+// 12. 3D 竖排立体字
+if (run('labels')) {
+  p = await newPage(BASE + '?engine=gl&fx=high&intro=0');
+  const shown = await waitLabels(p, 3);
+  let st = await labelState(p);
+  check('3d labels ready & shown at overview', shown && st.ready && st.visible.length >= 3 && st.visible.length <= 22, st && st.visible.map((v) => v.id).join(','));
+  check('3d labels: landmarks first at low zoom', st.visible.some((v) => ['bund', 'pearl', 'sh-tower', 'wfc', 'jinmao'].includes(v.id)));
+  check('3d labels never overlap', !overlaps(st.visible));
+  check('3d label glyphs self-hosted', p.requests.some((u) => /label-glyphs/.test(u)) && p.external.length === 0, [...new Set(p.external)].join(','));
+  check('flat name tags hidden while 3d labels on', await p.evaluate(() => document.querySelector('#map').classList.contains('labels3d-on') && getComputedStyle(document.querySelector('.pm .pm-label')).display === 'none'));
+  // 靠近陆家嘴：超高层的字立在楼顶上方
+  await p.evaluate(() => document.querySelector('#map').labels3d.map.jumpTo({ center: [121.4992, 31.2386], zoom: 14.4, pitch: 64, bearing: 78, padding: { top: 220, bottom: 150 } }));
+  await p.waitForTimeout(2500);
+  st = await labelState(p);
+  const towers = st.visible.filter((v) => v.top > 0);
+  check('tower labels sit on the roof', towers.length >= 2 && towers.every((v) => v.roof > 300 && v.base > v.roof), JSON.stringify(towers.map((v) => [v.id, v.roof, v.base])));
+  const floaters = st.visible.filter((v) => !v.top);
+  check('other labels float above ground', floaters.length > 0 && floaters.every((v) => v.roof === 0 && v.base > 0));
+  check('more labels when zoomed in', st.visible.length >= 4, String(st.visible.length));
+  // 点击立体字打开景点详情（等启动画面完全淡出）
+  await p.waitForFunction(() => getComputedStyle(document.querySelector('#splash')).visibility === 'hidden', null, { timeout: 15000 }).catch(() => {});
+  const target = await p.evaluate((vis) => {
+    const r = document.querySelector('#map').getBoundingClientRect();
+    for (const v of vis) {
+      for (const k of [0.5, 0.3, 0.7, 0.15, 0.85]) {
+        const x = r.left + (v.box[0] + v.box[2]) / 2;
+        const y = r.top + v.box[1] + (v.box[3] - v.box[1]) * k;
+        if (y > 0 && y < innerHeight && document.elementFromPoint(x, y)?.tagName === 'CANVAS') return { id: v.id, x, y };
+      }
+    }
+    return null;
+  }, st.visible);
+  if (target) await p.touchscreen.tap(target.x, target.y);
+  await p.waitForTimeout(2500);
+  const picked = await p.evaluate(() => location.hash);
+  check('tap a 3d label opens the poi', !!target && picked === `#p=${target.id}`, `${target?.id} → ${picked}`);
+  st = await labelState(p);
+  const sel = st.visible.find((v) => v.sel);
+  check('selected label emphasized & shown', st.selected === target?.id && !!sel, JSON.stringify(sel));
+  check('selected marker becomes a foot dot', await p.evaluate((id) => !!document.querySelector('.pm.is-selected.has-label'), target?.id));
+  // 主题与省电
+  await p.click('#btn-theme');
+  await p.waitForTimeout(800);
+  check('3d labels follow day theme', (await labelState(p)).theme === 'day');
+  check('no page errors (labels)', p.errors.length === 0, p.errors.slice(0, 3).join(' | '));
+  await p.context().close();
+
+  p = await newPage(BASE + '?engine=gl&fx=low&intro=0');
+  await waitLabels(p, 1);
+  st = await labelState(p);
+  check('power-saving: fewer labels, no glow', st.fx === 'low' && !st.halos && st.visible.length >= 1 && st.visible.length <= 8, String(st.visible.length));
+  await p.context().close();
+
+  // 开场期间不显示，落地后出现
+  p = await newPage(BASE + '?engine=gl&fx=high&intro=1');
+  await p.waitForFunction(() => document.body.classList.contains('is-intro'), null, { timeout: 15000 }).catch(() => {});
+  await p.waitForTimeout(1500);
+  check('hidden during globe intro', (await labelState(p))?.visible.length === 0);
+  await p.click('#btn-skip', { timeout: 10000 }).catch(() => {});
+  check('shown after intro', await waitLabels(p, 2));
+  await p.context().close();
+
+  // 无人机游览：只显示路线站点
+  p = await newPage(BASE + '?engine=gl&fx=high&intro=0#r=river-night');
+  await p.waitForTimeout(3000);
+  await p.click('[data-act=tour]');
+  await p.waitForTimeout(12000);
+  st = await labelState(p);
+  const stops = ['north-bund', 'waibaidu', 'bund-source', 'bund', 'shiliupu', 'lujiazui-riverside'];
+  const touring = await p.evaluate(() => document.body.classList.contains('is-touring'));
+  check('drone tour shows only route-stop labels', touring && st.visible.length >= 1 && st.visible.every((v) => stops.includes(v.id)), st.visible.map((v) => v.id).join(','));
+  check('no page errors (labels tour)', p.errors.length === 0, p.errors.slice(0, 3).join(' | '));
+  await p.context().close();
+
+  p = await newPage(BASE + '?engine=lite&intro=0');
+  await p.waitForTimeout(3000);
+  check('2d fallback has no 3d labels', await p.evaluate(() => !document.querySelector('#map').labels3d && !document.querySelector('canvas')));
   await p.context().close();
 }
 await b.close();

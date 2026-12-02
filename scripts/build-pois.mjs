@@ -4,6 +4,8 @@
 // 输入：scripts/pois.source.json（WGS-84 坐标，来自 OpenStreetMap / Wikidata 并经人工核对）
 //       scripts/content/{id}.json（详情文案，见 scripts/check-content.mjs）
 //       scripts/transit.json（build-transit.mjs 生成）、scripts/images.json（build-images.mjs 生成）
+//       scripts/poi-tops.json（build-poi-tops.mjs 生成：3D 立体字放在楼顶的景点及建筑高度）
+// pois.source.json 中可选的 label 字段是 3D 竖排立体字用的短名称（名称过长时使用）。
 // 高德瓦片使用 GCJ-02 坐标系，页面运行时直接使用转换后的坐标，无需再做任何偏移。
 // 运行：npm run build:pois
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
@@ -17,6 +19,7 @@ const src = read('./pois.source.json');
 const { pois: transit, lineColors } = read('./transit.json');
 const images = read('./images.json');
 const districts = existsSync(new URL('./.cache/districts.json', import.meta.url)) ? read('./.cache/districts.json') : {};
+const tops = read('./poi-tops.json');
 
 const lines = (s) => `${s.lines.join('/')}号线`;
 const station = (s) => `${s.name.replace(/站$/, '')}站`;
@@ -44,6 +47,7 @@ for (const { lat, lng, desc, ...rest } of src) {
     district,
     aliases: c?.aliases?.length ? c.aliases : undefined,
     img: imgs.length,
+    top: tops[rest.id],
     lat: +gLat.toFixed(6),
     lng: +gLng.toFixed(6),
   });

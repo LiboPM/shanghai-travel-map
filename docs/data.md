@@ -1,4 +1,4 @@
-# 数据说明（v0.3）
+# 数据说明（v0.3.1）
 
 站点不调用任何需要 Key 的接口。所有数据在开发时整理好，以静态文件随站点部署。
 
@@ -22,8 +22,15 @@ scripts/content、transit、images ───────┴─build-pois.mjs─�
 - 坐标：`scripts/pois.source.json`（WGS-84）。来源依次为 OpenStreetMap 对象（Nominatim / Overpass 查询，优先选 `wikidata` 标签匹配的对象）和 Wikidata P625；街道类景点取路段中点并吸附到 OSM 道路上，外滩观光隧道取浦西入口。
 - 核对：`npm run build:pois` 转成 GCJ-02 后，用 `Z=17 OUT=batch node scripts/verify-coords.mjs id1 id2 …`（需先 `npm run dev`）逐个截图，红色十字即景点坐标，与高德底图上的名称和建筑对照。v0.3 新增的 75 个景点全部这样核对过，发现并修正了西岸美术馆、南京西路、淮海中路、武康路、M50、外滩观光隧道等的偏差。
 - `npm run build:pois` 输出：
-  - `src/data/pois.json`：id、名称、分类、简介、最近地铁（短文本）、所属区、别名、图片数、GCJ-02 坐标。打包进首屏脚本。
+  - `src/data/pois.json`：id、名称、立体字短名称（`label`，可选）、分类、简介、最近地铁（短文本）、所属区、别名、图片数、楼顶高度（`top`，可选）、GCJ-02 坐标。打包进首屏脚本。
   - `src/data/details.json`：介绍、贴士、开放信息、地址、交通、来源与图片署名。Vite 会把它拆成独立文件，打开详情时才加载（首屏空闲时预取）。
+
+## 3D 立体字的名称、楼顶高度与字形
+
+- **名称**：竖排立体字默认用景点名去掉括号部分（“徐汇滨江（西岸）”→“徐汇滨江”）。名称超过 6–7 个字的在 `scripts/pois.source.json` 里加 `label` 字段给出短名称，共 22 个，例如“东方明珠广播电视塔”→“东方明珠”、“上海环球金融中心”→“环球金融中心”、“吴淞炮台湾湿地森林公园”→“炮台湾湿地公园”。目前最长 7 个字。
+- **楼顶高度**：`npm run build:poi-tops` 读取 `npm run build:buildings` 缓存的 OSM 建筑数据，只看地标、展馆、商场、小众打卡这几类“本身是一栋楼”的景点，找出坐标落在（或 25 m 内）有高度标注、且不低于 60 m 的建筑。结果写入 `scripts/poi-tops.json`，目前只有东方明珠（468 m）、上海中心（632 m）、环球金融中心（492 m）、金茂大厦（421 m）。和平饭店、国际饭店等的建筑轮廓在 OSM 中没有高度标注，所以它们的字悬浮显示。
+- **字形**：`npm run build:label-font` 从思源黑体 Bold（Noto Sans SC，首次运行时下载到 `scripts/.cache/fonts/`）提取所有立体字名称用到的字（当前 235 个），曲线展平、简化后写入 `src/data/label-glyphs.json`。修改了景点名称或 `label` 后要重新运行，再 `npm run build:pois`。
+  - 字形数据是该字体的修改版本（子集 + 格式转换），按 SIL Open Font License 1.1 发布，许可文本与版权声明见 `src/data/label-glyphs.OFL.txt`。
 
 ## 分类
 
@@ -87,3 +94,4 @@ v0.3 共 330 张：960 宽平均 103 KB，480 宽平均 28 KB，缩略图平均 
 - Wikidata 数据 CC0。
 - 介绍文字依据维基百科、Wikivoyage（CC BY-SA）的内容改写；每个景点的详情页列出了具体条目。
 - 图片作者与许可见 `docs/credits.md` 和站内“图片与资料来源”页。
+- 3D 立体字字形取自思源黑体 Bold（Noto Sans SC，© 2014-2021 Adobe），SIL Open Font License 1.1，见 `src/data/label-glyphs.OFL.txt`。

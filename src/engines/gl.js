@@ -8,6 +8,7 @@ import POIS from '../data/pois.json';
 import { CATEGORIES } from '../data/routes.js';
 import BMETA from '../data/buildings-meta.json';
 import { declutter, throttled } from '../declutter.js';
+import { createLabels3d } from './labels3d.js';
 
 const CAT = Object.fromEntries(CATEGORIES.map((c) => [c.id, c]));
 const POI = Object.fromEntries(POIS.map((p) => [p.id, p]));
@@ -293,6 +294,7 @@ export async function createGlEngine(container, env) {
   let theme = env.theme === 'day' ? 'day' : 'night';
   let fx = env.fx === 'low' ? 'low' : 'high';
   let insets = { top: 0, bottom: 0, left: 0 };
+  let labels = null;
 
   addAmapProtocol();
   const map = new maplibregl.Map({
@@ -506,6 +508,7 @@ export async function createGlEngine(container, env) {
       e.on = want;
     });
     relayout();
+    labels?.setFilter(ids);
   }
 
   let selectedId = null;
@@ -516,13 +519,16 @@ export async function createGlEngine(container, env) {
       e.el.style.zIndex = k === id ? '5' : '';
     });
     relayout();
+    labels?.setSelected(id);
   }
 
-  // 标记互相遮挡时，次要的景点只显示一个小圆点（放大地图后会恢复成完整标记）
+  // 标记互相遮挡时，次要的景点只显示一个小圆点（放大地图后会恢复成完整标记）。
+  // 有 3D 立体字的景点，图钉缩成立在光柱脚下的小圆点；其余图钉要让开立体字
   const ORDER = POIS.map((p) => p.id);
   function relayout() {
     const { width, height } = map.getCanvas().getBoundingClientRect();
-    const visible = ORDER.filter((id) => entries.get(id).on);
+    const labelled = labels?.boxes() ?? new Map();
+    const visible = ORDER.filter((id) => entries.get(id).on && !labelled.has(id));
     const dots = declutter(
       visible,
       (id) => {
@@ -530,9 +536,12 @@ export async function createGlEngine(container, env) {
         const pt = map.project([p.lng, p.lat]);
         return pt.x < -60 || pt.y < -80 || pt.x > width + 60 || pt.y > height + 40 ? null : pt;
       },
-      { keep: selectedId },
+      { keep: selectedId, obstacles: [...labelled.values()] },
     );
-    entries.forEach((e, id) => e.el.classList.toggle('is-dot', dots.has(id)));
+    entries.forEach((e, id) => {
+      e.el.classList.toggle('is-dot', dots.has(id) || labelled.has(id));
+      e.el.classList.toggle('has-label', labelled.has(id));
+    });
   }
   const relayoutSoon = throttled(relayout);
   map.on('move', relayoutSoon);
@@ -728,6 +737,7 @@ export async function createGlEngine(container, env) {
     const ids = new Set(r.steps.map((s) => s.id));
     entries.forEach((e, id) => e.el.classList.toggle('in-route', ids.has(id)));
     container.classList.add('route-mode');
+    labels?.setRoute([...ids]);
     startFlow();
     if (fit) fitRoute();
   }
@@ -742,6 +752,7 @@ export async function createGlEngine(container, env) {
     map.getSource('route')?.setData(EMPTY);
     container.classList.remove('route-mode');
     entries.forEach((e) => e.el.classList.remove('in-route'));
+    labels?.setRoute(null);
   }
 
   function markStop(i) {
@@ -910,6 +921,7 @@ export async function createGlEngine(container, env) {
     beacon.remove();
     container.classList.remove('is-intro');
     map.setProjection({ type: 'mercator' });
+    labels?.setHidden(false);
     map.setPaintProperty('bg', 'background-color', THEMES[theme].bg);
     map.setPaintProperty('sat', 'raster-opacity', SAT_OPACITY);
     map.setPaintProperty('road', 'raster-opacity', ROAD_OPACITY);
@@ -921,6 +933,7 @@ export async function createGlEngine(container, env) {
     stopTour();
     orbitToken += 1;
     container.classList.add('is-intro');
+    labels?.setHidden(true);
     map.setPadding({ top: 0, bottom: 0, left: 0, right: 0 });
     map.setProjection({ type: 'globe' });
     map.jumpTo(INTRO_START);
@@ -987,9 +1000,25 @@ export async function createGlEngine(container, env) {
 
   applyTheme(theme);
 
+  /* ---------------- 3D 竖排立体字 ---------------- */
+  // ?labels=0 可关闭立体字（用于对比性能或排查问题）
+  if (new URLSearchParams(location.search).get('labels') !== '0') {
+    labels = createLabels3d(map, { pois: POIS, categories: CATEGORIES, container, isMobile, theme, fx, onChange: relayout });
+    if (env.startWithIntro) labels.setHidden(true);
+  }
+  // 冒烟测试通过地图容器读取立体字状态
+  container.labels3d = labels;
+  if (!isMobile) {
+    map.on('mousemove', (e) => {
+      if (labels) map.getCanvas().style.cursor = labels.pick(e.point) ? 'pointer' : '';
+    });
+  }
+
   map.on('moveend', () => cb.onMoveEnd());
-  map.on('click', () => {
+  map.on('click', (e) => {
     if (performance.now() < suppressClickUntil) return;
+    const id = labels?.pick(e.point);
+    if (id) return cb.onPoiClick(id);
     cb.onMapClick();
   });
 
@@ -1000,6 +1029,7 @@ export async function createGlEngine(container, env) {
     whenReady: () => Promise.race([idleOnce(), sleep(2500)]),
     setInsets(next) {
       insets = next;
+      labels?.setInsets(next);
     },
     setVisiblePois,
     setSelected,
@@ -1022,11 +1052,13 @@ export async function createGlEngine(container, env) {
     setTheme(th) {
       theme = th;
       applyTheme(th);
+      labels?.setTheme(th);
     },
     setFx(level) {
       fx = level;
       map.setPixelRatio(pixelRatioFor(level));
       startFlow();
+      labels?.setFx(level);
     },
     playIntro,
     skipIntro,
